@@ -1,0 +1,10 @@
+{
+  "name": "qsfoodmach-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node extract-ui-strings.mjs && node sync-lang-content.mjs && node build-lang-homepages.mjs && node build-lang-static-pages.mjs && node sync-category-pages.mjs && node fetch-gallery-pages.mjs && node rebuild-sitemap.mjs",
+    "start": "npx --yes serve -l 4180 .",
+    "preview": "npx --yes serve -l 4180 ."
+  }
+}

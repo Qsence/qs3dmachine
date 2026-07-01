@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Дом",
+    "about": "О нас",
+    "products": "Продукция",
+    "workshops": "Мастерские",
+    "case": "Случай",
+    "news": "Новости",
+    "contacts": "Контакты"
+  },
+  "categories": {
+    "Cleaning-machine": "Овощная шайба",
+    "Vegetable-slicer": "Овощный резак",
+    "Meat-cutter": "Мясная машина",
+    "Dryer": "Пищевая сушка камера",
+    "Stir-fry-machine": "Помешивать-жарить машину",
+    "Slaughtering-equipment": "Убойное оборудование"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Оборудование для убоя курицы",
+    "Small-Capacity-Standalone-Equipment": "Автономное оборудование малой мощности",
+    "Live-Poultry-Conveying-Equipment": "Транспортировочное оборудование для живой птицы",
+    "Scalding---Plucking-Equipment": "ошпаривание & щипковое оборудование",
+    "Chicken-Feet-By-product-Processing-Equipment": "Куриные ножки-Оборудование для обработки продукции",
+    "Cleaning---Pre-cooling-Equipment": "Очистка & Предварительно-охлаждающее оборудование",
+    "-Cutting--Weighing---Packaging-Equipment": "Резка, Взвешивание & Упаковочное оборудование",
+    "Spare-Parts---Supporting-Equipment": "Запасные части & Вспомогательное оборудование",
+    "Internal-Organs---By-product-Treatment-Equipment": "Внутренние органы & Автор-Оборудование для обработки продукта"
+  },
+  "headerCta": "Свяжитесь с нами",
+  "cooperate": {
+    "title": "Сотрудничать с нами!",
+    "subtitle": "С нетерпением жду возможности поработать с вами",
+    "chatOnline": "Чат онлайн",
+    "leaveMessage": "Оставить сообщение"
+  },
+  "footer": {
+    "products": "Продукция",
+    "quickLinks": "Быстрые ссылки",
+    "contactUs": "Связаться с нами",
+    "followTitle": "Подписывайтесь на нас",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Связаться с нами",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Дом",
+    "products": "Продукция",
+    "followUs": "Подписывайтесь на нас",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

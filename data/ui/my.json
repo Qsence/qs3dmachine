@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "နေအိမ်",
+    "about": "ကြှနျုပျတို့အကွောငျး",
+    "products": "ထုတ်ကုန်များ",
+    "workshops": "အလုပ်ရုံဆွေးနွေးပွဲ",
+    "case": "သတ်တော",
+    "news": "သတင်း",
+    "contacts": "ဆက်သွယ်ရန်"
+  },
+  "categories": {
+    "Cleaning-machine": "ဟင်းသီးဟင်းရွက်အဝတ်လျှော်",
+    "Vegetable-slicer": "ဟင်းသီးဟင်းရွက်ရှုး",
+    "Meat-cutter": "အမဲသား cuttin စက်",
+    "Dryer": "အစားအစာခြောက်သွေ့ခန်း",
+    "Stir-fry-machine": "လှုပ်ရှား-ကြော်စက်",
+    "Slaughtering-equipment": "သတ်ပေးရတယ်။"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "ကြက်သားသတ်ကိရိယာ",
+    "Small-Capacity-Standalone-Equipment": "သေးငယ်သော စွမ်းရည်သီးသန့် စက်ကိရိယာ",
+    "Live-Poultry-Conveying-Equipment": "ကြက်မွေးမြူရေး သယ်ယူပို့ဆောင်ရေး ကိရိယာ",
+    "Scalding---Plucking-Equipment": "ဆူပွက်ခြင်း။ & စုပ်ယူကိရိယာ",
+    "Chicken-Feet-By-product-Processing-Equipment": "ကြက်ခြေထောက် By-ထုတ်ကုန် စီမံဆောင်ရွက်ပေးသည့် စက်ကိရိယာ",
+    "Cleaning---Pre-cooling-Equipment": "သန့်ရှင်းရေး & အကြို-အအေးပေးကိရိယာ",
+    "-Cutting--Weighing---Packaging-Equipment": "ဖြတ်တောက်ခြင်း၊ အလေးချိန်ချခြင်း။ & ထုပ်ပိုးပစ္စည်း",
+    "Spare-Parts---Supporting-Equipment": "အပိုပစ္စည်း & အထောက်အကူပြုပစ္စည်း",
+    "Internal-Organs---By-product-Treatment-Equipment": "အတွင်းအင်္ဂါများ & အားဖြင့်-ထုတ်ကုန်ကုသရေးကိရိယာ"
+  },
+  "headerCta": "ထိတွေ့ပါ",
+  "cooperate": {
+    "title": "ငါတို့နှင့်ပူးပေါင်းဆောင်ရွက်ပါ။",
+    "subtitle": "သင်နှင့်အတူအလုပ်လုပ်ရန်မျှော်လင့်",
+    "chatOnline": "အွန်လိုင်း",
+    "leaveMessage": "မက်ဆေ့ခ်ျကိုချန်ထားပါ"
+  },
+  "footer": {
+    "products": "ထုတ်ကုန်များ",
+    "quickLinks": "အမြန်လင့်များ",
+    "contactUs": "ကြှနျုပျတို့ကိုဆကျသှယျရနျ",
+    "followTitle": "ကြှနျုပျတို့နောကျလိုကျပါ",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "ကြှနျုပျတို့ကိုဆကျသှယျရနျ",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "နေအိမ်",
+    "products": "ထုတ်ကုန်များ",
+    "followUs": "ကြှနျုပျတို့နောကျလိုကျပါ",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

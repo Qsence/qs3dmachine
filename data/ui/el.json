@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Σπίτι",
+    "about": "Σχετικά με εμάς",
+    "products": "Προϊόντα",
+    "workshops": "Εργαστήρια",
+    "case": "Περίπτωση",
+    "news": "Νέα",
+    "contacts": "Επαφές"
+  },
+  "categories": {
+    "Cleaning-machine": "Πλυντήριο λαχανικών",
+    "Vegetable-slicer": "Λαχανικός",
+    "Meat-cutter": "Μηχανή μοσχεύματος κρέατος",
+    "Dryer": "Θάλαμος ξήρανσης",
+    "Stir-fry-machine": "Ταραχή-τηγανίζω",
+    "Slaughtering-equipment": "Εξοπλισμός σφαγής"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Εξοπλισμός Σφαγής Κοτόπουλου",
+    "Small-Capacity-Standalone-Equipment": "Αυτόνομος εξοπλισμός μικρής χωρητικότητας",
+    "Live-Poultry-Conveying-Equipment": "Εξοπλισμός μεταφοράς ζωντανών πουλερικών",
+    "Scalding---Plucking-Equipment": "ζεμάτισμα & Εξοπλισμός Μαδήματος",
+    "Chicken-Feet-By-product-Processing-Equipment": "Chicken Feet By-Εξοπλισμός Επεξεργασίας Προϊόντων",
+    "Cleaning---Pre-cooling-Equipment": "Καθαρισμός & Πρ-ψυκτικός εξοπλισμός",
+    "-Cutting--Weighing---Packaging-Equipment": "Κοπή, ζύγιση & Εξοπλισμός Συσκευασίας",
+    "Spare-Parts---Supporting-Equipment": "Ανταλλακτικά & Υποστηρικτικός Εξοπλισμός",
+    "Internal-Organs---By-product-Treatment-Equipment": "Εσωτερικά όργανα & Από-Εξοπλισμός επεξεργασίας προϊόντος"
+  },
+  "headerCta": "Επαφή",
+  "cooperate": {
+    "title": "Συνεργαστείτε μαζί μας!",
+    "subtitle": "Ανυπομονώ να συνεργαστώ μαζί σας",
+    "chatOnline": "Συνομιλία στο διαδίκτυο",
+    "leaveMessage": "Αφήστε το μήνυμα"
+  },
+  "footer": {
+    "products": "Προϊόντα",
+    "quickLinks": "Γρήγοροι σύνδεσμοι",
+    "contactUs": "Επικοινωνήστε μαζί μας",
+    "followTitle": "Ακολουθήστε μας",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Επικοινωνήστε μαζί μας",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Σπίτι",
+    "products": "Προϊόντα",
+    "followUs": "Ακολουθήστε μας",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

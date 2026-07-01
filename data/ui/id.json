@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Rumah",
+    "about": "Tentang kami",
+    "products": "Produk",
+    "workshops": "Bengkel",
+    "case": "Kasus",
+    "news": "Berita",
+    "contacts": "Kontak"
+  },
+  "categories": {
+    "Cleaning-machine": "Mesin cuci sayur",
+    "Vegetable-slicer": "Pemotong Sayuran",
+    "Meat-cutter": "Mesin Cuttin Daging",
+    "Dryer": "Ruang pengeringan makanan",
+    "Stir-fry-machine": "Mengaduk-mesin goreng",
+    "Slaughtering-equipment": "Peralatan penyembelihan"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Peralatan Pemotongan Ayam",
+    "Small-Capacity-Standalone-Equipment": "Peralatan Mandiri Berkapasitas Kecil",
+    "Live-Poultry-Conveying-Equipment": "Peralatan Pengangkutan Unggas Hidup",
+    "Scalding---Plucking-Equipment": "Panas & Peralatan Pemetikan",
+    "Chicken-Feet-By-product-Processing-Equipment": "Ceker Ayam Oleh-Peralatan Pengolahan Produk",
+    "Cleaning---Pre-cooling-Equipment": "Pembersihan & Pra-Peralatan pendingin",
+    "-Cutting--Weighing---Packaging-Equipment": "Memotong, Menimbang & Peralatan Pengemasan",
+    "Spare-Parts---Supporting-Equipment": "Suku Cadang & Peralatan Pendukung",
+    "Internal-Organs---By-product-Treatment-Equipment": "Organ Dalam & Oleh-Peralatan Perawatan produk"
+  },
+  "headerCta": "Hubungi",
+  "cooperate": {
+    "title": "Bekerja sama dengan kami!",
+    "subtitle": "Berharap untuk bekerja dengan Anda",
+    "chatOnline": "Mengobrol online",
+    "leaveMessage": "Tinggalkan pesan"
+  },
+  "footer": {
+    "products": "Produk",
+    "quickLinks": "Tautan cepat",
+    "contactUs": "Hubungi kami",
+    "followTitle": "Ikuti kami",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telepon",
+      "website": "Situs web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Hubungi kami",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Rumah",
+    "products": "Produk",
+    "followUs": "Ikuti kami",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

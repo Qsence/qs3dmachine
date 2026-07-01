@@ -1,0 +1,366 @@
+{
+  "banners": [
+    {
+      "img": "/upload/images/company/6105/baseset/2025/07/24/1753320946113406.webp",
+      "alt": "Automated Wash, Cut, Dry – Built for Your Production Line"
+    },
+    {
+      "img": "/upload/images/company/6105/baseset/2025/07/23/1753259210278558.webp",
+      "alt": "A one-piece drying room makes relocation more convenient"
+    },
+    {
+      "img": "/upload/images/company/6105/baseset/2025/07/17/1752723612459285.webp",
+      "alt": "Food drying chamber"
+    },
+    {
+      "img": "/upload/images/company/6105/baseset/2025/07/24/1753319444966348.webp",
+      "alt": "Frozen Meat Dicing Machine"
+    },
+    {
+      "img": "/upload/images/company/6105/baseset/2025/07/24/1753318181225348.webp",
+      "alt": "Small commercial 80 layer rotary dryer"
+    }
+  ],
+  "about": {
+    "title": "ABOUT US",
+    "desc": "Integrating research and development, production, and sales",
+    "text": "Foshan Qianshuo Intelligent Technology Co., Ltd. (hereinafter referred to as 'Qianshuo Technology') is an innovative technology enterprise located in Shunde, Foshan, focusing on the research and industrial application of intelligent mechanical equipment. The company is deeply engaged in the field of food processing, focusing on innovative research and development of meat and vegetable processing equipment, as well as central kitchen pre-treatment systems. Its main products include fruit and vegetable cleaning and peeling machines, vegetable cutting machines, meat cutting machines, food drying machines, stir frying machines, etc.",
+    "img": "/upload/images/company/6105/baseset/2025/07/18/1752824944352263.webp",
+    "explore": ""
+  },
+  "productTabs": [
+    {
+      "label": "Vegetable washer",
+      "explore": "/Cleaning-machine",
+      "exploreLabel": "Explore more",
+      "products": [
+        {
+          "href": "/Cleaning-machine/Brush-cleaning-and-peeling-machine-1200-Model_27153.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752738266593626.webp",
+          "title": "Brush cleaning and peeling machine (1200 Model)"
+        },
+        {
+          "href": "/Cleaning-machine/Brush-cleaning-and-peeling-machine-800-Model_27151.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752738066668167.webp",
+          "title": "Brush cleaning and peeling machine (800 Model)"
+        }
+      ]
+    },
+    {
+      "label": "Vegetable cutter",
+      "explore": "/Vegetable-slicer",
+      "exploreLabel": "Explore more",
+      "products": [
+        {
+          "href": "/Vegetable-slicer/Corn-thresher_27173.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752739543217964.webp",
+          "title": "Corn thresher"
+        },
+        {
+          "href": "/Vegetable-slicer/French-fries-machine_27172.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752739437118254.webp",
+          "title": "French fries machine"
+        },
+        {
+          "href": "/Vegetable-slicer/Large-size-masher_27169.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752739131273870.webp",
+          "title": "Large-size masher"
+        },
+        {
+          "href": "/Vegetable-slicer/Rootstalk-cutter_27165.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752738989669436.webp",
+          "title": "Rootstalk cutter"
+        },
+        {
+          "href": "/Vegetable-slicer/Shredder_27159.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752738759962383.webp",
+          "title": "Shredder"
+        },
+        {
+          "href": "/Vegetable-slicer/High-speed-dicing-machine_27156.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752738539696251.webp",
+          "title": "High-speed dicing machine"
+        }
+      ]
+    },
+    {
+      "label": "Meat cuttin machine",
+      "explore": "/Meat-cutter",
+      "exploreLabel": "Explore more",
+      "products": [
+        {
+          "href": "/Meat-cutter/Small-desktop-fresh-meat-slicer_27188.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752741997590171.webp",
+          "title": "Small desktop fresh meat slicer"
+        },
+        {
+          "href": "/Meat-cutter/120-Cooked-and-Frozen-Meat-Slicer_27187.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752741922683816.webp",
+          "title": "120 Cooked and Frozen Meat Slicer"
+        },
+        {
+          "href": "/Meat-cutter/500-Fresh-Meat-Slicer_27186.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752742252775795.webp",
+          "title": "500 Fresh Meat Slicer"
+        },
+        {
+          "href": "/Meat-cutter/500-Fresh-Meat-Slicing-Machine_27185.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752741711182544.webp",
+          "title": "500 Fresh Meat Slicing Machine"
+        },
+        {
+          "href": "/Meat-cutter/500-Fresh-Ribs-Cutting-Machine-Floor-Type_27184.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752741588121842.webp",
+          "title": "500 Fresh Ribs Cutting Machine(Floor Type)"
+        },
+        {
+          "href": "/Meat-cutter/500-Fresh-Ribs-Cutting-Machine-Horizontal_27183.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752741049767216.webp",
+          "title": "500 Fresh Ribs Cutting Machine(Horizontal)"
+        },
+        {
+          "href": "/Meat-cutter/500-Type-Frozen-Meat-Cutting-Machine-Conventional-Version-Numerical-Control-Version_27182.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752740481995344.webp",
+          "title": "500 Type Frozen Meat Cutting Machine(Conventional Version+Numerical Control Version)"
+        },
+        {
+          "href": "/Meat-cutter/340-Type-Fresh-Meat-Cutting-Machine_27181.html",
+          "img": "/upload/images/company/6105/other/2025/07/17/1752740345657125.webp",
+          "title": "340 Type Fresh Meat Cutting Machine"
+        }
+      ]
+    },
+    {
+      "label": "Food drying chamber",
+      "explore": "/Dryer",
+      "exploreLabel": "Explore more",
+      "products": [
+        {
+          "href": "/Dryer/Multi-functional-cold-drying-type-all-in-one-dryer_27239.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752820928677069.webp",
+          "title": "Multi-functional cold drying type all-in-one dryer"
+        },
+        {
+          "href": "/Dryer/Multi-functional-cold-drying-type-all-in-one-dryer_27237.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752823088382311.webp",
+          "title": "Multi-functional cold drying type all-in-one dryer"
+        },
+        {
+          "href": "/Dryer/Multi-functional-cold-drying-type-all-in-one-dryer_27235.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752820928618478.webp",
+          "title": "Multi-functional cold drying type all-in-one dryer"
+        },
+        {
+          "href": "/Dryer/Drying-type-integrated-dryer_27232.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752831606131316.webp",
+          "title": "Drying type integrated dryer"
+        },
+        {
+          "href": "/Dryer/Dehumidification-type-integrated-dryer_27230.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752820928941186.webp",
+          "title": "Dehumidification type integrated dryer"
+        }
+      ]
+    },
+    {
+      "label": "Stir-fry machine",
+      "explore": "/Stir-fry-machine",
+      "exploreLabel": "Explore more",
+      "products": [
+        {
+          "href": "/Stir-fry-machine/36-Countertop-Stir-Fryer-Induction_27211.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752805949699389.webp",
+          "title": "36 Countertop Stir-Fryer (Induction)"
+        },
+        {
+          "href": "/Stir-fry-machine/36-Countertop-Stir-Fryer-Gas_27210.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752805841587146.webp",
+          "title": "36 Countertop Stir-Fryer (Gas)"
+        },
+        {
+          "href": "/Stir-fry-machine/36-Dual-Head-Cabinet-Model-Gas_27205.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804841162315.webp",
+          "title": "36 Dual-Head Cabinet Model (Gas)"
+        },
+        {
+          "href": "/Stir-fry-machine/30-Countertop-Stir-Fryer-Gas_27203.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804687847330.webp",
+          "title": "30 Countertop Stir-Fryer (Gas)"
+        },
+        {
+          "href": "/Stir-fry-machine/30-Countertop-Stir-Fryer-Induction_27201.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804608420450.webp",
+          "title": "30 Countertop Stir-Fryer (Induction)"
+        },
+        {
+          "href": "/Stir-fry-machine/30-Sink-Induction_27200.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804524101506.webp",
+          "title": "30 Sink (Induction)"
+        },
+        {
+          "href": "/Stir-fry-machine/30-Sink-Gas_27199.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804416730916.webp",
+          "title": "30 Sink (Gas)"
+        },
+        {
+          "href": "/Stir-fry-machine/30-Dual-Head-Cabinet-Model-Induction_27198.html",
+          "img": "/upload/images/company/6105/other/2025/07/18/1752804331526759.webp",
+          "title": "30 Dual-Head Cabinet Model (Induction)"
+        }
+      ]
+    }
+  ],
+  "serverItems": [
+    {
+      "img": "/upload/images/company/6105/other/2025/07/18/1752827006864246.webp",
+      "title": "Location advantage",
+      "desc": "Danzao Industrial Zone, Foshan City, Guangdong Province, China"
+    },
+    {
+      "img": "/upload/images/company/6105/other/2025/07/18/1752827006407560.webp",
+      "title": "Perfect equipments",
+      "desc": "has a variety of production equipments, which can meet the different needs of different customers."
+    },
+    {
+      "img": "/upload/images/company/6105/other/2025/07/18/1752827006238246.webp",
+      "title": "Technological advantage",
+      "desc": "emphasizes on technological research and innovation, and is able to provide customers with high-quality products and technological solutions."
+    },
+    {
+      "img": "/upload/images/company/6105/other/2025/07/18/1752827006705362.webp",
+      "title": "Strict quality control",
+      "desc": "Strictly control the quality of manufacturing and installation to ensure that product quality meets high standards"
+    }
+  ],
+  "adv": {
+    "img": "/template/A-70/static/picture/adv-img.webp",
+    "label": "Company advantages",
+    "subtitle": "Serving customers with the principles of integrity, harmony, practicality, innovation, and win-win cooperation",
+    "items": [
+      {
+        "title": "Service guarantee",
+        "text": "Having a strong team, winning customer trust with quality! Just to make customers worry free and at ease"
+      },
+      {
+        "title": "Professional team",
+        "text": "Our professional service team provides you with 7 * 24-hour one-stop service. Your satisfaction is our support"
+      },
+      {
+        "title": "Experienced",
+        "text": "Our team members have been engaged in this industry for many years and have accumulated rich experience, which can provide you with comprehensive and reliable services"
+      },
+      {
+        "title": "Good reputation",
+        "text": "We have received unanimous praise from customers for our high-quality service and good reputation"
+      },
+      {
+        "title": "Quick response",
+        "text": "Professional customer service is available 24/7 online, with quick response and the ability to quickly solve your urgent needs"
+      }
+    ]
+  },
+  "cases": {
+    "label": "Excellent Cases",
+    "subtitle": "Intelligent Food Machinery, Qianshuo Pioneers Freshness into the Future",
+    "imgs": [
+      "/upload/images/company/6105/certificate/2025/07/17/1752737643604128.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724145238253.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724122997994.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724077430962.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724066120258.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724040440376.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752724024817446.webp",
+      "/upload/images/company/6105/certificate/2025/07/17/1752723998761155.webp"
+    ]
+  },
+  "news": {
+    "label": "News & Updates",
+    "subtitle": "Our Lastest Blog & Knowledge",
+    "items": [
+      {
+        "date": "26 Mar, 2026",
+        "href": "/articles/Same-Product-2X-Profit-Sun-Drying-vs-Machine-Drying-in-2026_6141.html",
+        "title": "Same Product, 2X Profit: Sun Drying vs Machine Drying in 2026",
+        "excerpt": "Discover the key differences between sun drying and machine drying in 2026. Learn how modern food drying technology can improve product quality, ensure consistency, and help you achieve higher profits with the same raw materials.",
+        "img": "/upload/images/company/6105/baseset/2026/03/26/1774489162102853.webp"
+      },
+      {
+        "date": "24 Mar, 2026",
+        "href": "/articles/How-to-Avoid-Overpaying-for-a-Food-Dryer-7-Costly-Mistakes-Buyers-Make_6113.html",
+        "title": "How to Avoid Overpaying for a Food Dryer: 7 Costly Mistakes Buyers Make",
+        "excerpt": "Avoid overpaying for a food dryer by understanding the most common mistakes buyers make. This guide reveals how to choose the right drying machine based on capacity, energy consumption, airflow design, and ROI—helping you make a smarter investment and maximize your profits.",
+        "img": "/upload/images/company/6105/baseset/2026/03/24/1774315257974524.webp"
+      },
+      {
+        "date": "20 Mar, 2026",
+        "href": "/articles/Complete-Drying-Solution-for-Tomatoes-Apricots-From-Fresh-Processing-to-Packaging-Step-by-Step-Guide_6096.html",
+        "title": "Complete Drying Solution for Tomatoes & Apricots: From Fresh Processing to Packaging (Step-by-Step Guide)",
+        "excerpt": "Start a profitable dried tomato and apricot business with the right drying solution. Explore step-by-step processing, equipment recommendations, and cost-saving tips for commercial success.",
+        "img": "/upload/images/company/6105/baseset/2026/03/20/1773994064616547.webp"
+      },
+      {
+        "date": "18 Mar, 2026",
+        "href": "/articles/Maximize-Profit-and-Quality-The-Ultimate-Guide-to-Choosing-the-Perfect-Commercial-Food-Dryer_6075.html",
+        "title": "Maximize Profit and Quality: The Ultimate Guide to Choosing the Perfect Commercial Food Dryer",
+        "excerpt": "Choosing the right commercial food dryer is essential for improving product quality and maximizing profit. This guide helps you understand key factors such as heating methods, airflow, energy efficiency, and capacity, so you can select the best drying solution for your business and achieve consistent, high-value results.",
+        "img": "/upload/images/company/6105/baseset/2026/03/18/1773798120666335.webp"
+      },
+      {
+        "date": "13 Mar, 2026",
+        "href": "/articles/How-to-Choose-the-Right-Temperature-for-Drying-Different-Foods_6047.html",
+        "title": "How to Choose the Right Temperature for Drying Different Foods",
+        "excerpt": "Discover the optimal drying temperature for different foods. Improve product quality, reduce energy costs, and optimize your commercial food drying process.",
+        "img": "/upload/images/company/6105/baseset/2026/03/13/1773366476933430.webp"
+      },
+      {
+        "date": "10 Mar, 2026",
+        "href": "/articles/Best-Foods-to-Dry-for-Profit-12-High-Margin-Products-for-Commercial-Food-Dryers_6017.html",
+        "title": "Best Foods to Dry for Profit: 12 High-Margin Products for Commercial Food Dryers",
+        "excerpt": "Discover the 12 most profitable foods to dry using a commercial food dryer. Learn how fruits, herbs, seafood, and spices can increase value and create profitable food processing businesses.",
+        "img": "/upload/images/company/6105/baseset/2026/03/10/1773124491536796.webp"
+      },
+      {
+        "date": "05 Mar, 2026",
+        "href": "/articles/How-Much-Does-a-Commercial-Food-Dryer-Cost-in-2026-Complete-Buyer-Guide_5990.html",
+        "title": "How Much Does a Commercial Food Dryer Cost in 2026? (Complete Buyer Guide)",
+        "excerpt": "Discover how much a commercial food dryer costs in 2026. Compare price ranges, electricity usage, and ROI to choose the right drying machine for your business.",
+        "img": "/upload/images/company/6105/baseset/2026/03/05/1772692678353976.webp"
+      },
+      {
+        "date": "03 Feb, 2026",
+        "href": "/articles/How-to-Start-a-Profitable-Dried-Fruit-Business-with-a-Commercial-Food-Dryer_5884.html",
+        "title": "How to Start a Profitable Dried Fruit Business with a Commercial Food Dryer",
+        "excerpt": "Start a profitable dried fruit business with a commercial food dryer. Learn the processing steps, best fruits to choose, market opportunities, and how low-temperature drying increases product value, shelf life, and export potential.",
+        "img": "/upload/images/company/6105/baseset/2026/02/03/1770113081668779.webp"
+      },
+      {
+        "date": "30 Jan, 2026",
+        "href": "/articles/Food-Drying-ROI-How-to-Calculate-Payback-Time-Before-Investing-in-a-Commercial-Dryer_5845.html",
+        "title": "Food Drying ROI: How to Calculate Payback Time Before Investing in a Commercial Dryer",
+        "excerpt": "Learn how to calculate ROI and payback time before investing in a commercial food dryer. Discover the key factors that impact profit, energy cost, and product value to make a smart drying equipment investment decision.",
+        "img": "/upload/images/company/6105/baseset/2026/01/30/1769738215777710.webp"
+      },
+      {
+        "date": "27 Jan, 2026",
+        "href": "/articles/Food-Safety-in-Drying-How-to-Prevent-Contamination-in-Commercial-Food-Dryers_5802.html",
+        "title": "Food Safety in Drying: How to Prevent Contamination in Commercial Food Dryers",
+        "excerpt": "Learn how to prevent contamination in commercial food drying. Discover key food safety risks, hygienic dryer design features, and how modern drying systems support safe, high-quality production.",
+        "img": "/upload/images/company/6105/baseset/2026/01/27/1769482447468251.webp"
+      },
+      {
+        "date": "21 Jan, 2026",
+        "href": "/articles/Hidden-Energy-Costs-in-Food-Drying-and-How-to-Reduce-Them-by-30_5711.html",
+        "title": "Hidden Energy Costs in Food Drying—and How to Reduce Them by 30%",
+        "excerpt": "Hidden energy costs are silently increasing food drying expenses. Learn where energy is wasted in food drying systems and how to reduce electricity consumption by up to 30% with smarter drying technology and system design.",
+        "img": "/upload/images/company/6105/baseset/2026/01/21/1768976305829860.webp"
+      },
+      {
+        "date": "19 Jan, 2026",
+        "href": "/articles/How-Moisture-Content-Determines-Drying-Time-Energy-Cost-and-Final-Quality_5688.html",
+        "title": "How Moisture Content Determines Drying Time, Energy Cost, and Final Quality？",
+        "excerpt": "Moisture content is the hidden factor behind drying time, energy cost, and final product quality. Learn how commercial food processors achieve consistent drying results through moisture-based process control.",
+        "img": "/upload/images/company/6105/baseset/2026/01/19/1768792295598683.webp"
+      }
+    ]
+  }
+}

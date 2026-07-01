@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Hjem",
+    "about": "Om os",
+    "products": "Produkter",
+    "workshops": "Workshops",
+    "case": "Sag",
+    "news": "Nyheder",
+    "contacts": "Kontakter"
+  },
+  "categories": {
+    "Cleaning-machine": "Vegetabilsk skive",
+    "Vegetable-slicer": "Vegetabilsk skærer",
+    "Meat-cutter": "Kødskæremaskine",
+    "Dryer": "Madtørringskammer",
+    "Stir-fry-machine": "Røre-stegemaskine",
+    "Slaughtering-equipment": "Slagteudstyr"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Udstyr til slagtning af kyllinger",
+    "Small-Capacity-Standalone-Equipment": "Enkeltstående udstyr med lille kapacitet",
+    "Live-Poultry-Conveying-Equipment": "Levende fjerkrætransportudstyr",
+    "Scalding---Plucking-Equipment": "Skoldning & Plukkeudstyr",
+    "Chicken-Feet-By-product-Processing-Equipment": "Kyllingefødder ved-produktbehandlingsudstyr",
+    "Cleaning---Pre-cooling-Equipment": "Rengøring & Pre-køleudstyr",
+    "-Cutting--Weighing---Packaging-Equipment": "Skæring, Vejning & Emballage udstyr",
+    "Spare-Parts---Supporting-Equipment": "Reservedele & Understøttende udstyr",
+    "Internal-Organs---By-product-Treatment-Equipment": "Indre Organer & Af-produkt Behandlingsudstyr"
+  },
+  "headerCta": "Kom i kontakt",
+  "cooperate": {
+    "title": "Samarbejde med os!",
+    "subtitle": "Ser frem til at arbejde sammen med dig",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Efterlad besked"
+  },
+  "footer": {
+    "products": "Produkter",
+    "quickLinks": "Hurtige links",
+    "contactUs": "Kontakt os",
+    "followTitle": "Følg os",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Kontakt os",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Hjem",
+    "products": "Produkter",
+    "followUs": "Følg os",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

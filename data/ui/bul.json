@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Начало",
+    "about": "За нас",
+    "products": "Продукти",
+    "workshops": "Работилници",
+    "case": "Случай",
+    "news": "Новини",
+    "contacts": "Контакти"
+  },
+  "categories": {
+    "Cleaning-machine": "Зеленчукова шайба",
+    "Vegetable-slicer": "Резачка за зеленчуци",
+    "Meat-cutter": "Машина за месо",
+    "Dryer": "Камера за сушене на храна",
+    "Stir-fry-machine": "Разбъркайте-Fry Machine",
+    "Slaughtering-equipment": "Оборудване за клане"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Оборудване за клане на пилета",
+    "Small-Capacity-Standalone-Equipment": "Самостоятелно оборудване с малък капацитет",
+    "Live-Poultry-Conveying-Equipment": "Оборудване за транспортиране на живи птици",
+    "Scalding---Plucking-Equipment": "Попарване & Оборудване за скубане",
+    "Chicken-Feet-By-product-Processing-Equipment": "Пилешки крачета от-Оборудване за обработка на продукта",
+    "Cleaning---Pre-cooling-Equipment": "Почистване & предварително-охлаждащо оборудване",
+    "-Cutting--Weighing---Packaging-Equipment": "Рязане, претегляне & Опаковъчно оборудване",
+    "Spare-Parts---Supporting-Equipment": "Резервни части & Поддържащо оборудване",
+    "Internal-Organs---By-product-Treatment-Equipment": "Вътрешни органи & от-Оборудване за третиране на продукти"
+  },
+  "headerCta": "Свържете се",
+  "cooperate": {
+    "title": "Сътрудничи с нас!",
+    "subtitle": "Очаквам с нетърпение да работя с вас",
+    "chatOnline": "Чат онлайн",
+    "leaveMessage": "Оставете съобщение"
+  },
+  "footer": {
+    "products": "Продукти",
+    "quickLinks": "Бързи връзки",
+    "contactUs": "Свържете се с нас",
+    "followTitle": "Следвайте ни",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Свържете се с нас",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Начало",
+    "products": "Продукти",
+    "followUs": "Следвайте ни",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "about": "Desprenoi",
+    "products": "Produse",
+    "workshops": "Ateliere",
+    "case": "Caz",
+    "news": "Ştiri",
+    "contacts": "Contacte"
+  },
+  "categories": {
+    "Cleaning-machine": "Mașină de spălat legume",
+    "Vegetable-slicer": "Cutter de legume",
+    "Meat-cutter": "Mașină Cuttin din carne",
+    "Dryer": "Camera de uscare a alimentelor",
+    "Stir-fry-machine": "Se amestecă-Fry Machine",
+    "Slaughtering-equipment": "Echipament de sacrificare"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Echipament pentru sacrificarea puilor",
+    "Small-Capacity-Standalone-Equipment": "Echipament autonom de capacitate mică",
+    "Live-Poultry-Conveying-Equipment": "Echipamente de transport păsări vii",
+    "Scalding---Plucking-Equipment": "Opărire & Echipament de smulgere",
+    "Chicken-Feet-By-product-Processing-Equipment": "Picioare De Pui De-Echipamente de prelucrare a produselor",
+    "Cleaning---Pre-cooling-Equipment": "Curatenie & Pre-Echipamente de răcire",
+    "-Cutting--Weighing---Packaging-Equipment": "Tăiere, cântărire & Echipamente de ambalare",
+    "Spare-Parts---Supporting-Equipment": "Piese de schimb & Echipamente de sprijin",
+    "Internal-Organs---By-product-Treatment-Equipment": "Organe interne & De către-Echipamente de tratare a produsului"
+  },
+  "headerCta": "Luați legătura",
+  "cooperate": {
+    "title": "Cooperează cunoi!",
+    "subtitle": "Aștept cunerăbdare să lucrez cu tine",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Lăsați mesajul"
+  },
+  "footer": {
+    "products": "Produse",
+    "quickLinks": "Link -uri rapide",
+    "contactUs": "Contactaţi-ne",
+    "followTitle": "Urmați-ne",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-e -mail",
+      "phone": "Telefon",
+      "website": "Site -ul web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contactaţi-ne",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Acasă",
+    "products": "Produse",
+    "followUs": "Urmați-ne",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

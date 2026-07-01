@@ -1,0 +1,2252 @@
+[
+  {
+    "slug": "Cleaning-machine",
+    "lang": "en",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "en",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "en",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "en",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "en",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "en",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "en",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "en",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "en",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "en",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "en",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "en",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "en",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "en",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "en",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "jp",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "jp",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "jp",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "jp",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "jp",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "jp",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "jp",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "jp",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "jp",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "jp",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "jp",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "jp",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "jp",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "jp",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "jp",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "kor",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "kor",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "kor",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "kor",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "kor",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "kor",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "kor",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "kor",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "kor",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "kor",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "kor",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "kor",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "kor",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "kor",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "kor",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "fra",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "fra",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "fra",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "fra",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "fra",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "fra",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "fra",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "fra",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "fra",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "fra",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "fra",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "fra",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "fra",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "fra",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "fra",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "spa",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "spa",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "spa",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "spa",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "spa",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "spa",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "spa",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "spa",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "spa",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "spa",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "spa",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "spa",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "spa",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "spa",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "spa",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "th",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "th",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "th",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "th",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "th",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "th",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "th",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "th",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "th",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "th",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "th",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "th",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "th",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "th",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "th",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "ara",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "ara",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "ara",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "ara",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "ara",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "ara",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "ara",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "ara",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "ara",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "ara",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "ara",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "ara",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "ara",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "ara",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "ara",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "ru",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "ru",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "ru",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "ru",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "ru",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "ru",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "ru",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "ru",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "ru",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "ru",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "ru",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "ru",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "ru",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "ru",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "ru",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "pt",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "pt",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "pt",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "pt",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "pt",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "pt",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "pt",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "pt",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "pt",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "pt",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "pt",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "pt",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "pt",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "pt",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "pt",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "de",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "de",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "de",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "de",
+    "products": 5
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "de",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "de",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "de",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "de",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "de",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "de",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "de",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "de",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "de",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "de",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "de",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "it",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "it",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "it",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "it",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "it",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "it",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "it",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "it",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "it",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "it",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "it",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "it",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "it",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "it",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "it",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "el",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "el",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "el",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "el",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "el",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "el",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "el",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "el",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "el",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "el",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "el",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "el",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "el",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "el",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "el",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "nl",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "nl",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "nl",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "nl",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "nl",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "nl",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "nl",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "nl",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "nl",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "nl",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "nl",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "nl",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "nl",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "nl",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "nl",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "pl",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "pl",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "pl",
+    "products": 9
+  },
+  {
+    "slug": "Dryer",
+    "lang": "pl",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "pl",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "pl",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "pl",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "pl",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "pl",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "pl",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "pl",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "pl",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "pl",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "pl",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "pl",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "bul",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "bul",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "bul",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "bul",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "bul",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "bul",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "bul",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "bul",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "bul",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "bul",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "bul",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "bul",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "bul",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "bul",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "bul",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "est",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "est",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "est",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "est",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "est",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "est",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "est",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "est",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "est",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "est",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "est",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "est",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "est",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "est",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "est",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "dan",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "dan",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "dan",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "dan",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "dan",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "dan",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "dan",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "dan",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "dan",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "dan",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "dan",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "dan",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "dan",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "dan",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "dan",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "fin",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "fin",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "fin",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "fin",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "fin",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "fin",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "fin",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "fin",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "fin",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "fin",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "fin",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "fin",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "fin",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "fin",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "fin",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "cs",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "cs",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "cs",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "cs",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "cs",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "cs",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "cs",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "cs",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "cs",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "cs",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "cs",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "cs",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "cs",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "cs",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "cs",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "rom",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "rom",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "rom",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "rom",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "rom",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "rom",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "rom",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "rom",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "rom",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "rom",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "rom",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "rom",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "rom",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "rom",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "rom",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "swe",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "swe",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "swe",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "swe",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "swe",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "swe",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "swe",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "swe",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "swe",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "swe",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "swe",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "swe",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "swe",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "swe",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "swe",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "hu",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "hu",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "hu",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "hu",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "hu",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "hu",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "hu",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "hu",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "hu",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "hu",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "hu",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "hu",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "hu",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "hu",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "hu",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "vie",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "vie",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "vie",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "vie",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "vie",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "vie",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "vie",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "vie",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "vie",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "vie",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "vie",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "vie",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "vie",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "vie",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "vie",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "tr",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "tr",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "tr",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "tr",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "tr",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "tr",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "tr",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "tr",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "tr",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "tr",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "tr",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "tr",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "tr",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "tr",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "tr",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "ben",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "ben",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "ben",
+    "products": 9
+  },
+  {
+    "slug": "Dryer",
+    "lang": "ben",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "ben",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "ben",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "ben",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "ben",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "ben",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "ben",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "ben",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "ben",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "ben",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "ben",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "ben",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "id",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "id",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "id",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "id",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "id",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "id",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "id",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "id",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "id",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "id",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "id",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "id",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "id",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "id",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "id",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "km",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "km",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "km",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "km",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "km",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "km",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "km",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "km",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "km",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "km",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "km",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "km",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "km",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "km",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "km",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "ms",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "ms",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "ms",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "ms",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "ms",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "ms",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "ms",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "ms",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "ms",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "ms",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "ms",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "ms",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "ms",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "ms",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "ms",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "my",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "my",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "my",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "my",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "my",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "my",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "my",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "my",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "my",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "my",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "my",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "my",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "my",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "my",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "my",
+    "products": 2
+  },
+  {
+    "slug": "Cleaning-machine",
+    "lang": "uk",
+    "products": 2
+  },
+  {
+    "slug": "Vegetable-slicer",
+    "lang": "uk",
+    "products": 6
+  },
+  {
+    "slug": "Meat-cutter",
+    "lang": "uk",
+    "products": 10
+  },
+  {
+    "slug": "Dryer",
+    "lang": "uk",
+    "products": 6
+  },
+  {
+    "slug": "Stir-fry-machine",
+    "lang": "uk",
+    "products": 12
+  },
+  {
+    "slug": "Slaughtering-equipment",
+    "lang": "uk",
+    "products": 12
+  },
+  {
+    "slug": "Chicken-Slaughtering-Equipment",
+    "lang": "uk",
+    "products": 10
+  },
+  {
+    "slug": "Small-Capacity-Standalone-Equipment",
+    "lang": "uk",
+    "products": 8
+  },
+  {
+    "slug": "Live-Poultry-Conveying-Equipment",
+    "lang": "uk",
+    "products": 2
+  },
+  {
+    "slug": "Scalding---Plucking-Equipment",
+    "lang": "uk",
+    "products": 3
+  },
+  {
+    "slug": "Chicken-Feet-By-product-Processing-Equipment",
+    "lang": "uk",
+    "products": 4
+  },
+  {
+    "slug": "Cleaning---Pre-cooling-Equipment",
+    "lang": "uk",
+    "products": 2
+  },
+  {
+    "slug": "-Cutting--Weighing---Packaging-Equipment",
+    "lang": "uk",
+    "products": 4
+  },
+  {
+    "slug": "Spare-Parts---Supporting-Equipment",
+    "lang": "uk",
+    "products": 10
+  },
+  {
+    "slug": "Internal-Organs---By-product-Treatment-Equipment",
+    "lang": "uk",
+    "products": 2
+  }
+]

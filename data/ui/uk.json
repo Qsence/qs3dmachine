@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Домашній",
+    "about": "Про нас",
+    "products": "Продукція",
+    "workshops": "Семінари",
+    "case": "Випадок",
+    "news": "Новини",
+    "contacts": "Контакти"
+  },
+  "categories": {
+    "Cleaning-machine": "Овочева пральна машина",
+    "Vegetable-slicer": "Овочевий різак",
+    "Meat-cutter": "М’ясна машина",
+    "Dryer": "Камера сушіння їжі",
+    "Stir-fry-machine": "Перемішувати-Машина",
+    "Slaughtering-equipment": "Забійне обладнання"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Обладнання для забою курей",
+    "Small-Capacity-Standalone-Equipment": "Автономне обладнання малої місткості",
+    "Live-Poultry-Conveying-Equipment": "Обладнання для транспортування живої птиці",
+    "Scalding---Plucking-Equipment": "Ошпарювання & Обладнання для вищипування",
+    "Chicken-Feet-By-product-Processing-Equipment": "Курячі лапки Автор-Обладнання для обробки продукції",
+    "Cleaning---Pre-cooling-Equipment": "прибирання & попередньо-холодильне обладнання",
+    "-Cutting--Weighing---Packaging-Equipment": "Нарізка, зважування & Пакувальне обладнання",
+    "Spare-Parts---Supporting-Equipment": "Запчастини & Допоміжне обладнання",
+    "Internal-Organs---By-product-Treatment-Equipment": "Внутрішні органи & за-Обладнання для обробки продукту"
+  },
+  "headerCta": "Зв’яжіться",
+  "cooperate": {
+    "title": "Співпрацюйте з нами!",
+    "subtitle": "З нетерпінням чекаємо роботи з вами",
+    "chatOnline": "Чат в Інтернеті",
+    "leaveMessage": "Залиште повідомлення"
+  },
+  "footer": {
+    "products": "Продукція",
+    "quickLinks": "Швидкі посилання",
+    "contactUs": "Зв’яжіться з нами",
+    "followTitle": "Слідуйте за нами",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Зв’яжіться з нами",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Домашній",
+    "products": "Продукція",
+    "followUs": "Слідуйте за нами",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

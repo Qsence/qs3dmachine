@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "বাড়ি",
+    "about": "আমাদের সম্পর্কে",
+    "products": "পণ্য",
+    "workshops": "কর্মশালা",
+    "case": "কেস",
+    "news": "খবর",
+    "contacts": "পরিচিতি"
+  },
+  "categories": {
+    "Cleaning-machine": "উদ্ভিজ্জ ওয়াশার",
+    "Vegetable-slicer": "উদ্ভিজ্জ কাটার",
+    "Meat-cutter": "মাংস কাটিন মেশিন",
+    "Dryer": "খাদ্য শুকানোর চেম্বার",
+    "Stir-fry-machine": "নাড়ুন-ফ্রাই মেশিন",
+    "Slaughtering-equipment": "জবাই করার সরঞ্জাম"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "মুরগি জবাই করার সরঞ্জাম",
+    "Small-Capacity-Standalone-Equipment": "ছোট ক্ষমতা স্বতন্ত্র সরঞ্জাম",
+    "Live-Poultry-Conveying-Equipment": "লাইভ পোল্ট্রি কনভেয়িং ইকুইপমেন্ট",
+    "Scalding---Plucking-Equipment": "স্কাল্ডিং & প্লাকিং সরঞ্জাম",
+    "Chicken-Feet-By-product-Processing-Equipment": "চিকেন ফুট বাই-পণ্য প্রক্রিয়াকরণ সরঞ্জাম",
+    "Cleaning---Pre-cooling-Equipment": "ক্লিনিং & প্রি-শীতল সরঞ্জাম",
+    "-Cutting--Weighing---Packaging-Equipment": "কাটিং, ওজন করা & প্যাকেজিং সরঞ্জাম",
+    "Spare-Parts---Supporting-Equipment": "খুচরা যন্ত্রাংশ & সহায়ক সরঞ্জাম",
+    "Internal-Organs---By-product-Treatment-Equipment": "অভ্যন্তরীণ অঙ্গ & দ্বারা-পণ্য চিকিত্সা সরঞ্জাম"
+  },
+  "headerCta": "যোগাযোগ পেতে",
+  "cooperate": {
+    "title": "আমাদের সাথে সহযোগিতা করুন!",
+    "subtitle": "আপনার সাথে কাজ করার অপেক্ষায় রয়েছি",
+    "chatOnline": "অনলাইন চ্যাট",
+    "leaveMessage": "বার্তা দিন"
+  },
+  "footer": {
+    "products": "পণ্য",
+    "quickLinks": "দ্রুত লিঙ্ক",
+    "contactUs": "আমাদের সাথে যোগাযোগ করুন",
+    "followTitle": "আমাদের অনুসরণ করুন",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "আমাদের সাথে যোগাযোগ করুন",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "বাড়ি",
+    "products": "পণ্য",
+    "followUs": "আমাদের অনুসরণ করুন",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

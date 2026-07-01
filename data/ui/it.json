@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Casa",
+    "about": "Chi siamo",
+    "products": "Prodotti",
+    "workshops": "Workshop",
+    "case": "Caso",
+    "news": "Notizia",
+    "contacts": "Contatti"
+  },
+  "categories": {
+    "Cleaning-machine": "Rondella vegetale",
+    "Vegetable-slicer": "Cutter di verdure",
+    "Meat-cutter": "Macchina da taglio di carne",
+    "Dryer": "Camera di asciugatura del cibo",
+    "Stir-fry-machine": "Mescolata-macchina fritta",
+    "Slaughtering-equipment": "Attrezzature per la macellazione"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Attrezzatura per la macellazione del pollo",
+    "Small-Capacity-Standalone-Equipment": "Attrezzatura autonoma di piccola capacità",
+    "Live-Poultry-Conveying-Equipment": "Attrezzature per il trasporto di pollame vivo",
+    "Scalding---Plucking-Equipment": "Scottatura & Attrezzatura per spiumatura",
+    "Chicken-Feet-By-product-Processing-Equipment": "Zampe di gallina-Attrezzature per la lavorazione del prodotto",
+    "Cleaning---Pre-cooling-Equipment": "Pulizia & Pre-Attrezzatura di raffreddamento",
+    "-Cutting--Weighing---Packaging-Equipment": "Taglio, pesatura & Attrezzature per l'imballaggio",
+    "Spare-Parts---Supporting-Equipment": "Pezzi di ricambio & Attrezzatura di supporto",
+    "Internal-Organs---By-product-Treatment-Equipment": "Organi interni & Di-Apparecchiature per il trattamento del prodotto"
+  },
+  "headerCta": "Mettiti in contatto",
+  "cooperate": {
+    "title": "Cooperare connoi!",
+    "subtitle": "Non vedo l'ora di lavorare con te",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Lasciare il messaggio"
+  },
+  "footer": {
+    "products": "Prodotti",
+    "quickLinks": "Collegamenti rapidi",
+    "contactUs": "Contattaci",
+    "followTitle": "Seguici",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefono",
+      "website": "Sito web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contattaci",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Casa",
+    "products": "Prodotti",
+    "followUs": "Seguici",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

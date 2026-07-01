@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Otthon",
+    "about": "Rólunk",
+    "products": "Termékek",
+    "workshops": "Műhely",
+    "case": "Ügy",
+    "news": "Hír",
+    "contacts": "Kapcsolattartó"
+  },
+  "categories": {
+    "Cleaning-machine": "Zöldségmosó",
+    "Vegetable-slicer": "Zöldségvágó",
+    "Meat-cutter": "Húsvágó gép",
+    "Dryer": "Élelmiszer -szárító kamra",
+    "Stir-fry-machine": "Keverés-sült gép",
+    "Slaughtering-equipment": "Vágóberendezések"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Csirkevágó berendezések",
+    "Small-Capacity-Standalone-Equipment": "Kis kapacitású önálló berendezés",
+    "Live-Poultry-Conveying-Equipment": "Élő baromfi szállító berendezések",
+    "Scalding---Plucking-Equipment": "Forrázás & Kopasztóberendezés",
+    "Chicken-Feet-By-product-Processing-Equipment": "Chicken Feet By-termékfeldolgozó berendezések",
+    "Cleaning---Pre-cooling-Equipment": "Tisztítás & Pre-hűtőberendezés",
+    "-Cutting--Weighing---Packaging-Equipment": "Vágás, súlymérés & Csomagoló berendezések",
+    "Spare-Parts---Supporting-Equipment": "Pótalkatrészek & Támogató berendezések",
+    "Internal-Organs---By-product-Treatment-Equipment": "Belső szervek & által-termék Kezelő berendezések"
+  },
+  "headerCta": "Vegye fel a kapcsolatot",
+  "cooperate": {
+    "title": "Együttműködj velünk!",
+    "subtitle": "Alig várom, hogy veled dolgozzon",
+    "chatOnline": "Csevegés online",
+    "leaveMessage": "Elhagyja az üzenetet"
+  },
+  "footer": {
+    "products": "Termékek",
+    "quickLinks": "Gyors linkek",
+    "contactUs": "Vegye fel velünk a kapcsolatot",
+    "followTitle": "Kövessen minket",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Weboldal"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Vegye fel velünk a kapcsolatot",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Otthon",
+    "products": "Termékek",
+    "followUs": "Kövessen minket",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

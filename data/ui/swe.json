@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Hem",
+    "about": "Om oss",
+    "products": "Produkt",
+    "workshops": "Workshops",
+    "case": "Fall",
+    "news": "Nybörjare",
+    "contacts": "Kontakter"
+  },
+  "categories": {
+    "Cleaning-machine": "Grönsakstvätt",
+    "Vegetable-slicer": "Grönsaksskärare",
+    "Meat-cutter": "Köttkuttinmaskin",
+    "Dryer": "Mattorkningskammare",
+    "Stir-fry-machine": "Uppståndelse-stekmaskin",
+    "Slaughtering-equipment": "Slaktutrustning"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Utrustning för slakt av kyckling",
+    "Small-Capacity-Standalone-Equipment": "Fristående utrustning med liten kapacitet",
+    "Live-Poultry-Conveying-Equipment": "Transportutrustning för levande fjäderfä",
+    "Scalding---Plucking-Equipment": "Skållning & Plockningsutrustning",
+    "Chicken-Feet-By-product-Processing-Equipment": "Kycklingfötter By-produktbearbetningsutrustning",
+    "Cleaning---Pre-cooling-Equipment": "Städning & Pre-kylutrustning",
+    "-Cutting--Weighing---Packaging-Equipment": "Kapning, vägning & Förpackningsutrustning",
+    "Spare-Parts---Supporting-Equipment": "Reservdelar & Stödutrustning",
+    "Internal-Organs---By-product-Treatment-Equipment": "Inre organ & Av-produkt Behandlingsutrustning"
+  },
+  "headerCta": "Komma i kontakt med",
+  "cooperate": {
+    "title": "Samarbeta med oss!",
+    "subtitle": "Ser fram emot att arbeta med dig",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Lämna meddelandet"
+  },
+  "footer": {
+    "products": "Produkt",
+    "quickLinks": "Snabblänkar",
+    "contactUs": "Kontakta oss",
+    "followTitle": "Följ oss",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Webbplats"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Kontakta oss",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Hem",
+    "products": "Produkt",
+    "followUs": "Följ oss",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

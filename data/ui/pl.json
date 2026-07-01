@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Dom",
+    "about": "Onas",
+    "products": "Produkty",
+    "workshops": "Warsztaty",
+    "case": "Sprawa",
+    "news": "Aktualności",
+    "contacts": "Łączność"
+  },
+  "categories": {
+    "Cleaning-machine": "Podkładka warzywna",
+    "Vegetable-slicer": "Noża do warzyw",
+    "Meat-cutter": "MASZCZ MAŁĄ CUTTIN",
+    "Dryer": "Komora do suszenia żywności",
+    "Stir-fry-machine": "Zamieszać-Smarek",
+    "Slaughtering-equipment": "Sprzęt do uboju"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Sprzęt do uboju kurczaków",
+    "Small-Capacity-Standalone-Equipment": "Samodzielny sprzęt o małej pojemności",
+    "Live-Poultry-Conveying-Equipment": "Sprzęt do przenoszenia żywego drobiu",
+    "Scalding---Plucking-Equipment": "Oparzenie & Sprzęt do wyrywania",
+    "Chicken-Feet-By-product-Processing-Equipment": "Stopy Kurczaka By-Sprzęt do przetwarzania produktu",
+    "Cleaning---Pre-cooling-Equipment": "Czyszczenie & Przed-Sprzęt chłodzący",
+    "-Cutting--Weighing---Packaging-Equipment": "Cięcie, ważenie & Sprzęt do pakowania",
+    "Spare-Parts---Supporting-Equipment": "Części zamienne & Sprzęt pomocniczy",
+    "Internal-Organs---By-product-Treatment-Equipment": "Organy wewnętrzne & Przez-Sprzęt do obróbki produktów"
+  },
+  "headerCta": "Skontaktuj się",
+  "cooperate": {
+    "title": "Współpracuj znami!",
+    "subtitle": "Nie mogę się doczekać współpracy z Tobą",
+    "chatOnline": "Czat online",
+    "leaveMessage": "Zostaw wiadomość"
+  },
+  "footer": {
+    "products": "Produkty",
+    "quickLinks": "Szybkie linki",
+    "contactUs": "Skontaktuj się znami",
+    "followTitle": "Podążaj zanami",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Skontaktuj się znami",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Dom",
+    "products": "Produkty",
+    "followUs": "Podążaj zanami",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "家",
+    "about": "私たちについて",
+    "products": "製品",
+    "workshops": "ワークショップ",
+    "case": "場合",
+    "news": "ニュース",
+    "contacts": "連絡先"
+  },
+  "categories": {
+    "Cleaning-machine": "野菜洗濯機",
+    "Vegetable-slicer": "野菜カッター",
+    "Meat-cutter": "肉カッティンマシン",
+    "Dryer": "食品乾燥チャンバー",
+    "Stir-fry-machine": "かき混ぜる-フライマシン",
+    "Slaughtering-equipment": "屠殺設備"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "鶏の屠殺設備",
+    "Small-Capacity-Standalone-Equipment": "小容量スタンドアロン機器",
+    "Live-Poultry-Conveying-Equipment": "生きた家禽輸送装置",
+    "Scalding---Plucking-Equipment": "やけど & 摘採装置",
+    "Chicken-Feet-By-product-Processing-Equipment": "チキンフィート-製品加工設備",
+    "Cleaning---Pre-cooling-Equipment": "クリーニング & 前-冷却装置",
+    "-Cutting--Weighing---Packaging-Equipment": "切断、計量 & 包装設備",
+    "Spare-Parts---Supporting-Equipment": "スペアパーツ & サポート機器",
+    "Internal-Organs---By-product-Treatment-Equipment": "内臓 & によって-製品 処理装置"
+  },
+  "headerCta": "連絡してください",
+  "cooperate": {
+    "title": "私たちと協力してください！",
+    "subtitle": "あなたと一緒に働くことを楽しみにしています",
+    "chatOnline": "オンラインでチャットします",
+    "leaveMessage": "メッセージを残します"
+  },
+  "footer": {
+    "products": "製品",
+    "quickLinks": "クイックリンク",
+    "contactUs": "お問い合わせ",
+    "followTitle": "私たちに従ってください",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "住所",
+      "email": "e-郵便",
+      "phone": "電話",
+      "website": "Webサイト"
+    }
+  },
+  "floatContact": {
+    "contactUs": "お問い合わせ",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "家",
+    "products": "製品",
+    "followUs": "私たちに従ってください",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

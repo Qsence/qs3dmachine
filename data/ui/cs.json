@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Domov",
+    "about": "Onás",
+    "products": "Produkty",
+    "workshops": "Workshopy",
+    "case": "Věc",
+    "news": "Zprávy",
+    "contacts": "Kontakty"
+  },
+  "categories": {
+    "Cleaning-machine": "Rychlost",
+    "Vegetable-slicer": "Zeleninová řezačka",
+    "Meat-cutter": "Masový stroj",
+    "Dryer": "Komora sušení jídla",
+    "Stir-fry-machine": "Rozruch-Fry Machine",
+    "Slaughtering-equipment": "Zařízenína porážku"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Zařízenína porážku kuřat",
+    "Small-Capacity-Standalone-Equipment": "Samostatné zařízení s malou kapacitou",
+    "Live-Poultry-Conveying-Equipment": "Zařízení pro přepravu živé drůbeže",
+    "Scalding---Plucking-Equipment": "Opaření & Vytrhávací zařízení",
+    "Chicken-Feet-By-product-Processing-Equipment": "Kuřecínohy By-Zařízenína zpracování produktu",
+    "Cleaning---Pre-cooling-Equipment": "Čištění & Pre-chladicí zařízení",
+    "-Cutting--Weighing---Packaging-Equipment": "Řezání, vážení & Balicí zařízení",
+    "Spare-Parts---Supporting-Equipment": "Náhradní díly & Podpůrné vybavení",
+    "Internal-Organs---By-product-Treatment-Equipment": "Vnitřní orgány & Podle-Zařízení pro úpravu produktů"
+  },
+  "headerCta": "Spojte se",
+  "cooperate": {
+    "title": "Spolupracovat snámi!",
+    "subtitle": "Těšíme sena spolupráci s vámi",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Zanechat zprávu"
+  },
+  "footer": {
+    "products": "Produkty",
+    "quickLinks": "Rychlé odkazy",
+    "contactUs": "Kontaktujtenás",
+    "followTitle": "Sledujtenás",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Kontaktujtenás",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Domov",
+    "products": "Produkty",
+    "followUs": "Sledujtenás",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

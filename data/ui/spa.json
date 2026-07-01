@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Hogar",
+    "about": "Sobrenosotros",
+    "products": "Productos",
+    "workshops": "Talleres",
+    "case": "Caso",
+    "news": "Noticias",
+    "contacts": "Contactos"
+  },
+  "categories": {
+    "Cleaning-machine": "Lavadora",
+    "Vegetable-slicer": "Cortador de verduras",
+    "Meat-cutter": "Máquina de cuttin de carne",
+    "Dryer": "Cámara de secado de alimentos",
+    "Stir-fry-machine": "Remover-frito",
+    "Slaughtering-equipment": "Equipo de sacrificio"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Equipo para sacrificio de pollos",
+    "Small-Capacity-Standalone-Equipment": "Equipo independiente de pequeña capacidad",
+    "Live-Poultry-Conveying-Equipment": "Equipo de transporte de aves de corral vivas",
+    "Scalding---Plucking-Equipment": "escaldar & Equipo de desplumado",
+    "Chicken-Feet-By-product-Processing-Equipment": "Patas De Pollo Por-Equipo de procesamiento de productos",
+    "Cleaning---Pre-cooling-Equipment": "limpieza & Pre-Equipo de enfriamiento",
+    "-Cutting--Weighing---Packaging-Equipment": "Cortar, pesar & Equipo de embalaje",
+    "Spare-Parts---Supporting-Equipment": "Repuestos & Equipo de soporte",
+    "Internal-Organs---By-product-Treatment-Equipment": "órganos internos & Por-producto Equipo de tratamiento"
+  },
+  "headerCta": "Ponerse en contacto",
+  "cooperate": {
+    "title": "¡Coopere connosotros!",
+    "subtitle": "Espero poder trabajar contigo",
+    "chatOnline": "Chat en línea",
+    "leaveMessage": "Dejar un mensaje"
+  },
+  "footer": {
+    "products": "Productos",
+    "quickLinks": "Enlaces rápidos",
+    "contactUs": "Contáctenos",
+    "followTitle": "Síganos",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "DIRECCIÓN",
+      "email": "E-mail",
+      "phone": "Teléfono",
+      "website": "Sitio web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contáctenos",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Hogar",
+    "products": "Productos",
+    "followUs": "Síganos",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

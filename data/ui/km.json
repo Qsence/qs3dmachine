@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "ផ្ទហ",
+    "about": "អំពីយើង",
+    "products": "ផលិតផល",
+    "workshops": "រោងជាង",
+    "case": "បន្ដឹង",
+    "news": "ប៍តមាន",
+    "contacts": "ទំនាក់ទំនង"
+  },
+  "categories": {
+    "Cleaning-machine": "អ្នកលាងចានបន្លែ",
+    "Vegetable-slicer": "អ្នកកាត់បន្លែ",
+    "Meat-cutter": "ម៉ាស៊ីនកាត់សាច់",
+    "Dryer": "សភាពស្ងួតអាហារ",
+    "Stir-fry-machine": "កុរ-ចៀនម៉ាស៊ីន",
+    "Slaughtering-equipment": "ឧបករណ៍សំលាប់"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "ឧបករណ៍សំលាប់មាន់",
+    "Small-Capacity-Standalone-Equipment": "ឧបករណ៍ឯកតាដែលមានសមត្ថភាពតូច",
+    "Live-Poultry-Conveying-Equipment": "ឧបករណ៍បញ្ជូនសត្វបក្សីបន្តផ្ទាល់",
+    "Scalding---Plucking-Equipment": "រលាកភ្លើង & ឧបករណ៍ដក",
+    "Chicken-Feet-By-product-Processing-Equipment": "ជើងមាន់ By-ឧបករណ៍កែច្នៃផលិតផល",
+    "Cleaning---Pre-cooling-Equipment": "ការសម្អាត & មុន-ឧបករណ៍ត្រជាក់",
+    "-Cutting--Weighing---Packaging-Equipment": "កាត់, ថ្លឹង & ឧបករណ៍វេចខ្ចប់",
+    "Spare-Parts---Supporting-Equipment": "គ្រឿងបន្លាស់ & ឧបករណ៍ជំនួយ",
+    "Internal-Organs---By-product-Treatment-Equipment": "សរីរាង្គខាងក្នុង & ដោយ-ឧបករណ៍ព្យាបាលផលិតផល"
+  },
+  "headerCta": "ទទួលបានក្នុងការប៉ះ",
+  "cooperate": {
+    "title": "សហការជាមួយយើង!",
+    "subtitle": "ទន្ទឹងរងចាំធ្វើការជាមួយអ្នក",
+    "chatOnline": "ជជែកតាមអ៊ីនធឺណិតតាមអ៊ីនធឺណិត",
+    "leaveMessage": "ទុកសារ"
+  },
+  "footer": {
+    "products": "ផលិតផល",
+    "quickLinks": "តំណភ្ជាប់រហ័ស",
+    "contactUs": "ទាក់ទងមកយើងខ្ញុំ",
+    "followTitle": "តាមពួកយើង",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "ទាក់ទងមកយើងខ្ញុំ",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "ផ្ទហ",
+    "products": "ផលិតផល",
+    "followUs": "តាមពួកយើង",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

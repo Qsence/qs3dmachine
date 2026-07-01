@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Heim",
+    "about": "Über uns",
+    "products": "Produkte",
+    "workshops": "Workshops",
+    "case": "Fall",
+    "news": "Nachricht",
+    "contacts": "Kontakte"
+  },
+  "categories": {
+    "Cleaning-machine": "Gemüsewaschmaschine",
+    "Vegetable-slicer": "Gemüseschneider",
+    "Meat-cutter": "Fleisch -Cuttin -Maschine",
+    "Dryer": "Lebensmittel Trockenkammer",
+    "Stir-fry-machine": "Aufsehen-Bratenmaschine",
+    "Slaughtering-equipment": "Schlachtausrüstung"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Ausrüstung zum Schlachten von Hühnern",
+    "Small-Capacity-Standalone-Equipment": "Eigenständige Geräte mit geringer Kapazität",
+    "Live-Poultry-Conveying-Equipment": "Fördergeräte für lebendes Geflügel",
+    "Scalding---Plucking-Equipment": "Verbrühung & Zupfausrüstung",
+    "Chicken-Feet-By-product-Processing-Equipment": "Chicken Feet von-Produktverarbeitungsausrüstung",
+    "Cleaning---Pre-cooling-Equipment": "Reinigung & Vor-Kühlgeräte",
+    "-Cutting--Weighing---Packaging-Equipment": "Schneiden, Wiegen & Verpackungsausrüstung",
+    "Spare-Parts---Supporting-Equipment": "Ersatzteile & Unterstützende Ausrüstung",
+    "Internal-Organs---By-product-Treatment-Equipment": "Innere Organe & Von-Produktbehandlungsausrüstung"
+  },
+  "headerCta": "Sich in Verbindung setzen",
+  "cooperate": {
+    "title": "Mit uns zusammenarbeiten!",
+    "subtitle": "Ich freue mich darauf, mit Ihnen zusammenzuarbeiten",
+    "chatOnline": "Online chatten",
+    "leaveMessage": "Meldung hinterlassen"
+  },
+  "footer": {
+    "products": "Produkte",
+    "quickLinks": "Schnelle Links",
+    "contactUs": "Kontaktieren Sie uns",
+    "followTitle": "Folgen Sie uns",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Webseite"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Kontaktieren Sie uns",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Heim",
+    "products": "Produkte",
+    "followUs": "Folgen Sie uns",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

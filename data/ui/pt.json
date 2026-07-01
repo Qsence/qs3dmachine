@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Lar",
+    "about": "Sobrenós",
+    "products": "Produtos",
+    "workshops": "Workshops",
+    "case": "Caso",
+    "news": "Notícias",
+    "contacts": "Contatos"
+  },
+  "categories": {
+    "Cleaning-machine": "Lavadora vegetal",
+    "Vegetable-slicer": "Cortador de legumes",
+    "Meat-cutter": "Máquina de corte de carne",
+    "Dryer": "Câmara de secagem de alimentos",
+    "Stir-fry-machine": "Mexer-Fry Machine",
+    "Slaughtering-equipment": "Equipamento de abate"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Equipamento para abate de frango",
+    "Small-Capacity-Standalone-Equipment": "Equipamento autônomo de pequena capacidade",
+    "Live-Poultry-Conveying-Equipment": "Equipamento de transporte de aves vivas",
+    "Scalding---Plucking-Equipment": "Escaldante & Equipamento de arrancar",
+    "Chicken-Feet-By-product-Processing-Equipment": "Pés de galinha por-equipamento de processamento de produto",
+    "Cleaning---Pre-cooling-Equipment": "Limpeza & Pré-equipamento de resfriamento",
+    "-Cutting--Weighing---Packaging-Equipment": "Corte, Pesagem & Equipamento de embalagem",
+    "Spare-Parts---Supporting-Equipment": "Peças sobressalentes & Equipamento de Apoio",
+    "Internal-Organs---By-product-Treatment-Equipment": "Órgãos Internos & Por-Equipamento de tratamento de produto"
+  },
+  "headerCta": "Entre em contato",
+  "cooperate": {
+    "title": "Cooperar conosco!",
+    "subtitle": "Ansioso para trabalhar com você",
+    "chatOnline": "Bate -papo online",
+    "leaveMessage": "Deixe mensagem"
+  },
+  "footer": {
+    "products": "Produtos",
+    "quickLinks": "Links rápidos",
+    "contactUs": "Contate-nos",
+    "followTitle": "Siga -nos",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contate-nos",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Lar",
+    "products": "Produtos",
+    "followUs": "Siga -nos",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "บ้าน",
+    "about": "เกี่ยวกับเรา",
+    "products": "สินค้า",
+    "workshops": "เวิร์กช็อป",
+    "case": "กรณี",
+    "news": "ข่าว",
+    "contacts": "ผู้ติดต่อ"
+  },
+  "categories": {
+    "Cleaning-machine": "เครื่องซักผ้าผัก",
+    "Vegetable-slicer": "เครื่องตัดผัก",
+    "Meat-cutter": "เครื่องคัตตินเนื้อสัตว์",
+    "Dryer": "ห้องอบแห้ง",
+    "Stir-fry-machine": "คน-เครื่องทอด",
+    "Slaughtering-equipment": "อุปกรณ์เชือด"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "อุปกรณ์ฆ่าไก่",
+    "Small-Capacity-Standalone-Equipment": "อุปกรณ์สแตนด์อโลนความจุขนาดเล็ก",
+    "Live-Poultry-Conveying-Equipment": "อุปกรณ์ลำเลียงสัตว์ปีกมีชีวิต",
+    "Scalding---Plucking-Equipment": "การลวก & อุปกรณ์ถอนขน",
+    "Chicken-Feet-By-product-Processing-Equipment": "ตีนไก่ By-อุปกรณ์แปรรูปผลิตภัณฑ์",
+    "Cleaning---Pre-cooling-Equipment": "การทำความสะอาด & ก่อน-อุปกรณ์ทำความเย็น",
+    "-Cutting--Weighing---Packaging-Equipment": "การตัด การชั่งน้ำหนัก & อุปกรณ์บรรจุภัณฑ์",
+    "Spare-Parts---Supporting-Equipment": "อะไหล่ & อุปกรณ์สนับสนุน",
+    "Internal-Organs---By-product-Treatment-Equipment": "อวัยวะภายใน & โดย-อุปกรณ์บำบัดผลิตภัณฑ์"
+  },
+  "headerCta": "ติดต่อกลับ",
+  "cooperate": {
+    "title": "ร่วมมือกับเรา!",
+    "subtitle": "รอคอยที่จะได้ร่วมงานกับคุณ",
+    "chatOnline": "แชทออนไลน์",
+    "leaveMessage": "ฝากข้อความ"
+  },
+  "footer": {
+    "products": "สินค้า",
+    "quickLinks": "ลิงค์ด่วน",
+    "contactUs": "ติดต่อเรา",
+    "followTitle": "ติดตามเรา",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "ติดต่อเรา",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "บ้าน",
+    "products": "สินค้า",
+    "followUs": "ติดตามเรา",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

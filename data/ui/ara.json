@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "بيت",
+    "about": "معلومات عنا",
+    "products": "منتجات",
+    "workshops": "ورش العمل",
+    "case": "قضية",
+    "news": "أخبار",
+    "contacts": "جهات الاتصال"
+  },
+  "categories": {
+    "Cleaning-machine": "غسالة الخضار",
+    "Vegetable-slicer": "قاطع الخضار",
+    "Meat-cutter": "آلة cuttin اللحوم",
+    "Dryer": "غرفة تجفيف الطعام",
+    "Stir-fry-machine": "ضجة-آلة القلي",
+    "Slaughtering-equipment": "معدات الذبح"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "معدات ذبح الدجاج",
+    "Small-Capacity-Standalone-Equipment": "معدات مستقلة ذات سعة صغيرة",
+    "Live-Poultry-Conveying-Equipment": "معدات نقل الدواجن الحية",
+    "Scalding---Plucking-Equipment": "السمط & معدات النتف",
+    "Chicken-Feet-By-product-Processing-Equipment": "أقدام الدجاج بواسطة-معدات تجهيز المنتج",
+    "Cleaning---Pre-cooling-Equipment": "التنظيف & قبل-معدات التبريد",
+    "-Cutting--Weighing---Packaging-Equipment": "القطع، الوزن & معدات التعبئة والتغليف",
+    "Spare-Parts---Supporting-Equipment": "قطع غيار & المعدات الداعمة",
+    "Internal-Organs---By-product-Treatment-Equipment": "الأعضاء الداخلية & بواسطة-معدات معالجة المنتج"
+  },
+  "headerCta": "تواصل على اتصال",
+  "cooperate": {
+    "title": "تعاون معنا!",
+    "subtitle": "نتطلع إلى العمل معك",
+    "chatOnline": "الدردشة عبر الإنترنت",
+    "leaveMessage": "اترك الرسالة"
+  },
+  "footer": {
+    "products": "منتجات",
+    "quickLinks": "روابط سريعة",
+    "contactUs": "اتصل بنا",
+    "followTitle": "تابعنا",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "اتصل بنا",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "بيت",
+    "products": "منتجات",
+    "followUs": "تابعنا",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

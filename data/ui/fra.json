@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Maison",
+    "about": "À propos denous",
+    "products": "Produits",
+    "workshops": "Ateliers",
+    "case": "Cas",
+    "news": "Nouvelles",
+    "contacts": "Contacts"
+  },
+  "categories": {
+    "Cleaning-machine": "Rondelle de légumes",
+    "Vegetable-slicer": "Coupe-légumes",
+    "Meat-cutter": "Machine à viande coupée",
+    "Dryer": "Chambre de séchage des aliments",
+    "Stir-fry-machine": "Remuer-faire frire",
+    "Slaughtering-equipment": "Matériel d'abattage"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Équipement d'abattage de poulet",
+    "Small-Capacity-Standalone-Equipment": "Équipement autonome de petite capacité",
+    "Live-Poultry-Conveying-Equipment": "Équipement de transport de volailles vivantes",
+    "Scalding---Plucking-Equipment": "Ébouillantage & Matériel de plumage",
+    "Chicken-Feet-By-product-Processing-Equipment": "Pieds de poulet-Équipement de traitement des produits",
+    "Cleaning---Pre-cooling-Equipment": "Nettoyage & Pré-Équipement de refroidissement",
+    "-Cutting--Weighing---Packaging-Equipment": "Découpe, pesée & Équipement d'emballage",
+    "Spare-Parts---Supporting-Equipment": "Pièces de rechange & Équipement de soutien",
+    "Internal-Organs---By-product-Treatment-Equipment": "Organes internes & Par-équipement de traitement du produit"
+  },
+  "headerCta": "Entrer en contact",
+  "cooperate": {
+    "title": "Coopérez avecnous!",
+    "subtitle": "Au plaisir de travailler avec vous",
+    "chatOnline": "Discuter en ligne",
+    "leaveMessage": "Laisser un message"
+  },
+  "footer": {
+    "products": "Produits",
+    "quickLinks": "Liens rapides",
+    "contactUs": "Contactez-nous",
+    "followTitle": "Suivez-nous",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "website": "Site web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contactez-nous",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Maison",
+    "products": "Produits",
+    "followUs": "Suivez-nous",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

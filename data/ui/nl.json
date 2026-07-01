@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Thuis",
+    "about": "Over ons",
+    "products": "Producten",
+    "workshops": "Workshops",
+    "case": "Geval",
+    "news": "Nieuws",
+    "contacts": "Contacten"
+  },
+  "categories": {
+    "Cleaning-machine": "Groentewasser",
+    "Vegetable-slicer": "Groenteknipper",
+    "Meat-cutter": "Meat Cuttin Machine",
+    "Dryer": "Voedsel droogkamer",
+    "Stir-fry-machine": "Roeren-bakmachine",
+    "Slaughtering-equipment": "Slachtapparatuur"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Apparatuur voor het slachten van kippen",
+    "Small-Capacity-Standalone-Equipment": "Stand-alone apparatuur met kleine capaciteit",
+    "Live-Poultry-Conveying-Equipment": "Transportapparatuur voor levend pluimvee",
+    "Scalding---Plucking-Equipment": "Verbranden & Plukapparatuur",
+    "Chicken-Feet-By-product-Processing-Equipment": "Kippenpoten langs-productverwerkingsapparatuur",
+    "Cleaning---Pre-cooling-Equipment": "Reiniging & Voor-koelapparatuur",
+    "-Cutting--Weighing---Packaging-Equipment": "Snijden, wegen & Verpakkingsapparatuur",
+    "Spare-Parts---Supporting-Equipment": "Reserveonderdelen & Ondersteunende apparatuur",
+    "Internal-Organs---By-product-Treatment-Equipment": "Interne organen & Door-productbehandelingsapparatuur"
+  },
+  "headerCta": "Contact opnemen",
+  "cooperate": {
+    "title": "Werk samen met ons samen!",
+    "subtitle": "Ik kijk ernaar uit om met je samen te werken",
+    "chatOnline": "Chat online",
+    "leaveMessage": "Laat een bericht achter"
+  },
+  "footer": {
+    "products": "Producten",
+    "quickLinks": "Snelle links",
+    "contactUs": "Neem contact met ons op",
+    "followTitle": "Volg ons",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Neem contact met ons op",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Thuis",
+    "products": "Producten",
+    "followUs": "Volg ons",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

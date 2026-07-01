@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "workshops": "Workshops",
+    "case": "Case",
+    "news": "News",
+    "contacts": "Contacts"
+  },
+  "categories": {
+    "Cleaning-machine": "Vegetable washer",
+    "Vegetable-slicer": "Vegetable cutter",
+    "Meat-cutter": "Meat cuttin machine",
+    "Dryer": "Food drying chamber",
+    "Stir-fry-machine": "Stir-fry machine",
+    "Slaughtering-equipment": "Slaughtering equipment"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Chicken Slaughtering Equipment",
+    "Small-Capacity-Standalone-Equipment": "Small Capacity Standalone Equipment",
+    "Live-Poultry-Conveying-Equipment": "Live Poultry Conveying Equipment",
+    "Scalding---Plucking-Equipment": "Scalding & Plucking Equipment",
+    "Chicken-Feet-By-product-Processing-Equipment": "Chicken Feet By-product Processing Equipment",
+    "Cleaning---Pre-cooling-Equipment": "Cleaning & Pre-cooling Equipment",
+    "-Cutting--Weighing---Packaging-Equipment": "Cutting, Weighing & Packaging Equipment",
+    "Spare-Parts---Supporting-Equipment": "Spare Parts & Supporting Equipment",
+    "Internal-Organs---By-product-Treatment-Equipment": "Internal Organs & By-product Treatment Equipment"
+  },
+  "headerCta": "Get In Touch",
+  "cooperate": {
+    "title": "COOPERATE WITH US!",
+    "subtitle": "Looking forward to working with you",
+    "chatOnline": "Chat Online",
+    "leaveMessage": "Leave message"
+  },
+  "footer": {
+    "products": "Products",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "followTitle": "Follow Us",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Contact Us",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Home",
+    "products": "Products",
+    "followUs": "Follow Us",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Ev",
+    "about": "Hakkımızda",
+    "products": "Ürünler",
+    "workshops": "Atölye çalışmaları",
+    "case": "Dava",
+    "news": "Haberler",
+    "contacts": "Kontaklar"
+  },
+  "categories": {
+    "Cleaning-machine": "Sebze",
+    "Vegetable-slicer": "Sebze kesici",
+    "Meat-cutter": "Et Cuttin Makinesi",
+    "Dryer": "Gıda Kurutma Odası",
+    "Stir-fry-machine": "Karıştırmak-kızartma makinesi",
+    "Slaughtering-equipment": "Kesim ekipmanları"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Tavuk Kesim Ekipmanları",
+    "Small-Capacity-Standalone-Equipment": "Küçük Kapasiteli Bağımsız Ekipmanlar",
+    "Live-Poultry-Conveying-Equipment": "Canlı Kümes Hayvanları Taşıma Ekipmanları",
+    "Scalding---Plucking-Equipment": "haşlama & Yolma Ekipmanları",
+    "Chicken-Feet-By-product-Processing-Equipment": "Tavuk Ayağı-ürün İşleme Ekipmanları",
+    "Cleaning---Pre-cooling-Equipment": "Temizlik & Ön-soğutma Ekipmanları",
+    "-Cutting--Weighing---Packaging-Equipment": "Kesme, Tartma & Paketleme Ekipmanları",
+    "Spare-Parts---Supporting-Equipment": "Yedek Parçalar & Destekleyici Ekipmanlar",
+    "Internal-Organs---By-product-Treatment-Equipment": "İç Organlar & Tarafından-ürün Arıtma Ekipmanları"
+  },
+  "headerCta": "Temasa geçmek",
+  "cooperate": {
+    "title": "Bizimle işbirliği!",
+    "subtitle": "Sizinle çalışmayı dört gözle bekliyorum",
+    "chatOnline": "Çevrimiçi sohbet",
+    "leaveMessage": "Mesaj bırak"
+  },
+  "footer": {
+    "products": "Ürünler",
+    "quickLinks": "Hızlı Bağlantılar",
+    "contactUs": "Bize Ulaşın",
+    "followTitle": "Bizi takip edin",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "website": "Web sitesi"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Bize Ulaşın",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Ev",
+    "products": "Ürünler",
+    "followUs": "Bizi takip edin",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

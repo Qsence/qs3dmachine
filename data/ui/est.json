@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Áit",
+    "about": "Maidir Linn",
+    "products": "Táirgeacht",
+    "workshops": "Ceardlanna",
+    "case": "Cás",
+    "news": "Scéal",
+    "contacts": "Tadhall"
+  },
+  "categories": {
+    "Cleaning-machine": "Washer glasraí",
+    "Vegetable-slicer": "Gearrthóir glasraí",
+    "Meat-cutter": "Meaisín cuttin feola",
+    "Dryer": "Seomra triomaithe bia",
+    "Stir-fry-machine": "Corraigh-meaisín fire",
+    "Slaughtering-equipment": "Trealamh maraithe"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Trealamh Maraithe Sicín",
+    "Small-Capacity-Standalone-Equipment": "Cumas Beag Trealamh Standalone",
+    "Live-Poultry-Conveying-Equipment": "Trealamh Iompraíochta Éanlaithe Beo",
+    "Scalding---Plucking-Equipment": "Scálú & Trealamh Sreabhadh",
+    "Chicken-Feet-By-product-Processing-Equipment": "Cosa sicín De réir-Trealamh Próiseála Táirge",
+    "Cleaning---Pre-cooling-Equipment": "Glanadh & Réamh-Trealamh fuaraithe",
+    "-Cutting--Weighing---Packaging-Equipment": "Gearradh, Meáchan & Trealamh Pacáistiú",
+    "Spare-Parts---Supporting-Equipment": "Páirteanna breise & Trealamh Tacaíochta",
+    "Internal-Organs---By-product-Treatment-Equipment": "Orgáin Inmheánacha & Le-Trealamh Cóireála táirge"
+  },
+  "headerCta": "Faigh i dteagmháil",
+  "cooperate": {
+    "title": "Comhoibriú linn!",
+    "subtitle": "Ag súil le bheith ag obair leat",
+    "chatOnline": "Comhrá ar líne",
+    "leaveMessage": "Teachtaireacht Fág"
+  },
+  "footer": {
+    "products": "Táirgeacht",
+    "quickLinks": "Naisc thapa",
+    "contactUs": "Déan teagmháil linn",
+    "followTitle": "Lean Linn",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Déan teagmháil linn",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Áit",
+    "products": "Táirgeacht",
+    "followUs": "Lean Linn",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

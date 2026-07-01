@@ -1,0 +1,169 @@
+{
+  "company": {
+    "name": "Foshan Qianshuo Technology Co., Ltd",
+    "site": "https://qsfoodmach.com",
+    "email": "evans@qsfoodmach.com",
+    "phone": "+86 18578391530",
+    "address": "Danzao Industrial Zone, Foshan City, Guangdong Province, China"
+  },
+  "productCategories": [
+    {
+      "slug": "vegetable-washer",
+      "title": "Vegetable Washer",
+      "intro": "Cleaning and pre-treatment equipment for leafy vegetables, roots, and mixed produce with stable throughput.",
+      "highlights": ["Bubble and spray washing options", "Impurity separation design", "Stainless steel food-grade contact parts", "Flexible line integration"]
+    },
+    {
+      "slug": "vegetable-cutter",
+      "title": "Vegetable Cutter",
+      "intro": "Slicing, dicing, shredding, and segment cutting systems for central kitchens and processing plants.",
+      "highlights": ["Multi-format cutting outputs", "Tooling exchange convenience", "Stable output size control", "Suitable for continuous operation"]
+    },
+    {
+      "slug": "meat-cutting-machine",
+      "title": "Meat Cutting Machine",
+      "intro": "Fresh, cooked, and frozen meat cutting machines for different product structures and capacities.",
+      "highlights": ["Fresh and frozen variants", "Uniform cutting results", "Easy cleaning structure", "Factory and kitchen level models"]
+    },
+    {
+      "slug": "food-drying-chamber",
+      "title": "Food Drying Chamber",
+      "intro": "Integrated drying and dehumidification systems for fruits, vegetables, seafood, spices, and meat.",
+      "highlights": ["Temperature and humidity control", "Uniform airflow design", "Energy-efficient process", "Scalable dryer room solutions"]
+    },
+    {
+      "slug": "stir-fry-machine",
+      "title": "Stir-Fry Machine",
+      "intro": "Gas and induction stir-fry systems for standardized flavor, better output consistency, and labor reduction.",
+      "highlights": ["30 and 36 series options", "Single and dual-head structures", "Kitchen-friendly operation design", "Consistent batch quality"]
+    },
+    {
+      "slug": "chicken-slaughtering-equipment",
+      "title": "Chicken Slaughtering Equipment",
+      "intro": "Core process sections for poultry slaughtering lines, from inlet handling to downstream processing.",
+      "highlights": ["Line-level system planning", "Stable production pace", "Process section flexibility", "Supports scale-up upgrades"]
+    },
+    {
+      "slug": "small-capacity-standalone-equipment",
+      "title": "Small Capacity Standalone Equipment",
+      "intro": "Compact standalone units designed for low to medium throughput projects and pilot deployments.",
+      "highlights": ["Lower entry threshold", "Simple operation flow", "Convenient maintenance", "Suitable for staged investment"]
+    },
+    {
+      "slug": "live-poultry-conveying-equipment",
+      "title": "Live Poultry Conveying Equipment",
+      "intro": "Transfer and conveying sections for live poultry handling with focus on process continuity.",
+      "highlights": ["Conveying line matching", "Stable transfer rhythm", "Support for different layouts", "Process synchronization ready"]
+    },
+    {
+      "slug": "scalding-and-plucking-equipment",
+      "title": "Scalding & Plucking Equipment",
+      "intro": "Pre-treatment and feather removal equipment, including plucking machine and stirring scalding tank units.",
+      "highlights": ["7-roller plucking option", "Scalding temperature consistency", "Process repeatability", "Supports different bird sizes"]
+    },
+    {
+      "slug": "chicken-feet-byproduct-processing-equipment",
+      "title": "Chicken Feet By-product Processing Equipment",
+      "intro": "Dedicated equipment modules for by-product processing and quality control in poultry plants.",
+      "highlights": ["Value-added by-product workflow", "Hygienic process handling", "Section-level configuration", "Line integration capability"]
+    },
+    {
+      "slug": "cleaning-and-precooling-equipment",
+      "title": "Cleaning & Pre-cooling Equipment",
+      "intro": "Cleaning and cooling sections that improve food safety and process stability before packaging.",
+      "highlights": ["Washing and cooling sections", "Hygienic structure design", "Stable process transition", "Quality-preserving handling"]
+    },
+    {
+      "slug": "cutting-weighing-packaging-equipment",
+      "title": "Cutting, Weighing & Packaging Equipment",
+      "intro": "Downstream processing sections for final shaping, weighing, and packaging output.",
+      "highlights": ["Downstream line completion", "Output format consistency", "Packaging readiness", "Supports production traceability"]
+    },
+    {
+      "slug": "spare-parts-supporting-equipment",
+      "title": "Spare Parts & Supporting Equipment",
+      "intro": "Spare units and support accessories to keep lines operating with less downtime.",
+      "highlights": ["Maintenance-friendly setup", "Replacement efficiency", "Long-term line support", "Availability planning"]
+    },
+    {
+      "slug": "internal-organs-byproduct-treatment-equipment",
+      "title": "Internal Organs & By-product Treatment Equipment",
+      "intro": "Processing modules for internal organs and by-product streams to improve total value capture.",
+      "highlights": ["By-product stream optimization", "Hygienic handling process", "Section-level customization", "Integration with slaughtering lines"]
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "same-product-2x-profit-sun-drying-vs-machine-drying-2026",
+      "date": "26 Mar, 2026",
+      "title": "Same Product, 2X Profit: Sun Drying vs Machine Drying in 2026",
+      "excerpt": "Discover the key differences between sun drying and machine drying in 2026 and how modern drying technology improves consistency and profitability."
+    },
+    {
+      "slug": "how-to-avoid-overpaying-for-food-dryer-7-mistakes",
+      "date": "24 Mar, 2026",
+      "title": "How to Avoid Overpaying for a Food Dryer: 7 Costly Mistakes Buyers Make",
+      "excerpt": "Learn the most common purchase mistakes and how to choose by capacity, airflow, energy use, and ROI."
+    },
+    {
+      "slug": "complete-drying-solution-for-tomatoes-apricots",
+      "date": "20 Mar, 2026",
+      "title": "Complete Drying Solution for Tomatoes & Apricots: From Fresh Processing to Packaging",
+      "excerpt": "A practical step-by-step guide from fresh material handling to drying, quality control, and final packaging."
+    },
+    {
+      "slug": "ultimate-guide-choosing-commercial-food-dryer",
+      "date": "18 Mar, 2026",
+      "title": "Maximize Profit and Quality: The Ultimate Guide to Choosing the Perfect Commercial Food Dryer",
+      "excerpt": "How heating method, airflow, and energy design influence quality, operating cost, and long-term business return."
+    },
+    {
+      "slug": "choose-right-temperature-for-drying-foods",
+      "date": "13 Mar, 2026",
+      "title": "How to Choose the Right Temperature for Drying Different Foods",
+      "excerpt": "Use product-specific temperature strategy to balance drying speed, color, flavor retention, and food safety."
+    },
+    {
+      "slug": "best-foods-to-dry-for-profit-12-products",
+      "date": "10 Mar, 2026",
+      "title": "Best Foods to Dry for Profit: 12 High-Margin Products for Commercial Food Dryers",
+      "excerpt": "Identify high-margin categories such as fruits, herbs, seafood, and spices for profitable drying operations."
+    },
+    {
+      "slug": "commercial-food-dryer-cost-2026-guide",
+      "date": "05 Mar, 2026",
+      "title": "How Much Does a Commercial Food Dryer Cost in 2026? (Complete Buyer Guide)",
+      "excerpt": "Compare cost ranges by machine class and understand electricity, configuration, and ROI impacts before buying."
+    },
+    {
+      "slug": "start-profitable-dried-fruit-business",
+      "date": "03 Feb, 2026",
+      "title": "How to Start a Profitable Dried Fruit Business with a Commercial Food Dryer",
+      "excerpt": "A market-oriented startup guide for building profitable dried fruit processing with scalable equipment choices."
+    },
+    {
+      "slug": "food-drying-roi-payback-time",
+      "date": "30 Jan, 2026",
+      "title": "Food Drying ROI: How to Calculate Payback Time Before Investing in a Commercial Dryer",
+      "excerpt": "Use practical ROI formulas and operating assumptions to estimate payback period before investment."
+    },
+    {
+      "slug": "food-safety-in-drying-prevent-contamination",
+      "date": "27 Jan, 2026",
+      "title": "Food Safety in Drying: How to Prevent Contamination in Commercial Food Dryers",
+      "excerpt": "Key contamination risks and hygienic process controls to keep drying output safe and audit-ready."
+    },
+    {
+      "slug": "hidden-energy-costs-in-food-drying",
+      "date": "21 Jan, 2026",
+      "title": "Hidden Energy Costs in Food Drying—and How to Reduce Them by 30%",
+      "excerpt": "Find hidden energy waste points and apply process improvements to reduce total drying cost."
+    },
+    {
+      "slug": "moisture-content-drying-time-energy-quality",
+      "date": "19 Jan, 2026",
+      "title": "How Moisture Content Determines Drying Time, Energy Cost, and Final Quality",
+      "excerpt": "Moisture management is the key control variable for output quality, drying efficiency, and stable profitability."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "집",
+    "about": "우리에 대해",
+    "products": "제품",
+    "workshops": "워크샵",
+    "case": "사례",
+    "news": "소식",
+    "contacts": "콘택트 렌즈"
+  },
+  "categories": {
+    "Cleaning-machine": "야채 와셔",
+    "Vegetable-slicer": "야채 커터",
+    "Meat-cutter": "고기 컷틴 기계",
+    "Dryer": "음식 건조 챔버",
+    "Stir-fry-machine": "젓다-튀김 기계",
+    "Slaughtering-equipment": "도축 장비"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "닭 도살 장비",
+    "Small-Capacity-Standalone-Equipment": "소용량 독립형 장비",
+    "Live-Poultry-Conveying-Equipment": "살아있는 가금류 운반 장비",
+    "Scalding---Plucking-Equipment": "화상 & 뽑는 장비",
+    "Chicken-Feet-By-product-Processing-Equipment": "닭발바이-제품가공설비",
+    "Cleaning---Pre-cooling-Equipment": "청소 & 사전-냉각 장비",
+    "-Cutting--Weighing---Packaging-Equipment": "절단, 계량 & 포장 장비",
+    "Spare-Parts---Supporting-Equipment": "예비 부품 & 지원 장비",
+    "Internal-Organs---By-product-Treatment-Equipment": "내부 장기 & 작성자:-제품 처리장비"
+  },
+  "headerCta": "연락하십시오",
+  "cooperate": {
+    "title": "우리와 협력하십시오!",
+    "subtitle": "당신과 함께 일하기를 기대합니다",
+    "chatOnline": "온라인 채팅",
+    "leaveMessage": "메시지를 남겨주세요"
+  },
+  "footer": {
+    "products": "제품",
+    "quickLinks": "빠른 링크",
+    "contactUs": "저희에게 연락하십시오",
+    "followTitle": "우리를 따르십시오",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "저희에게 연락하십시오",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "집",
+    "products": "제품",
+    "followUs": "우리를 따르십시오",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

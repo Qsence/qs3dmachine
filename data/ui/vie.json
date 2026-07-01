@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Về chúng tôi",
+    "products": "Các sản phẩm",
+    "workshops": "Hội thảo",
+    "case": "Trường hợp",
+    "news": "Tin tức",
+    "contacts": "Liên hệ"
+  },
+  "categories": {
+    "Cleaning-machine": "Máy giặt rau",
+    "Vegetable-slicer": "Máy cắt rau",
+    "Meat-cutter": "Máy cuttin thịt",
+    "Dryer": "Buồng sấy thực phẩm",
+    "Stir-fry-machine": "Khuấy-Máy chiên",
+    "Slaughtering-equipment": "Thiết bị giết mổ"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Thiết bị giết mổ gà",
+    "Small-Capacity-Standalone-Equipment": "Thiết bị độc lập công suấtnhỏ",
+    "Live-Poultry-Conveying-Equipment": "Thiết bị vận chuyển gia cầm sống",
+    "Scalding---Plucking-Equipment": "bỏng & Thiết bịnhổ lông",
+    "Chicken-Feet-By-product-Processing-Equipment": "Chân gà bởi-thiết bị chế biến sản phẩm",
+    "Cleaning---Pre-cooling-Equipment": "Vệ sinh & trước-thiết bị làm mát",
+    "-Cutting--Weighing---Packaging-Equipment": "Vágás, súlymérés & Csomagoló berendezések",
+    "Spare-Parts---Supporting-Equipment": "Phụ tùng thay thế & Thiết bị hỗ trợ",
+    "Internal-Organs---By-product-Treatment-Equipment": "Internal Organs & Bởi-product Treatment Equipment"
+  },
+  "headerCta": "Hãy liên lạc",
+  "cooperate": {
+    "title": "Hợp tác với chúng tôi!",
+    "subtitle": "Mong được làm việc với bạn",
+    "chatOnline": "Trò chuyện trực tuyến",
+    "leaveMessage": "Để lại tinnhắn"
+  },
+  "footer": {
+    "products": "Các sản phẩm",
+    "quickLinks": "Liên kếtnhanh",
+    "contactUs": "Liên hệ với chúng tôi",
+    "followTitle": "Theo chúng tôi",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Trang web"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Liên hệ với chúng tôi",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Trang chủ",
+    "products": "Các sản phẩm",
+    "followUs": "Theo chúng tôi",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}

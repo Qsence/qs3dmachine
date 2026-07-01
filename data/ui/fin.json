@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Kotiin",
+    "about": "Meistä",
+    "products": "Tuotteet",
+    "workshops": "Työpajat",
+    "case": "Kotelo",
+    "news": "Uutiset",
+    "contacts": "Kontaktit"
+  },
+  "categories": {
+    "Cleaning-machine": "Vihannespesukone",
+    "Vegetable-slicer": "Vihannesleikkuri",
+    "Meat-cutter": "Lihakone",
+    "Dryer": "Ruoan kuivauskammio",
+    "Stir-fry-machine": "Sekoittaa-paistakone",
+    "Slaughtering-equipment": "Teurastusvälineet"
+  },
+  "slaughteringChildren": {
+    "Chicken-Slaughtering-Equipment": "Kanan teurastusvälineet",
+    "Small-Capacity-Standalone-Equipment": "Pienen kapasiteetin itsenäiset laitteet",
+    "Live-Poultry-Conveying-Equipment": "Elävän siipikarjan kuljetuslaitteet",
+    "Scalding---Plucking-Equipment": "Polttaminen & Nyppimisvälineet",
+    "Chicken-Feet-By-product-Processing-Equipment": "Kanan jalat By-tuotteen käsittelylaitteet",
+    "Cleaning---Pre-cooling-Equipment": "Puhdistus & Pre-jäähdytyslaitteet",
+    "-Cutting--Weighing---Packaging-Equipment": "Leikkaus, punnitus & Pakkauslaitteet",
+    "Spare-Parts---Supporting-Equipment": "Varaosat & Tukilaitteet",
+    "Internal-Organs---By-product-Treatment-Equipment": "Sisäelimet & Tekijä:-tuote Hoitolaitteet"
+  },
+  "headerCta": "Ottaa yhteyttä",
+  "cooperate": {
+    "title": "Tee yhteistyötä kanssamme!",
+    "subtitle": "Innolla yhteistyötä kanssasi",
+    "chatOnline": "Keskustella verkossa",
+    "leaveMessage": "Jättää viesti"
+  },
+  "footer": {
+    "products": "Tuotteet",
+    "quickLinks": "Nopea linkit",
+    "contactUs": "Ota yhteyttä",
+    "followTitle": "Seurata meitä",
+    "siteMap": "Site Map",
+    "labels": {
+      "address": "Address",
+      "email": "E-mail",
+      "phone": "Phone",
+      "website": "Website"
+    }
+  },
+  "floatContact": {
+    "contactUs": "Ota yhteyttä",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "home": "Kotiin",
+    "products": "Tuotteet",
+    "followUs": "Seurata meitä",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp"
+  }
+}
