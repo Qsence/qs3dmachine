@@ -45,7 +45,7 @@ export function productsHubBody(depth = 0, lang = "en", parsed = null) {
   const ui = getUi(lang);
   const href = (slug) => localHref(slug, depth, lang);
   const img = (src) => imgPath(src, depth);
-  const intro = parsed?.intro || "One stop food processing service, Qianshuo Technology";
+  const intro = parsed?.intro || "One stop food processing service, QSence Technology";
   const viewLabel = parsed?.viewProducts || "View products →";
 
   const cards = SIDEBAR_NAV.map((item) => {
@@ -85,7 +85,7 @@ import { fileURLToPath } from "node:url";
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const html = pageShell({
-    title: "Products | Foshan Qianshuo Technology Co., Ltd",
+    title: "Products | Foshan QSence Technology Co., Ltd.",
     description: "Vegetable washer, cutter, meat cutting machine, food drying chamber, stir-fry machine and slaughtering equipment.",
     active: "products.html",
     depth: 0,

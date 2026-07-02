@@ -35,8 +35,8 @@ export function contactPageBody(depth = 0, lang = "en", parsed = null) {
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const html = pageShell({
-    title: "Contacts | Foshan Qianshuo Technology Co., Ltd",
-    description: "Contact Qianshuo Technology for food processing machinery inquiries. Phone, email, WhatsApp and inquiry form.",
+    title: "Contacts | Foshan QSence Technology Co., Ltd.",
+    description: "Contact QSence Technology for food processing machinery inquiries. Phone, email, WhatsApp and inquiry form.",
     active: "contact.html",
     depth: 0,
     lang: "en",

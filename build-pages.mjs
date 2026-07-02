@@ -97,7 +97,7 @@ for (const post of data.blogPosts) {
             <li>Use process consistency to reduce defects and rework costs.</li>
             <li>Plan capacity with growth in mind to avoid repeated reinvestment.</li>
           </ul>
-          <p style="margin-top:16px">For model selection and production matching, contact the Qianshuo team for a tailored recommendation.</p>
+          <p style="margin-top:16px">For model selection and production matching, contact the QSence team for a tailored recommendation.</p>
           <div class="hero-cta" style="margin-top:16px">
             <a class="btn btn-primary" href="../contact.html">Get Technical Advice</a>
             <a class="btn" href="../news.html">Back to News</a>

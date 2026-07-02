@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://qsfoodmach.com/sitemap.xml
+
+# GEO / AI discovery
+# https://qsfoodmach.com/llms.txt

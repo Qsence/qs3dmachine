@@ -43,8 +43,8 @@ export function casePageBody(depth = 0, lang = "en", parsed = null) {
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const html = pageShell({
-    title: "Case | Foshan Qianshuo Technology Co., Ltd",
-    description: "Food drying and processing case studies from Qianshuo Technology customers around the world.",
+    title: "Case | Foshan QSence Technology Co., Ltd.",
+    description: "Food drying and processing case studies from QSence Technology customers around the world.",
     active: "case.html",
     depth: 0,
     lang: "en",

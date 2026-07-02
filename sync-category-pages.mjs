@@ -157,6 +157,8 @@ async function syncCategory(slug, lang = "en") {
     depth,
     lang,
     categorySlug: slug,
+    pageKey: `category:${slug}`,
+    canonicalPath: lang === "en" ? `${slug}/index.html` : `${langConf.path}/${slug}/index.html`,
     body
   });
 

@@ -15,8 +15,8 @@ for (const dir of dirs) {
 for (const file of files) {
   let html = fs.readFileSync(file, "utf8");
   html = html.replace(
-    /<div class="brand">[\s\S]*?<small>Foshan Qianshuo Technology Co\., Ltd<\/small><\/div>/i,
-    '<div class="brand"><img class="brand-logo" src="../assets/source-images/qsfoodmach_com/upload/images/company/6105/baseset/2026/05/27/1779855468357628.webp" alt="QS Foodmach logo" loading="eager" decoding="async" /><small>Foshan Qianshuo Technology Co., Ltd</small></div>'
+    /<div class="brand">[\s\S]*?<small>Foshan QSence Technology Co\., Ltd<\/small><\/div>/i,
+    '<div class="brand"><img class="brand-logo" src="../assets/source-images/qsfoodmach_com/upload/images/company/6105/baseset/2026/05/27/1779855468357628.webp" alt="QS Foodmach logo" loading="eager" decoding="async" /><small>Foshan QSence Technology Co., Ltd.</small></div>'
   );
   html = html.replace(
     /<nav class="nav">[\s\S]*?<\/nav>/i,

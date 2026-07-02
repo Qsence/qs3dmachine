@@ -25,7 +25,7 @@ const html = `<!doctype html>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand"><img class="brand-logo" src="./assets/source-images/qsfoodmach_com/upload/images/company/6105/baseset/2026/05/27/1779855468357628.webp" alt="QS Foodmach logo" loading="eager" decoding="async" /><small>Foshan Qianshuo Technology Co., Ltd</small></div>
+      <div class="brand"><img class="brand-logo" src="./assets/source-images/qsfoodmach_com/upload/images/company/6105/baseset/2026/05/27/1779855468357628.webp" alt="QS Foodmach logo" loading="eager" decoding="async" /><small>Foshan QSence Technology Co., Ltd.</small></div>
       <nav class="nav">
         <a href="./index.html">Home</a>
         <a href="./about.html">About Us</a>
@@ -53,7 +53,7 @@ const html = `<!doctype html>
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="container">© 2026 Foshan Qianshuo Technology Co., Ltd</div></footer>
+  <footer class="footer"><div class="container">© 2026 Foshan QSence Technology Co., Ltd.</div></footer>
   <script src="./app.js"></script>
 </body>
 </html>`;

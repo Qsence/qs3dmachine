@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const root = process.cwd();
-const site = "https://qsfoodmach.com";
+const site = process.env.SITE_URL || "https://qsfoodmach.com";
 const includeDirs = ["", "articles", "products"];
 const langDirs = fs.readdirSync(root).filter((d) => d.startsWith("lang_") && fs.statSync(path.join(root, d)).isDirectory());
 for (const d of langDirs) includeDirs.push(d);
@@ -10,8 +10,9 @@ for (const d of langDirs) includeDirs.push(d);
 const categoryDirs = fs
   .readdirSync(root)
   .filter((d) => fs.statSync(path.join(root, d)).isDirectory() && fs.existsSync(path.join(root, d, "index.html")))
-  .filter((d) => !d.startsWith("lang_") && !["articles", "products", "assets", "data", "node_modules"].includes(d));
+  .filter((d) => !d.startsWith("lang_") && !["articles", "products", "assets", "data", "node_modules", "api", "scripts", "deploy", "config"].includes(d));
 for (const d of categoryDirs) includeDirs.push(d);
+
 const pages = [];
 
 for (const d of includeDirs) {
@@ -45,10 +46,13 @@ pages.sort((a, b) => {
   return a.localeCompare(b);
 });
 
+const today = new Date().toISOString().slice(0, 10);
+
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
   .map((p) => {
     const loc = p === "index.html" ? `${site}/` : `${site}/${p}`;
-    return `  <url><loc>${loc}</loc></url>`;
+    const priority = p === "index.html" ? "1.0" : p.includes("articles/") ? "0.7" : p.includes("products/") ? "0.8" : "0.6";
+    return `  <url><loc>${loc}</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>${priority}</priority></url>`;
   })
   .join("\n")}\n</urlset>\n`;
 

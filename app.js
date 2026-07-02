@@ -84,20 +84,6 @@
     });
   }
 
-  const floatContact = document.querySelector(".float-contact");
-  const floatToggle = document.querySelector(".float-contact-toggle");
-  if (floatContact && floatToggle) {
-    floatToggle.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const open = floatContact.classList.toggle("is-open");
-      floatToggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-    document.addEventListener("click", () => {
-      floatContact.classList.remove("is-open");
-      floatToggle.setAttribute("aria-expanded", "false");
-    });
-  }
-
   const slider = document.querySelector("[data-slider]");
   if (slider) {
     const slides = [...slider.querySelectorAll(".hero-slide")];
@@ -147,35 +133,38 @@
     });
   });
 
-  document.querySelectorAll(".contact-form").forEach((form) => {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      form.classList.add("is-invalid");
-      if (!form.checkValidity()) {
-        form.reportValidity();
+  function loadScript(src) {
+    return new Promise((resolve) => {
+      if (document.querySelector('script[src="' + src + '"]')) {
+        resolve();
         return;
       }
-
-      const data = new FormData(form);
-      const subject = encodeURIComponent("Website inquiry from " + (data.get("customer_name") || "visitor"));
-      const body = encodeURIComponent(
-        [
-          "Name: " + (data.get("customer_name") || ""),
-          "Email: " + (data.get("email") || ""),
-          "Phone: " + (data.get("mobile") || ""),
-          "Country: " + (data.get("country") || ""),
-          "",
-          "Message:",
-          data.get("contents") || ""
-        ].join("\n")
-      );
-
-      const success = form.querySelector(".contact-form-success");
-      if (success) {
-        success.hidden = false;
-      }
-
-      window.location.href = "mailto:evans@qsfoodmach.com?subject=" + subject + "&body=" + body;
+      const el = document.createElement("script");
+      el.src = src;
+      el.onload = resolve;
+      el.onerror = resolve;
+      document.body.appendChild(el);
     });
-  });
+  }
+
+  if (!document.querySelector('script[src="/inquiry-form.js"]')) {
+    loadScript("/assets/lead-config.js").then(() => loadScript("/inquiry-form.js"));
+  }
+
+  if (!document.querySelector('script[src="/float-contact.js"]')) {
+    const script = document.createElement("script");
+    script.src = "/float-contact.js";
+    document.body.appendChild(script);
+  }
+
+  const followLinks = document.querySelector(".follow-links");
+  if (followLinks && !document.querySelector(".follow-qr-grid")) {
+    const grid = document.createElement("div");
+    grid.className = "follow-qr-grid";
+    grid.innerHTML =
+      '<figure class="follow-qr-item"><img src="/assets/float/whatsapp-qr.png" width="88" height="88" alt="WhatsApp" loading="lazy" decoding="async" /><figcaption>WhatsApp</figcaption></figure>' +
+      '<figure class="follow-qr-item"><img src="/assets/float/zalo-qr.png" width="88" height="88" alt="Zalo" loading="lazy" decoding="async" /><figcaption>Zalo</figcaption></figure>' +
+      '<figure class="follow-qr-item"><img src="/assets/float/wechat-qr.png" width="88" height="88" alt="WeChat" loading="lazy" decoding="async" /><figcaption>WeChat</figcaption></figure>';
+    followLinks.replaceWith(grid);
+  }
 })();

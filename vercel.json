@@ -1,0 +1,6 @@
+{
+  "installCommand": "npm install --omit=dev",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "rewrites": [{ "source": "/api/chat", "destination": "/api/chat" }]
+}

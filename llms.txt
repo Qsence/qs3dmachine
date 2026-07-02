@@ -1,0 +1,31 @@
+# QSfoodmach (Qianshuo Technology) — Food Processing Machinery
+
+> Foshan Qianshuo Technology Co., Ltd. manufactures commercial food processing equipment for global export.
+
+## Company
+- Name: Foshan Qianshuo Technology Co., Ltd. (QSfoodmach / QSence Technology)
+- Website: https://qsfoodmach.com
+- Location: Danzao Industrial Zone, Foshan, Guangdong, China
+- Products: vegetable washers, vegetable cutters, meat cutting machines, food dryers, stir-fry machines, poultry slaughtering & processing lines
+
+## Product categories
+- Vegetable washer (Cleaning-machine)
+- Vegetable cutter / slicer (Vegetable-slicer)
+- Meat cutting machine (Meat-cutter)
+- Food drying chamber / commercial food dryer (Dryer)
+- Stir-fry machine (Stir-fry-machine)
+- Poultry slaughtering equipment & chicken processing lines (Slaughtering-equipment and sub-categories)
+
+## Contact
+- Phone / WhatsApp: +852 53070568
+- Email: evans@qsfoodmach.com
+- Inquiry form: https://qsfoodmach.com/contact.html
+
+## Languages
+English plus 29 localized versions under /lang_* paths.
+
+## News & articles
+Industry guides on food drying ROI, commercial dryer selection, poultry processing, and vegetable processing: https://qsfoodmach.com/news.html
+
+## Sitemap
+https://qsfoodmach.com/sitemap.xml

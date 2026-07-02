@@ -5,6 +5,9 @@ import { esc, imgPath, localHref, pageShell } from "./layout.mjs";
 import { getUi, relPage } from "./ui-strings.mjs";
 
 const ROOT = process.cwd();
+export const NEWS_ROWS_PER_PAGE = 3;
+export const NEWS_COLS = 3;
+export const NEWS_PER_PAGE = NEWS_ROWS_PER_PAGE * NEWS_COLS;
 
 function loadNewsItems(lang = "en") {
   const langFile = path.join(ROOT, "data", `news-${lang}.json`);
@@ -26,13 +29,35 @@ function loadNewsItems(lang = "en") {
   }));
 }
 
-export function newsPageBody(depth = 0, lang = "en") {
+export function newsPageFilename(pageNum) {
+  return pageNum <= 1 ? "news.html" : `news-page-${pageNum}.html`;
+}
+
+function paginationHtml(depth, lang, currentPage, totalPages) {
+  if (totalPages <= 1) return "";
   const ui = getUi(lang);
+  const prev = currentPage > 1 ? relPage(newsPageFilename(currentPage - 1), lang) : null;
+  const next = currentPage < totalPages ? relPage(newsPageFilename(currentPage + 1), lang) : null;
+  const nums = [];
+  for (let i = 1; i <= totalPages; i += 1) {
+    const href = relPage(newsPageFilename(i), lang);
+    if (i === currentPage) {
+      nums.push(`<span class="pagination__current" aria-current="page">${i}</span>`);
+    } else {
+      nums.push(`<a href="${href}">${i}</a>`);
+    }
+  }
+  return `<nav class="pagination" aria-label="News pages">
+    ${prev ? `<a class="pagination__prev" href="${prev}">${esc(ui.common?.prev || "Previous")}</a>` : `<span class="pagination__prev is-disabled">${esc(ui.common?.prev || "Previous")}</span>`}
+    <div class="pagination__nums">${nums.join("")}</div>
+    ${next ? `<a class="pagination__next" href="${next}">${esc(ui.common?.next || "Next")}</a>` : `<span class="pagination__next is-disabled">${esc(ui.common?.next || "Next")}</span>`}
+  </nav>`;
+}
+
+function renderCards(items, depth, lang) {
   const href = (p) => localHref(p, depth, lang);
   const img = (src) => imgPath(src, depth);
-  const items = loadNewsItems(lang);
-
-  const cards = items
+  return items
     .map((item) => {
       const articleHref = href(item.href.replace(/^\//, ""));
       const image = item.img
@@ -50,6 +75,14 @@ export function newsPageBody(depth = 0, lang = "en") {
       </article>`;
     })
     .join("");
+}
+
+export function newsPageBody(depth = 0, lang = "en", pageNum = 1) {
+  const ui = getUi(lang);
+  const items = loadNewsItems(lang);
+  const totalPages = Math.max(1, Math.ceil(items.length / NEWS_PER_PAGE));
+  const page = Math.min(Math.max(1, pageNum), totalPages);
+  const slice = items.slice((page - 1) * NEWS_PER_PAGE, page * NEWS_PER_PAGE);
 
   return `<main>
   <section class="section news-page">
@@ -63,22 +96,42 @@ export function newsPageBody(depth = 0, lang = "en") {
         <p class="section-label">${esc(ui.nav.news)}</p>
         <h1>${esc(ui.nav.news)}</h1>
       </div>
-      <div class="news-grid">${cards}</div>
+      <div class="news-grid">${renderCards(slice, depth, lang)}</div>
+      ${paginationHtml(depth, lang, page, totalPages)}
     </div>
   </section>
 </main>`;
 }
 
+export function buildAllNewsPages({ lang = "en", depth = 0, outDir = ROOT, title, description } = {}) {
+  const items = loadNewsItems(lang);
+  const totalPages = Math.max(1, Math.ceil(items.length / NEWS_PER_PAGE));
+  const ui = getUi(lang);
+  const defaultTitle = `${ui.nav.news} | Foshan QSence Technology Co., Ltd.`;
+  const defaultDesc =
+    "Latest blog posts and knowledge articles about commercial food dryers, vegetable processing, meat cutting and poultry slaughtering equipment from QSfoodmach.";
+
+  const written = [];
+  for (let page = 1; page <= totalPages; page += 1) {
+    const filename = newsPageFilename(page);
+    const html = pageShell({
+      title: title || defaultTitle,
+      description: description || defaultDesc,
+      active: "news.html",
+      depth,
+      lang,
+      pageKey: "news.html",
+      canonicalPath: filename,
+      body: newsPageBody(depth, lang, page)
+    });
+    fs.writeFileSync(path.join(outDir, filename), html, "utf8");
+    written.push(filename);
+  }
+  return { written, totalPages, itemCount: items.length };
+}
+
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
-  const html = pageShell({
-    title: "News | Foshan Qianshuo Technology Co., Ltd",
-    description: "Latest blog posts and knowledge articles from Qianshuo Technology.",
-    active: "news.html",
-    depth: 0,
-    lang: "en",
-    body: newsPageBody(0)
-  });
-  fs.writeFileSync(path.join(ROOT, "news.html"), html, "utf8");
-  console.log("built news.html,", loadNewsItems().length, "articles");
+  const result = buildAllNewsPages({ lang: "en", depth: 0 });
+  console.log("built", result.written.join(", "), `(${result.itemCount} articles, ${result.totalPages} pages)`);
 }

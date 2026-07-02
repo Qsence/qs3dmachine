@@ -3,6 +3,7 @@ import path from "node:path";
 import { CATEGORY_SET, CATEGORY_SLUGS, SIDEBAR_NAV } from "./categories.mjs";
 import { LANGUAGES } from "./languages.mjs";
 import { categoryLabel, categoryPageHref, getUi, langSwitchHref, relPage } from "./ui-strings.mjs";
+import { seoHeadHtml, jsonLdArticle, jsonLdProduct } from "./seo.mjs";
 
 const ROOT = process.cwd();
 const manifestPath = path.join(ROOT, "assets/source-images/manifest.json");
@@ -177,6 +178,23 @@ export function headerHtml({ active = "index.html", depth = 0, lang = "en", cate
 </header>`;
 }
 
+export function footerFollowQrHtml(ui) {
+  return `<div class="follow-qr-grid">
+    <figure class="follow-qr-item">
+      <img src="/assets/float/whatsapp-qr.png" width="88" height="88" alt="${esc(ui.common.whatsapp)}" loading="lazy" decoding="async" />
+      <figcaption>${esc(ui.common.whatsapp)}</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/zalo-qr.png" width="88" height="88" alt="Zalo" loading="lazy" decoding="async" />
+      <figcaption>Zalo</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/wechat-qr.png" width="88" height="88" alt="WeChat" loading="lazy" decoding="async" />
+      <figcaption>WeChat</figcaption>
+    </figure>
+  </div>`;
+}
+
 export function footerHtml({ depth = 0, lang = "en" } = {}) {
   const ui = getUi(lang);
   const p = (file) => localHref(file, depth, lang);
@@ -200,10 +218,7 @@ export function footerHtml({ depth = 0, lang = "en" } = {}) {
     <div class="footer-brand">
       <img src="${img("/upload/images/company/6105/baseset/2026/05/27/1779855468357628.webp")}" alt="Intelligent Food Machinery, Qianshuo Pioneers Freshness into the Future" loading="lazy" decoding="async" />
       <p class="follow-title">${esc(ui.footer.followTitle)}</p>
-      <div class="follow-links">
-        <a href="https://www.linkedin.com/company/qsfoodmach/" target="_blank" rel="nofollow noopener">${esc(ui.common.linkedin)}</a>
-        <a href="https://wa.me/8618578391530" target="_blank" rel="nofollow noopener">${esc(ui.common.whatsapp)}</a>
-      </div>
+      ${footerFollowQrHtml(ui)}
     </div>
     <div>
       <h3>${esc(ui.footer.products)}</h3>
@@ -241,20 +256,35 @@ export function footerHtml({ depth = 0, lang = "en" } = {}) {
     © 2026 Foshan Qianshuo Technology Co., Ltd
     <a href="${p("sitemap.xml")}" target="_blank" rel="nofollow">${esc(ui.footer.siteMap)}</a>
   </div>
-</footer>
-<aside class="float-contact" aria-label="Quick contact">
-  <button class="float-contact-toggle" type="button" aria-expanded="false" aria-label="Open contact menu">✉</button>
-  <div class="float-contact-menu">
-    <a href="${p("contacts")}">${esc(ui.floatContact.contactUs)}</a>
-    <a href="mailto:evans@qsfoodmach.com">${esc(ui.floatContact.email)}</a>
-    <a href="tel:+86 18578391530">+86 18578391530</a>
-    <a href="https://wa.me/8618578391530" target="_blank" rel="noopener">${esc(ui.floatContact.whatsapp)}</a>
-  </div>
-</aside>`;
+</footer>`;
 }
 
-export function pageShell({ title, description, active, depth = 0, lang = "en", categorySlug = "", body }) {
+export function pageShell({
+  title,
+  description,
+  active,
+  depth = 0,
+  lang = "en",
+  categorySlug = "",
+  body,
+  canonicalPath,
+  pageKey,
+  keywords = "",
+  seoType = "website",
+  jsonLdExtra = null,
+}) {
   const htmlLang = lang === "jp" ? "ja" : lang === "kor" ? "ko" : lang === "fra" ? "fr" : lang === "spa" ? "es" : lang === "ara" ? "ar" : lang === "ru" ? "ru" : lang === "pt" ? "pt" : lang === "de" ? "de" : lang === "vie" ? "vi" : lang === "cs" ? "cs" : lang === "uk" ? "uk" : lang;
+  const canon = canonicalPath || active || "index.html";
+  const headSeo = seoHeadHtml({
+    pageKey,
+    lang,
+    title,
+    description,
+    canonicalPath: canon,
+    keywords,
+    type: seoType,
+    jsonLd: jsonLdExtra,
+  });
   return `<!doctype html>
 <html lang="${htmlLang}">
 <head>
@@ -262,6 +292,7 @@ export function pageShell({ title, description, active, depth = 0, lang = "en", 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
+${headSeo}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -271,7 +302,12 @@ export function pageShell({ title, description, active, depth = 0, lang = "en", 
 ${headerHtml({ active, depth, lang, categorySlug })}
 ${body}
 ${footerHtml({ depth, lang })}
+<script src="/assets/lead-config.js"></script>
+<script src="/inquiry-form.js"></script>
+<script src="/float-contact.js"></script>
 <script src="/app.js"></script>
 </body>
 </html>`;
 }
+
+export { jsonLdArticle, jsonLdProduct };

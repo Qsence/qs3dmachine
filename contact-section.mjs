@@ -1,7 +1,10 @@
-import { esc, imgPath } from "./layout.mjs";
+import { esc, imgPath, footerFollowQrHtml } from "./layout.mjs";
 import { getUi } from "./ui-strings.mjs";
 
 export const CONTACT_IMAGE = "/template/A-70/static/picture/contact-img.webp";
+export const CONTACT_PHONE_DISPLAY = "+852 53070568";
+export const CONTACT_PHONE_TEL = "tel:+85253070568";
+export const CONTACT_WHATSAPP_URL = "https://wa.me/85253070568";
 
 export const ICONS = {
   phone: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
@@ -17,7 +20,7 @@ const EN_FORM = {
   formIntro: "If you have more information you would like to know, fill in the form below and our staff will contact you as soon as possible.",
   submit: "Send Message",
   requiredNote: "Fields marked with * are required.",
-  success: "Thank you! Your email client will open so you can send the message. We will reply shortly.",
+  success: "Thank you! Your message has been sent. We will reply shortly.",
   fields: {
     customer_name: { label: "Name", placeholder: "Your name" },
     email: { label: "E-mail", placeholder: "your@email.com" },
@@ -78,7 +81,7 @@ export function contactGridHtml(depth = 0, { formId = "contactForm", fieldPrefix
                 <span class="contact-info-icon" aria-hidden="true">${ICONS.phone}</span>
                 <div>
                   <strong>${esc(s.labels.phone)}</strong>
-                  <a href="tel:+8618578391530">+86 18578391530</a>
+                  <a href="${CONTACT_PHONE_TEL}">${CONTACT_PHONE_DISPLAY}</a>
                 </div>
               </li>
               <li>
@@ -92,7 +95,7 @@ export function contactGridHtml(depth = 0, { formId = "contactForm", fieldPrefix
                 <span class="contact-info-icon" aria-hidden="true">${ICONS.chat}</span>
                 <div>
                   <strong>${esc(s.labels.whatsapp)}</strong>
-                  <a href="https://wa.me/8618578391530" target="_blank" rel="nofollow noopener">+86 18578391530</a>
+                  <a href="${CONTACT_WHATSAPP_URL}" target="_blank" rel="nofollow noopener">${CONTACT_PHONE_DISPLAY}</a>
                 </div>
               </li>
               <li>
@@ -112,10 +115,7 @@ export function contactGridHtml(depth = 0, { formId = "contactForm", fieldPrefix
             </ul>
             <div class="contact-social">
               <span>${esc(ui.common.followUs)}</span>
-              <div class="contact-social-links">
-                <a href="https://www.linkedin.com/company/qsfoodmach/" target="_blank" rel="nofollow noopener">${esc(ui.common.linkedin)}</a>
-                <a href="https://wa.me/8618578391530" target="_blank" rel="nofollow noopener">${esc(ui.common.whatsapp)}</a>
-              </div>
+              ${footerFollowQrHtml(ui)}
             </div>
           </div>
         </aside>

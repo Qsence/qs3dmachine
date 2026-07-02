@@ -1,4 +1,10 @@
+import fs from "node:fs";
+import path from "node:path";
 import { decodeHtml, esc, imgPath, localHref } from "./layout.mjs";
+
+const HOMEPAGE_NEWS_ROWS = 2;
+const HOMEPAGE_NEWS_COLS = 3;
+const HOMEPAGE_NEWS_LIMIT = HOMEPAGE_NEWS_ROWS * HOMEPAGE_NEWS_COLS;
 
 export function parseBanners(html) {
   const items = [];
@@ -69,6 +75,48 @@ export function parseCases(html) {
   return { label, subtitle, imgs };
 }
 
+export function loadLocalNewsItems(lang = "en") {
+  const langFile = path.join(process.cwd(), "data", `news-${lang}.json`);
+  if (fs.existsSync(langFile)) {
+    try {
+      return JSON.parse(fs.readFileSync(langFile, "utf8"));
+    } catch {
+      return [];
+    }
+  }
+  if (lang === "en") {
+    const indexPath = path.join(process.cwd(), "articles", "index.json");
+    if (fs.existsSync(indexPath)) {
+      return JSON.parse(fs.readFileSync(indexPath, "utf8")).map((a) => ({
+        date: a.date,
+        href: `/articles/${a.filename}`,
+        title: a.title,
+        excerpt: a.excerpt,
+        img: a.img || "",
+      }));
+    }
+  }
+  return [];
+}
+
+export function mergeNewsItems(scrapedItems, localItems) {
+  const seen = new Set();
+  const out = [];
+  for (const item of localItems) {
+    const key = item.href || item.filename;
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+  }
+  for (const item of scrapedItems) {
+    const key = item.href || item.filename;
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+  }
+  return out;
+}
+
 export function parseNews(html) {
   const block = (html.match(/sk-index-blog[\s\S]*?(?=<\/div>\s*<\/div>\s*<!-- Main Footer|<\/div>\s*<\/div>\s*<\/div>\s*<!-- Main Footer)/) || [])[0] || html;
   const label = decodeHtml((block.match(/sk-index-title-item[^>]*><span>([^<]+)/) || [])[1] || "News & Updates");
@@ -128,7 +176,12 @@ export function buildHomepageBody(raw, depth = 0, lang = "en") {
   const chart = parseChartCta(raw);
   const adv = parseAdvItems(raw);
   const cases = parseCases(raw);
-  const news = parseNews(raw);
+  const parsedNews = parseNews(raw);
+  const localNews = loadLocalNewsItems(lang);
+  const news = {
+    ...parsedNews,
+    items: mergeNewsItems(parsedNews.items, localNews),
+  };
   const ui = parseUiStrings(raw);
 
   const href = (p) => localHref(p, depth, lang);
@@ -255,18 +308,23 @@ export function buildHomepageBody(raw, depth = 0, lang = "en") {
   <section class="section section-alt news-section">
     <div class="container">
       ${sectionHead(news.label, news.subtitle)}
-      <div class="news-grid">${news.items
+      <div class="news-grid">${news.items.slice(0, HOMEPAGE_NEWS_LIMIT)
         .map(
-          (item) => `<article class="news-card">
-        <a class="news-card-media" href="${href(item.href)}">
+          (item) => {
+            const media = item.img
+              ? `<a class="news-card-media" href="${href(item.href)}">
           <img src="${img(item.img)}" alt="${esc(item.title)}" loading="lazy" decoding="async" />
-        </a>
+        </a>`
+              : "";
+            return `<article class="news-card">
+        ${media}
         <div class="news-card-body">
           <time>${esc(item.date)}</time>
           <h3><a href="${href(item.href)}">${esc(item.title)}</a></h3>
           <p>${esc(item.excerpt)}</p>
         </div>
-      </article>`
+      </article>`;
+          }
         )
         .join("")}</div>
     </div>

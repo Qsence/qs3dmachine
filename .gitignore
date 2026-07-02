@@ -3,3 +3,6 @@ node_modules/
 Thumbs.db
 *.log
 _tmp-*
+config/chat.env
+data/inquiries.json
+.vercel

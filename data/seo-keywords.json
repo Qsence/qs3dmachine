@@ -1,0 +1,123 @@
+{
+  "pages": {
+    "index.html": {
+      "en": {
+        "keywords": "commercial food machinery,food processing equipment,vegetable washer,vegetable cutter,meat cutting machine,food dryer,stir fry machine,poultry slaughtering line,chicken processing equipment,QSfoodmach,Qianshuo Technology,Foshan China,OEM food machine,export food equipment"
+      }
+    },
+    "about.html": {
+      "en": {
+        "keywords": "QSfoodmach about,food machinery manufacturer,Foshan food equipment factory,vegetable processing machine supplier,poultry slaughtering equipment OEM,commercial kitchen equipment China"
+      }
+    },
+    "products.html": {
+      "en": {
+        "keywords": "food processing machines catalog,commercial vegetable washer,industrial meat cutter,food drying chamber,stir fry machine,poultry slaughtering equipment,QSfoodmach products"
+      }
+    },
+    "news.html": {
+      "en": {
+        "keywords": "food machinery news,commercial food dryer guide,food drying tips,poultry processing insights,vegetable processing knowledge,QSfoodmach blog"
+      }
+    },
+    "contact.html": {
+      "en": {
+        "keywords": "contact QSfoodmach,food machinery quote,commercial food equipment inquiry,OEM food processing machine,Foshan factory contact"
+      }
+    },
+    "workshops.html": {
+      "en": {
+        "keywords": "QSfoodmach factory,food machinery workshop,manufacturing plant Foshan,stainless steel food equipment production"
+      }
+    },
+    "case.html": {
+      "en": {
+        "keywords": "food machinery case studies,food processing project reference,poultry line installation,dryer project success"
+      }
+    }
+  },
+  "categories": {
+    "Cleaning-machine": {
+      "keywords": "commercial vegetable washer,industrial bubble washer,fruit vegetable cleaning machine,leafy greens washer,stainless steel washing machine"
+    },
+    "Vegetable-slicer": {
+      "keywords": "vegetable cutter machine,commercial vegetable slicer,industrial dicer shredder,potato cutter,french fries machine,corn thresher"
+    },
+    "Meat-cutter": {
+      "keywords": "commercial meat cutting machine,fresh meat slicer,frozen meat cutter,ribs cutting machine,industrial meat processing equipment"
+    },
+    "Dryer": {
+      "keywords": "commercial food dryer,industrial dehydrator,heat pump food dryer,fruit vegetable drying machine,dehumidification dryer"
+    },
+    "Stir-fry-machine": {
+      "keywords": "automatic stir fry machine,commercial wok machine,induction stir fry cooker,gas stir fry machine,central kitchen equipment"
+    },
+    "Slaughtering-equipment": {
+      "keywords": "poultry slaughtering equipment,chicken processing line,broiler slaughter machine,poultry abattoir equipment"
+    },
+    "Chicken-Slaughtering-Equipment": {
+      "keywords": "chicken slaughtering line,broiler processing equipment,poultry slaughter machine,hanging conveyor slaughter"
+    },
+    "Small-Capacity-Standalone-Equipment": {
+      "keywords": "small poultry slaughter equipment,standalone plucking machine,bleeding cone,scalding plucking integrated machine"
+    },
+    "Live-Poultry-Conveying-Equipment": {
+      "keywords": "live poultry conveying,cage stacking machine,poultry cage unloading system"
+    },
+    "Scalding---Plucking-Equipment": {
+      "keywords": "poultry scalding machine,chicken plucking machine,vertical plucker,pre-cooling poultry"
+    },
+    "Chicken-Feet-By-product-Processing-Equipment": {
+      "keywords": "chicken feet peeling machine,poultry by-product processing,wing cutting machine,viscera collection"
+    },
+    "Cleaning---Pre-cooling-Equipment": {
+      "keywords": "poultry pre-cooling machine,chiller pre-cooler,bird cleaning equipment"
+    },
+    "-Cutting--Weighing---Packaging-Equipment": {
+      "keywords": "poultry cutting weighing packaging,grading weigher,vacuum packing machine poultry"
+    },
+    "Spare-Parts---Supporting-Equipment": {
+      "keywords": "poultry processing spare parts,slaughter hook,rubber rod,hair removal disc,supporting equipment"
+    },
+    "Internal-Organs---By-product-Treatment-Equipment": {
+      "keywords": "gizzard peeling machine,duck gizzard peeler,internal organ processing poultry"
+    }
+  },
+  "topics": [
+    {
+      "keyword": "commercial food dryer",
+      "aliases": ["food dryer", "dehydrator", "drying machine"],
+      "related": ["fruit drying", "vegetable dehydrator", "heat pump dryer", "food drying ROI"]
+    },
+    {
+      "keyword": "vegetable cutter",
+      "aliases": ["vegetable slicer", "vegetable dicer"],
+      "related": ["commercial vegetable cutter", "industrial slicer", "potato cutter"]
+    },
+    {
+      "keyword": "meat cutting machine",
+      "aliases": ["meat cutter", "meat slicer"],
+      "related": ["frozen meat cutter", "fresh meat slicer", "ribs cutter"]
+    },
+    {
+      "keyword": "poultry slaughtering",
+      "aliases": ["chicken slaughter", "broiler processing"],
+      "related": ["scalding plucking", "poultry line", "abattoir equipment"]
+    },
+    {
+      "keyword": "stir fry machine",
+      "aliases": ["automatic wok", "stir-fry cooker"],
+      "related": ["central kitchen", "induction wok", "gas stir fry"]
+    },
+    {
+      "keyword": "vegetable washer",
+      "aliases": ["bubble washer", "leafy greens washer"],
+      "related": ["fruit washing machine", "industrial washer"]
+    },
+    {
+      "keyword": "food drying",
+      "aliases": ["dehydration", "dried fruit business"],
+      "related": ["drying temperature", "moisture content", "energy cost drying"]
+    }
+  ]
+}

@@ -22,12 +22,12 @@ const CERTIFICATES = [
 ];
 
 const EN_DEFAULTS = {
-  h1: "Foshan Qianshuo Technology Co., Ltd",
+  h1: "Foshan QSence Technology Co., Ltd.",
   label: "About Us",
   paragraphs: [
-    'Foshan Qianshuo Intelligent Technology Co. Ltd (hereinafter referred to as "Qianshuo Technology") is an innovative technology enterprise located in Shunde, Foshan, focusing on the research and development of intelligent machinery and equipment and industrial applications.',
+    'Foshan QSence Technology Co., Ltd. (hereinafter referred to as "QSence Technology") is an innovative technology enterprise located in Shunde, Foshan, focusing on the research and development of intelligent machinery and equipment and industrial applications.',
     "The company is deeply engaged in the field of food processing, focusing on meat, fruit and vegetable processing equipment, central kitchen pre-treatment system innovation and research and development. The main products are fruit and vegetable cleaning and peeling machine, vegetable cutting machine, meat cutting machine, food dryer, stir-frying machine and so on.",
-    "As a specialized supplier of intelligent machinery, Qianshuo Technology has gathered senior engineers and technical teams in the fields of mechanical design, electrical automation, etc. Through the establishment of an intelligent technology database to continuously iterate product technology, it has formed a complete industrial chain covering R&D and design, precision manufacturing, sales and service in one. The company's products are widely used in modern food factories, restaurant chains, intelligent central kitchen and other fields."
+    "As a specialized supplier of intelligent machinery, QSence Technology has gathered senior engineers and technical teams in the fields of mechanical design, electrical automation, etc. Through the establishment of an intelligent technology database to continuously iterate product technology, it has formed a complete industrial chain covering R&D and design, precision manufacturing, sales and service in one. The company's products are widely used in modern food factories, restaurant chains, intelligent central kitchen and other fields."
   ],
   honorLabel: "Credentials",
   honorTitle: "Honors and Qualifications",
@@ -92,8 +92,8 @@ export function aboutPageBody(depth = 0, lang = "en", parsed = null) {
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const html = pageShell({
-    title: "About Us | Foshan Qianshuo Technology Co., Ltd",
-    description: "Qianshuo Technology is an innovative food machinery enterprise in Foshan, China, specializing in vegetable washers, cutters, dryers and slaughtering equipment.",
+    title: "About Us | Foshan QSence Technology Co., Ltd.",
+    description: "QSence Technology is an innovative food machinery enterprise in Foshan, China, specializing in vegetable washers, cutters, dryers and slaughtering equipment.",
     active: "about.html",
     depth: 0,
     lang: "en",

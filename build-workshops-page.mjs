@@ -39,8 +39,8 @@ export function workshopsPageBody(depth = 0, lang = "en", parsed = null) {
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const html = pageShell({
-    title: "Workshops | Foshan Qianshuo Technology Co., Ltd",
-    description: "Workshop and factory environment photos from Qianshuo Technology food machinery manufacturing facility.",
+    title: "Workshops | Foshan QSence Technology Co., Ltd.",
+    description: "Workshop and factory environment photos from QSence Technology food machinery manufacturing facility.",
     active: "workshops.html",
     depth: 0,
     lang: "en",

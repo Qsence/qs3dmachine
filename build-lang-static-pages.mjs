@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { aboutPageBody } from "./build-about-page.mjs";
 import { casePageBody } from "./build-case-page.mjs";
 import { contactPageBody } from "./build-contact-page.mjs";
-import { newsPageBody } from "./build-news-page.mjs";
+import { buildAllNewsPages } from "./build-news-page.mjs";
 import { productsHubBody } from "./build-products-page.mjs";
 import { workshopsPageBody } from "./build-workshops-page.mjs";
 import { parseNews, parseNewsList, parsePageMeta } from "./homepage-builder.mjs";
@@ -56,13 +56,6 @@ const STATIC_PAGES = [
     body: casePageBody,
     key: "case.html",
     parse: parseGalleryPage
-  },
-  {
-    file: "news.html",
-    active: "news.html",
-    body: newsPageBody,
-    key: "news.html",
-    parse: null
   }
 ];
 
@@ -82,6 +75,20 @@ async function buildLangPages(lang) {
   const outDir = code === "en" ? ROOT : path.join(ROOT, lang.path);
   fs.mkdirSync(outDir, { recursive: true });
 
+  let newsTitle = "";
+  let newsDescription = "";
+
+  try {
+    const url = sourcePageUrl(code, "news.html");
+    const raw = await fetchHtml(url);
+    const meta = parsePageMeta(raw);
+    newsTitle = meta.title;
+    newsDescription = meta.description;
+    saveNewsItems(code, parseNewsList(raw));
+  } catch (e) {
+    console.warn("news fetch fail", code, e.message);
+  }
+
   for (const page of STATIC_PAGES) {
     let title = "";
     let description = "";
@@ -94,17 +101,14 @@ async function buildLangPages(lang) {
       const meta = parsePageMeta(raw);
       title = meta.title;
       description = meta.description;
-      if (page.key === "news.html") {
-        const items = parseNewsList(raw);
-        saveNewsItems(code, items);
-      } else if (page.parse) {
+      if (page.parse) {
         parsed = page.parse(raw);
       }
     } catch (e) {
       console.warn("page fetch fail", code, page.file, e.message);
       const ui = getUi(code);
       const navKey = page.active.replace(".html", "");
-      title = `${ui.nav[navKey] || page.file} | Foshan Qianshuo Technology Co., Ltd`;
+      title = `${ui.nav[navKey] || page.file} | Foshan QSence Technology Co., Ltd.`;
     }
 
     body = page.body(depth, code, parsed);
@@ -115,12 +119,23 @@ async function buildLangPages(lang) {
       active: page.active,
       depth,
       lang: code,
+      pageKey: page.key,
+      canonicalPath: page.file,
       body
     });
 
     fs.writeFileSync(path.join(outDir, page.file), html, "utf8");
     console.log("built", code, page.file);
   }
+
+  const newsResult = buildAllNewsPages({
+    lang: code,
+    depth,
+    outDir,
+    title: newsTitle,
+    description: newsDescription
+  });
+  console.log("built", code, newsResult.written.join(", "));
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
