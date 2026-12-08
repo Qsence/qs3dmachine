@@ -1,3 +1,5 @@
+import { SITE_URL } from "./site-config.mjs";
+
 export const LANGUAGES = [
   { code: "en", flag: "en", label: "English", short: "en", path: "" },
   { code: "jp", flag: "jp", label: "日本語", short: "jp", path: "lang_jp" },
@@ -40,6 +42,6 @@ export function langHomeHref(code, currentLang = "en", depth = 0) {
 }
 
 export function sourceLangUrl(code) {
-  if (code === "en") return "https://qsfoodmach.com/";
-  return `https://qsfoodmach.com/lang_${code}`;
+  if (code === "en") return `${SITE_URL}/`;
+  return `${SITE_URL}/lang_${code}`;
 }

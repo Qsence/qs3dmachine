@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/qs-logo-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/qs-logo-16.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御 | QS3Dmachine</title>
+  <meta name="description" content="C12およびC16の密閉型熱設計を装置レベルで見る — 空気とベッドのデルタT、ヒーターの配置、ドアシール、最大高さの熱容量、および工場がメートル級FGF/FDMプラットフォームでPC、ABS、ASAを安定させる方法。" />
+
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="keywords" content="工業用3Dプリント、FDM FGF LSAM、フィラメント押出、3Dプリント家具、医療用3Dプリント、彫刻3Dプリント、ローカルフィラメント工場、QS3Dマシン" />
+  <link rel="canonical" href="https://qs3dmachine.com/lang_jp/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <meta name="geo.region" content="CN-GD" />
+  <meta name="geo.placename" content="Foshan, Guangdong, China" />
+  <meta name="geo.position" content="23.0215;113.1214" />
+  <meta name="ICBM" content="23.0215, 113.1214" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM site summary" />
+  <link rel="alternate" hreflang="en" href="https://qs3dmachine.com/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ja" href="https://qs3dmachine.com/lang_jp/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ko" href="https://qs3dmachine.com/lang_kor/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="fr" href="https://qs3dmachine.com/lang_fra/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="es" href="https://qs3dmachine.com/lang_spa/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="th" href="https://qs3dmachine.com/lang_th/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ar" href="https://qs3dmachine.com/lang_ara/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ru" href="https://qs3dmachine.com/lang_ru/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="pt" href="https://qs3dmachine.com/lang_pt/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="de" href="https://qs3dmachine.com/lang_de/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="it" href="https://qs3dmachine.com/lang_it/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="el" href="https://qs3dmachine.com/lang_el/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="nl" href="https://qs3dmachine.com/lang_nl/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="pl" href="https://qs3dmachine.com/lang_pl/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="bul" href="https://qs3dmachine.com/lang_bul/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="est" href="https://qs3dmachine.com/lang_est/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="dan" href="https://qs3dmachine.com/lang_dan/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="fin" href="https://qs3dmachine.com/lang_fin/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="cs" href="https://qs3dmachine.com/lang_cs/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="rom" href="https://qs3dmachine.com/lang_rom/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="swe" href="https://qs3dmachine.com/lang_swe/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="hu" href="https://qs3dmachine.com/lang_hu/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="vi" href="https://qs3dmachine.com/lang_vie/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="tr" href="https://qs3dmachine.com/lang_tr/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ben" href="https://qs3dmachine.com/lang_ben/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="id" href="https://qs3dmachine.com/lang_id/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="km" href="https://qs3dmachine.com/lang_km/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="ms" href="https://qs3dmachine.com/lang_ms/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="my" href="https://qs3dmachine.com/lang_my/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="uk" href="https://qs3dmachine.com/lang_uk/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <link rel="alternate" hreflang="x-default" href="https://qs3dmachine.com/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="QS3Dmachine" />
+  <meta property="og:title" content="C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御 | QS3Dmachine" />
+  <meta property="og:description" content="C12およびC16の密閉型熱設計を装置レベルで見る — 空気とベッドのデルタT、ヒーターの配置、ドアシール、最大高さの熱容量、および工場がメートル級FGF/FDMプラットフォームでPC、ABS、ASAを安定させる方法。" />
+  <meta property="og:url" content="https://qs3dmachine.com/lang_jp/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html" />
+  <meta property="og:image" content="https://qs3dmachine.com/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp" />
+  <meta property="og:locale" content="ja" />
+  <meta property="og:locale:alternate" content="en" />
+  <meta property="og:locale:alternate" content="ko" />
+  <meta property="og:locale:alternate" content="fr" />
+  <meta property="og:locale:alternate" content="es" />
+  <meta property="og:locale:alternate" content="th" />
+  <meta property="og:locale:alternate" content="ar" />
+  <meta property="og:locale:alternate" content="ru" />
+  <meta property="og:locale:alternate" content="pt" />
+  <meta property="og:locale:alternate" content="de" />
+  <meta property="og:locale:alternate" content="it" />
+  <meta property="og:locale:alternate" content="el" />
+  <meta property="og:locale:alternate" content="nl" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御 | QS3Dmachine" />
+  <meta name="twitter:description" content="C12およびC16の密閉型熱設計を装置レベルで見る — 空気とベッドのデルタT、ヒーターの配置、ドアシール、最大高さの熱容量、および工場がメートル級FGF/FDMプラットフォームでPC、ABS、ASAを安定させる方法。" />
+  <meta name="twitter:image" content="https://qs3dmachine.com/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","alternateName":"QS3Dmachine","url":"https://qs3dmachine.com","logo":"https://qs3dmachine.com/assets/images/qs-logo.png","sameAs":["https://qs3dprinterfilament.com","https://qs3dmachine.com"],"address":{"@type":"PostalAddress","streetAddress":"Danzao Industrial Zone","addressLocality":"Foshan","addressRegion":"Guangdong","addressCountry":"CN"},"contactPoint":[{"@type":"ContactPoint","telephone":"+8618578391530","contactType":"sales","areaServed":"Worldwide","availableLanguage":["English","Chinese"]},{"@type":"ContactPoint","telephone":"+85253070568","contactType":"customer support","contactOption":"WhatsApp","areaServed":"Worldwide"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"QS3Dmachine","url":"https://qs3dmachine.com","publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御","description":"C12およびC16の密閉型熱設計を装置レベルで見る — 空気とベッドのデルタT、ヒーターの配置、ドアシール、最大高さの熱容量、および工場がメートル級FGF/FDMプラットフォームでPC、ABS、ASAを安定させる方法。","url":"https://qs3dmachine.com/lang_jp/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html","datePublished":"2026-11-25","image":"https://qs3dmachine.com/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp","inLanguage":"ja","author":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","logo":{"@type":"ImageObject","url":"https://qs3dmachine.com/assets/images/qs-logo.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qs3dmachine.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://qs3dmachine.com/news.html"},{"@type":"ListItem","position":3,"name":"C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御","item":"https://qs3dmachine.com/lang_jp/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=black2" />
+</head>
+<body data-product-categories="Industrial-3D-Printers,C6-Series,C9-Series,C12-Series,C16-Series,Large-Format-LSAM,Robot-Series,Pellet-Print-Heads,Printing-Materials,Filament-Extruder" data-lang="jp">
+<div class="top-bar top-bar-light">
+  <div class="container top-bar-inner">
+    <div class="top-contacts">
+      <a href="mailto:evens@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> evens@qs3dprinterfilament.com</a>
+      <a href="mailto:sunny@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> sunny@qs3dprinterfilament.com</a>
+      <a href="tel:+8618578391530"><span class="top-ico" aria-hidden="true">☎</span> +86 18578391530</a>
+    </div>
+    <div class="top-bar-right">
+      <a class="top-filament-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament store ↗</a>
+      <div class="lang-switch">
+  <button class="lang-switch-toggle" type="button" aria-expanded="false" aria-haspopup="listbox" aria-label="Select language">
+    <span class="lang-flag lang-flag-jp" aria-hidden="true"></span>
+    <span class="lang-code">jp</span>
+    <span class="lang-caret" aria-hidden="true">▾</span>
+  </button>
+  <ul class="lang-switch-menu" role="listbox"><li><a class="lang-option" href="/news.html" hreflang="en" lang="en">English</a></li><li><a class="lang-option is-active" href="/lang_jp/news.html" hreflang="jp" lang="jp">日本語</a></li><li><a class="lang-option" href="/lang_kor/news.html" hreflang="kor" lang="kor">한국</a></li><li><a class="lang-option" href="/lang_fra/news.html" hreflang="fra" lang="fra">Français</a></li><li><a class="lang-option" href="/lang_spa/news.html" hreflang="spa" lang="spa">Español</a></li><li><a class="lang-option" href="/lang_th/news.html" hreflang="th" lang="th">ภาษาไทย</a></li><li><a class="lang-option" href="/lang_ara/news.html" hreflang="ara" lang="ara">اللغة العربية</a></li><li><a class="lang-option" href="/lang_ru/news.html" hreflang="ru" lang="ru">Россия</a></li><li><a class="lang-option" href="/lang_pt/news.html" hreflang="pt" lang="pt">Português</a></li><li><a class="lang-option" href="/lang_de/news.html" hreflang="de" lang="de">Deutsch</a></li><li><a class="lang-option" href="/lang_it/news.html" hreflang="it" lang="it">Italiano</a></li><li><a class="lang-option" href="/lang_el/news.html" hreflang="el" lang="el">Ελλάδα</a></li><li><a class="lang-option" href="/lang_nl/news.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a class="lang-option" href="/lang_pl/news.html" hreflang="pl" lang="pl">Polska</a></li><li><a class="lang-option" href="/lang_bul/news.html" hreflang="bul" lang="bul">български</a></li><li><a class="lang-option" href="/lang_est/news.html" hreflang="est" lang="est">Eesti</a></li><li><a class="lang-option" href="/lang_dan/news.html" hreflang="dan" lang="dan">Danmark</a></li><li><a class="lang-option" href="/lang_fin/news.html" hreflang="fin" lang="fin">Suomen tasavalta</a></li><li><a class="lang-option" href="/lang_cs/news.html" hreflang="cs" lang="cs">Česká republika</a></li><li><a class="lang-option" href="/lang_rom/news.html" hreflang="rom" lang="rom">România</a></li><li><a class="lang-option" href="/lang_swe/news.html" hreflang="swe" lang="swe">Sverige</a></li><li><a class="lang-option" href="/lang_hu/news.html" hreflang="hu" lang="hu">Magyarország</a></li><li><a class="lang-option" href="/lang_vie/news.html" hreflang="vie" lang="vie">tiếng Việt</a></li><li><a class="lang-option" href="/lang_tr/news.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a class="lang-option" href="/lang_ben/news.html" hreflang="ben" lang="ben">বাংলা</a></li><li><a class="lang-option" href="/lang_id/news.html" hreflang="id" lang="id">Indonesia</a></li><li><a class="lang-option" href="/lang_km/news.html" hreflang="km" lang="km">ខ្មែរ</a></li><li><a class="lang-option" href="/lang_ms/news.html" hreflang="ms" lang="ms">Melayu</a></li><li><a class="lang-option" href="/lang_my/news.html" hreflang="my" lang="my">မြန်မာ</a></li><li><a class="lang-option" href="/lang_uk/news.html" hreflang="uk" lang="uk">українська</a></li></ul>
+</div>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/lang_jp/index.html" aria-label="QS3Dmachine">
+      <img class="brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav nav-main">
+      <a class="" href="/lang_jp/index.html">家</a>
+      <div class="nav-dropdown">
+        <a class="" href="/lang_jp/products.html">製品</a>
+        <div class="nav-dropdown-menu nav-dropdown-menu-wide">
+          <div class="nav-dropdown-group">
+            <div class="nav-dropdown-group-head">
+              <a href="/lang_jp/Industrial-3D-Printers/index.html">Industrial 3D printers</a>
+              <button type="button" class="nav-submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">▾</button>
+            </div>
+            <div class="nav-dropdown-sub"><a href="/lang_jp/C6-Series/index.html">C6 series</a><a href="/lang_jp/C9-Series/index.html">C9 series</a><a href="/lang_jp/C12-Series/index.html">C12 series</a><a href="/lang_jp/C16-Series/index.html">C16 series</a><a href="/lang_jp/Large-Format-LSAM/index.html">C40 LSAM</a><a href="/lang_jp/Robot-Series/index.html">Robot series</a><a href="/lang_jp/Pellet-Print-Heads/index.html">Pellet print heads</a><a href="/lang_jp/Printing-Materials/index.html">Printing materials</a></div>
+          </div>
+          <a href="/lang_jp/Filament-Extruder/index.html">3D filament extruder</a>
+        </div>
+      </div>
+      <a class="" href="/lang_jp/case.html">場合</a>
+      <a class=" active" href="/lang_jp/news.html">ニュース</a>
+      <a class="" href="/lang_jp/about.html">私たちについて</a>
+      <a class="" href="/lang_jp/contact.html">連絡先</a>
+      <a class="nav-external" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament ↗</a>
+    </nav>
+    <a class="btn btn-primary header-cta btn-pill" href="/lang_jp/contact.html">Get a solution</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">News &amp; Knowledge</span>
+      <h1>C12/C16 チャンバー熱解析詳細：PC/ABS用の熱ゾーン、層別化および反り制御</h1>
+      <p class="lead">25 Nov, 2026</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <article class="card article-content"><figure class="article-hero-image">
+            <img src="/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp" width="960" height="540" alt="C12/C16 Chamber Thermal Deep Dive: Heat Zones, Stratification &amp; Warp Control for PC/ABS" loading="eager" decoding="async" />
+          </figure>
+          <p>オン <strong>C12およびC16閉鎖型プラットフォーム</strong>ほとんどの“ミステリーウォープ”はスライサーのバグではなく、チャンバー内の空気の層化、ベッドと空気の温度差、ドアシールの漏れがポリマーのガラス転移と闘っていることによるものです。このノートではそれに掘り下げます <em>機械</em> 側面で、一般的な印刷ヒントではありません。</p>
+          <p>シリーズの文脈： <a href="/articles/choose-c6-c9-c12-c16-series-guide-20261114.html">C6–C16 ピッカー</a> · 高温電池: <a href="/articles/enclosed-chamber-high-temp-fdm-guide-20261105.html">封入型HT FDM</a>.</p>
+
+          <h2>1. エンクロージャが実際に制御するもの</h2>
+          <ul>
+            <li><strong>気温帯</strong> — ABS/ASAの場合は通常、シェルを温めたまま保持します；PCおよび充填グレードの場合は、層の界面が脆い領域の上にとどまるようにより熱い空気を押し出します</li>
+            <li><strong>ベッド表面</strong> — C12/C16のアルミニウム合金プラットフォームには独自のヒーターが搭載されており、多くの構成でベッド設定温度は160°C以下、チャンバー内の空気とは独立しています</li>
+            <li><strong>ドア／ガラスの漏れ</strong> — すべてのオープンサイクルは層状の熱い空気を排出する；長いFGFはC16-MAXでビーズを形成し、小さなC6の作業よりもドアの扱いを感じる</li>
+          </ul>
+
+          <h2>2. 層化：なぜ上部と下部で意見が分かれるのか</h2>
+          <p>高いビル（C12-FGF 約1.0–1.2 m Z; C16-FGF-MAX 最大で約2.4 m Z）は垂直方向の勾配を生じさせます。熱い空気は上昇します；ベッド付近の最初の200–300 mmは頭の高さよりも低温になることがあります。実際の装置対応策：</p>
+          <ol>
+            <li>チャンバーセンサーの高さとノズル作業高さを確認する — 中央のドアにある単一センサーは体積平均ではありません</li>
+            <li>MAXフレームで第一次層を印刷する前に浸漬時間を長く取る；510–560 kgのC12クラスおよびそれ以上のC16フレームの熱容量が影響します</li>
+            <li>ショップのHVACを直接エンクロージャの面に吹き付けない — それは悪いスライサー設定よりもシールを早く損ないます</li>
+          </ol>
+
+          <h2>3. 購入者が確認すべき仕様</h2>
+          <table class="article-spec-table">
+            <thead><tr><th>アイテム</th><th>C12クラス（典型例）</th><th>C16クラス（典型例）</th></tr></thead>
+            <tbody>
+              <tr><td>ビルドエンベロープ（FGF）</td><td>約1100×1000×1000–1200 mm</td><td>約1600×1300×1250–2400 mm</td></tr>
+              <tr><td>ノズル範囲（FGF）</td><td>0.6–8.0 mm</td><td>0.6–8.0 mm クラス</td></tr>
+              <tr><td>フレーム質量</td><td>約510–560 kg</td><td>より重いガントリー / MAXフレーム</td></tr>
+              <tr><td>ドライブ</td><td>フルサーボ</td><td>フルサーボ</td></tr>
+            </tbody>
+          </table>
+          <p>RFQで役立つ言語: 「チャンバー内の空気 ±X °C（ノズル高さで60分間熟成後）」、「ドア開放後の回復時間」、「使用温度でのベッドの平坦度」</p>
+
+          <h2>チャンバー管理なしで失敗するプロセスペア</h2>
+          <ul>
+            <li><strong>PC / PC-ABSシェル</strong> — コーナーリフトは通常、ベッドのPEI選択だけでなく冷気カーテンの影響も受ける</li>
+            <li><strong>幅広のFGFビーズ</strong> — 大きなノズルは部品に熱を与える；安定したチャンバー空気がないと、表面は冷えるが内部は柔らかいまま</li>
+            <li><strong>数日間のC16ジョブ</strong> — 夜間の工場温度変動は、エンクロージャーが設定温度を自動保持できない場合、バンディングとして現れる</li>
+          </ul>
+
+          <h2>5. 次のステップ</h2>
+          <p><a href="/contact.html">ポリマー、部品の高さ、目標公差を送信</a> — 購入注文を確定する前に <a href="/C12-Series/index.html">C12</a> または <a href="/C16-Series/index.html">C16</a> 熱レシピとエンクロージャーのオプションをマッピングします</p>
+          <div class="hero-cta" style="margin-top:24px">
+            <a class="btn btn-primary" href="/C12-Series/index.html">C12シリーズを見る</a>
+            <a class="btn" href="/C16-Series/index.html">C16シリーズを見る</a>
+          </div>
+        <p class="contact-form-note" style="margin-top:20px">Tags: 工業用3Dプリント、FDM FGF LSAM、フィラメント押出、3Dプリント家具、医療用3Dプリント、彫刻3Dプリント、ローカルフィラメント工場、QS3Dマシン</p>
+      </article>
+    </div>
+  </section>
+</main>
+<div class="sister-site-bar" role="navigation" aria-label="Related site">
+  <div class="container sister-site-bar-inner">
+    <span class="sister-site-bar-label">Related site</span>
+    <a class="sister-site-bar-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">qs3dprinterfilament.com — 3D printer filament &amp; materials</a>
+    <span class="sister-site-bar-sep" aria-hidden="true">|</span>
+    <a class="sister-site-bar-link sister-site-bar-link--short" href="/filament/">/filament/</a>
+  </div>
+</div>
+<section class="cooperate-cta">
+  <div class="container cooperate-inner">
+    <div>
+      <h4>私たちと協力してください！</h4>
+      <p>あなたと一緒に働くことを楽しみにしています</p>
+    </div>
+    <div class="cooperate-actions">
+      <a class="btn btn-primary" href="/lang_jp/contact.html">オンラインでチャットします</a>
+      <a class="btn" href="/lang_jp/contact.html">メッセージを残します</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img class="brand-logo footer-brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+      <p class="follow-title">私たちに従ってください</p>
+      <div class="follow-qr-grid">
+    <figure class="follow-qr-item">
+      <img src="/assets/float/whatsapp-qr.png" width="88" height="88" alt="WhatsApp" loading="lazy" decoding="async" />
+      <figcaption>WhatsApp</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/zalo-qr.png" width="88" height="88" alt="Zalo" loading="lazy" decoding="async" />
+      <figcaption>Zalo</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/wechat-qr.png" width="88" height="88" alt="WeChat" loading="lazy" decoding="async" />
+      <figcaption>WeChat</figcaption>
+    </figure>
+  </div>
+    </div>
+    <div>
+      <h3>製品</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_jp/Industrial-3D-Printers/index.html">Industrial 3D printers</a></li>
+        <li><a href="/lang_jp/C6-Series/index.html">C6 series</a></li>
+        <li><a href="/lang_jp/C9-Series/index.html">C9 series</a></li>
+        <li><a href="/lang_jp/C12-Series/index.html">C12 series</a></li>
+        <li><a href="/lang_jp/C16-Series/index.html">C16 series</a></li>
+        <li><a href="/lang_jp/Large-Format-LSAM/index.html">C40 LSAM</a></li>
+        <li><a href="/lang_jp/Robot-Series/index.html">Robot series</a></li>
+        <li><a href="/lang_jp/Pellet-Print-Heads/index.html">Pellet print heads</a></li>
+        <li><a href="/lang_jp/Printing-Materials/index.html">Printing materials</a></li>
+        <li><a href="/lang_jp/Filament-Extruder/index.html">3D filament extruder</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>クイックリンク</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_jp/about.html">私たちについて</a></li>
+        <li><a href="/lang_jp/products.html">製品</a></li>
+        <li><a href="/lang_jp/downloads.html">Request docs</a></li>
+        <li><a href="/lang_jp/compare.html">Compare</a></li>
+        <li><a href="/lang_jp/applications.html">Applications</a></li>
+        <li><a href="/lang_jp/support.html">Support</a></li>
+        <li><a href="/lang_jp/workshops.html">ワークショップ</a></li>
+        <li><a href="/lang_jp/case.html">場合</a></li>
+        <li><a href="/lang_jp/news.html">ニュース</a></li>
+        <li><a href="/lang_jp/contact.html">連絡先</a></li>
+        <li><a href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">3D printer filament (qs3dprinterfilament.com)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>お問い合わせ</h3>
+      <ul class="footer-contact">
+        <li><strong>住所:</strong> Danzao Industrial Zone, Foshan City, Guangdong Province, China</li>
+        <li><strong>e-郵便:</strong> <a href="mailto:evens@qs3dprinterfilament.com">evens@qs3dprinterfilament.com</a>, <a href="mailto:sunny@qs3dprinterfilament.com">sunny@qs3dprinterfilament.com</a></li>
+        <li><strong>電話:</strong> <a href="tel:+8618578391530">+86 18578391530</a></li>
+        <li><strong>Webサイト:</strong> <a href="https://qs3dmachine.com">www.qs3dmachine.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-copy">
+    © 2026 Foshan Qianshuo Technology Co., Ltd
+    <a href="/lang_jp/sitemap.xml" target="_blank" rel="nofollow">Site Map</a>
+  </div>
+</footer>
+<script src="/assets/lead-config.js"></script>
+<script src="/inquiry-form.js"></script>
+<script src="/float-contact.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

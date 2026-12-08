@@ -1,0 +1,8 @@
+[
+  { "img": "/assets/product-visuals/facility-abstract.svg", "title": "R&D and assembly" },
+  { "img": "/assets/product-visuals/factory-floor.svg", "title": "Production floor" },
+  { "img": "/assets/product-visuals/enclosed-printer-c16.svg", "title": "Large-format assembly" },
+  { "img": "/assets/product-visuals/robot-cell.svg", "title": "Robot integration" },
+  { "img": "/assets/product-visuals/lsam-gantry.svg", "title": "Gantry LSAM build" },
+  { "img": "/assets/product-visuals/extrusion-line.svg", "title": "Filament line testing" }
+]

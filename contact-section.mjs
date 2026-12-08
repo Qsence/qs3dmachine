@@ -1,10 +1,20 @@
-import { esc, imgPath, footerFollowQrHtml } from "./layout.mjs";
+import { esc, imgPath, footerFollowQrHtml, contactEmailLinksHtml } from "./layout.mjs";
+import {
+  PRIMARY_PHONE_DISPLAY,
+  PRIMARY_PHONE_TEL,
+  WHATSAPP_PHONE_DISPLAY,
+  WHATSAPP_PHONE_E164,
+} from "./seo.mjs";
+import { SITE_HOST, SITE_URL } from "./site-config.mjs";
 import { getUi } from "./ui-strings.mjs";
 
 export const CONTACT_IMAGE = "/template/A-70/static/picture/contact-img.webp";
-export const CONTACT_PHONE_DISPLAY = "+852 53070568";
-export const CONTACT_PHONE_TEL = "tel:+85253070568";
-export const CONTACT_WHATSAPP_URL = "https://wa.me/85253070568";
+/** Primary sales phone (China) — matches top bar / footer NAP. */
+export const CONTACT_PHONE_DISPLAY = PRIMARY_PHONE_DISPLAY;
+export const CONTACT_PHONE_TEL = `tel:${PRIMARY_PHONE_TEL}`;
+/** WhatsApp line (HK). */
+export const CONTACT_WHATSAPP_DISPLAY = WHATSAPP_PHONE_DISPLAY;
+export const CONTACT_WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE_E164}`;
 
 export const ICONS = {
   phone: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
@@ -88,14 +98,14 @@ export function contactGridHtml(depth = 0, { formId = "contactForm", fieldPrefix
                 <span class="contact-info-icon" aria-hidden="true">${ICONS.email}</span>
                 <div>
                   <strong>${esc(s.labels.email)}</strong>
-                  <a href="mailto:evans@qsfoodmach.com">evans@qsfoodmach.com</a>
+                  ${contactEmailLinksHtml({ sep: "<br />" })}
                 </div>
               </li>
               <li>
                 <span class="contact-info-icon" aria-hidden="true">${ICONS.chat}</span>
                 <div>
                   <strong>${esc(s.labels.whatsapp)}</strong>
-                  <a href="${CONTACT_WHATSAPP_URL}" target="_blank" rel="nofollow noopener">${CONTACT_PHONE_DISPLAY}</a>
+                  <a href="${CONTACT_WHATSAPP_URL}" target="_blank" rel="nofollow noopener">${CONTACT_WHATSAPP_DISPLAY}</a>
                 </div>
               </li>
               <li>
@@ -109,7 +119,7 @@ export function contactGridHtml(depth = 0, { formId = "contactForm", fieldPrefix
                 <span class="contact-info-icon" aria-hidden="true">${ICONS.web}</span>
                 <div>
                   <strong>${esc(s.labels.website)}</strong>
-                  <a href="http://www.qsfoodmach.com" target="_blank" rel="noopener">www.qsfoodmach.com</a>
+                  <a href="${SITE_URL}" target="_blank" rel="noopener">www.${SITE_HOST}</a>
                 </div>
               </li>
             </ul>
@@ -165,6 +175,69 @@ export function contactSectionHtml(depth = 0, options = {}) {
   return `<section class="${sectionClass}">
     <div class="container">
       ${contactGridHtml(depth, options)}
+    </div>
+  </section>`;
+}
+
+/** Compact WhatsApp + inquiry form block for product detail pages. */
+export function productInquiryHtml(product, lang = "en", { formId = "productInquiryForm" } = {}) {
+  const ui = getUi(lang);
+  const s = formStrings(lang, null);
+  const title = product?.title || "this product";
+  const waText = encodeURIComponent(`Hi QS3Dmachine, I'm interested in ${title}. Please send specs and a quote.`);
+  const waHref = `${CONTACT_WHATSAPP_URL}?text=${waText}`;
+  const defaultMsg = `I am interested in ${title}. Please share pricing, lead time, and recommended configuration.`;
+
+  return `<section class="section product-inquiry" id="inquire">
+    <div class="container product-inquiry-grid">
+      <div class="product-inquiry-cta">
+        <p class="eyebrow">${esc(s.labels.whatsapp)}</p>
+        <h2>Chat on WhatsApp</h2>
+        <p>Message our sales team about <strong>${esc(title)}</strong> — specs, samples, and factory quotes.</p>
+        <a class="btn btn-whatsapp" href="${waHref}" target="_blank" rel="nofollow noopener">
+          <span class="btn-whatsapp-icon" aria-hidden="true">${ICONS.chat}</span>
+          WhatsApp ${CONTACT_WHATSAPP_DISPLAY}
+        </a>
+        <p class="product-inquiry-note">${esc(ui.common?.followUs || "Follow Us")}: scan footer QR or tap the floating WhatsApp button.</p>
+      </div>
+      <div class="contact-form-panel product-inquiry-form">
+        <h2>${esc(s.formTitle)}</h2>
+        <p class="contact-form-intro">Request a quote for <strong>${esc(title)}</strong>. Our team will reply shortly.</p>
+        <form class="contact-form" id="${esc(formId)}" novalidate>
+          <input type="hidden" name="product" value="${esc(title)}" />
+          <input type="hidden" name="product_id" value="${esc(product?.id || "")}" />
+          <div class="contact-form-row">
+            <div class="contact-field">
+              <label for="${formId}_customer_name">${esc(s.fields.customer_name.label)} <span aria-hidden="true">*</span></label>
+              <input type="text" id="${formId}_customer_name" name="customer_name" required placeholder="${esc(s.fields.customer_name.placeholder)}" autocomplete="name" />
+            </div>
+            <div class="contact-field">
+              <label for="${formId}_email">${esc(s.fields.email.label)} <span aria-hidden="true">*</span></label>
+              <input type="email" id="${formId}_email" name="email" required placeholder="${esc(s.fields.email.placeholder)}" autocomplete="email" />
+            </div>
+          </div>
+          <div class="contact-form-row">
+            <div class="contact-field">
+              <label for="${formId}_mobile">${esc(s.fields.mobile.label)}</label>
+              <input type="tel" id="${formId}_mobile" name="mobile" placeholder="${esc(s.fields.mobile.placeholder)}" autocomplete="tel" />
+            </div>
+            <div class="contact-field">
+              <label for="${formId}_country">${esc(s.fields.country.label)}</label>
+              <input type="text" id="${formId}_country" name="country" placeholder="${esc(s.fields.country.placeholder)}" autocomplete="country-name" />
+            </div>
+          </div>
+          <div class="contact-field">
+            <label for="${formId}_contents">${esc(s.fields.contents.label)} <span aria-hidden="true">*</span></label>
+            <textarea id="${formId}_contents" name="contents" required rows="5" placeholder="${esc(s.fields.contents.placeholder)}">${esc(defaultMsg)}</textarea>
+          </div>
+          <div class="contact-form-actions">
+            <button type="submit" class="btn btn-primary">${esc(s.submit)}</button>
+            <a class="btn btn-ghost" href="${waHref}" target="_blank" rel="nofollow noopener">WhatsApp</a>
+            <p class="contact-form-note">${esc(s.requiredNote)}</p>
+          </div>
+          <p class="contact-form-success" hidden>${esc(s.success)}</p>
+        </form>
+      </div>
     </div>
   </section>`;
 }

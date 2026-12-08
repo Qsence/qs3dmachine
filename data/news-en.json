@@ -1,93 +1,282 @@
 [
   {
-    "date": "02 Jul, 2026",
-    "href": "/articles/commercial-food-dryer-buyer-guide-20260702.html",
-    "title": "Commercial food dryer: Buyer Guide for Commercial Food Processing (2026)",
-    "excerpt": "Planning a commercial food dryer project? This guide covers capacity selection, hygiene standards, energy use and ROI for export food processors using QSfoodmach equipment.",
-    "img": "/assets/source-images/qsfoodmach_com/upload/images/company/6105/baseset/2026/03/18/1773798120666335.webp"
+    "date": "07 Dec, 2026",
+    "href": "/articles/enclosed-chamber-door-seal-gasket-deep-dive-20261207.html",
+    "title": "Chamber Door Seal Deep Dive: Gaskets, Leak Paths & Overnight Setpoint Hold",
+    "excerpt": "Why enclosed C-series printers lose chamber setpoint overnight — door gasket compression, glass leak paths, latch force, and a maintenance checklist that protects PC/ABS campaigns.",
+    "img": "/assets/articles/generated/enclosed-chamber-door-seal-gasket-deep-dive-20261207.webp"
   },
   {
-    "date": "26 Mar, 2026",
-    "href": "/articles/Same-Product-2X-Profit-Sun-Drying-vs-Machine-Drying-in-2026_6141.html",
-    "title": "Same Product, 2X Profit: Sun Drying vs Machine Drying in 2026",
-    "excerpt": "Discover the key differences between sun drying and machine drying in 2026. Learn how modern food drying technology can improve product quality, ensure consistency, and help you achieve higher profits with the same raw materials.",
-    "img": "/upload/images/company/6105/baseset/2026/03/26/1774489162102853.webp"
+    "date": "06 Dec, 2026",
+    "href": "/articles/lsam-vacuum-table-fixture-deep-dive-20261206.html",
+    "title": "LSAM Vacuum Table & Fixture Deep Dive: Hold-Down, Heat Soak & Tooling Release",
+    "excerpt": "Fixturing large LSAM prints — vacuum tables vs mechanical clamps, heat-soak effects on hold-down, and release strategies that protect near-net tooling surfaces.",
+    "img": "/assets/articles/generated/lsam-vacuum-table-fixture-deep-dive-20261206.webp"
   },
   {
-    "date": "24 Mar, 2026",
-    "href": "/articles/How-to-Avoid-Overpaying-for-a-Food-Dryer-7-Costly-Mistakes-Buyers-Make_6113.html",
-    "title": "How to Avoid Overpaying for a Food Dryer: 7 Costly Mistakes Buyers Make",
-    "excerpt": "Avoid overpaying for a food dryer by understanding the most common mistakes buyers make. This guide reveals how to choose the right drying machine based on capacity, energy consumption, airflow design, and ROI—helping you make a smarter investment and maximize your profits.",
-    "img": "/upload/images/company/6105/baseset/2026/03/24/1774315257974524.webp"
+    "date": "05 Dec, 2026",
+    "href": "/articles/kbl-cooling-bath-ovality-cascade-deep-dive-20261205.html",
+    "title": "KBL Cooling-Bath Cascade Deep Dive: Hot/Cold Tanks, Ovality & Gauge Loop Timing",
+    "excerpt": "How hot-then-cold bath cascades on filament lines lock ovality — tank temperatures, path length to the laser gauge, and haul-off timing that keeps 1.75 mm round under TPU and PA-CF.",
+    "img": "/assets/articles/generated/kbl-cooling-bath-ovality-cascade-deep-dive-20261205.webp"
   },
   {
-    "date": "20 Mar, 2026",
-    "href": "/articles/Complete-Drying-Solution-for-Tomatoes-Apricots-From-Fresh-Processing-to-Packaging-Step-by-Step-Guide_6096.html",
-    "title": "Complete Drying Solution for Tomatoes & Apricots: From Fresh Processing to Packaging (Step-by-Step Guide)",
-    "excerpt": "Start a profitable dried tomato and apricot business with the right drying solution. Explore step-by-step processing, equipment recommendations, and cost-saving tips for commercial success.",
-    "img": "/upload/images/company/6105/baseset/2026/03/20/1773994064616547.webp"
+    "date": "04 Dec, 2026",
+    "href": "/articles/cf-gf-nozzle-wear-pellet-head-deep-dive-20261204.html",
+    "title": "CF/GF Nozzle Wear Deep Dive: Hardened Tips, Diameter Drift & Head Spares",
+    "excerpt": "How carbon- and glass-filled pellets wear FGF/LSAM tips — when diameter drift shows up in bead width, which spare kits to stock, and SAT checks before a production campaign.",
+    "img": "/assets/articles/generated/cf-gf-nozzle-wear-pellet-head-deep-dive-20261204.webp"
   },
   {
-    "date": "18 Mar, 2026",
-    "href": "/articles/Maximize-Profit-and-Quality-The-Ultimate-Guide-to-Choosing-the-Perfect-Commercial-Food-Dryer_6075.html",
-    "title": "Maximize Profit and Quality: The Ultimate Guide to Choosing the Perfect Commercial Food Dryer",
-    "excerpt": "Choosing the right commercial food dryer is essential for improving product quality and maximizing profit. This guide helps you understand key factors such as heating methods, airflow, energy efficiency, and capacity, so you can select the best drying solution for your business and achieve consistent, high-value results.",
-    "img": "/upload/images/company/6105/baseset/2026/03/18/1773798120666335.webp"
+    "date": "03 Dec, 2026",
+    "href": "/articles/c12-c16-servo-motion-path-deep-dive-20261203.html",
+    "title": "C12/C16 Servo Motion Deep Dive: Path Smoothness, Cornering & FGF Bead Width",
+    "excerpt": "Why full-servo C12/C16 platforms still need path discipline — jerk limits, cornering speed vs bead width, and acceptance prints that separate motion error from melt error.",
+    "img": "/assets/articles/generated/c12-c16-servo-motion-path-deep-dive-20261203.webp"
   },
   {
-    "date": "13 Mar, 2026",
-    "href": "/articles/How-to-Choose-the-Right-Temperature-for-Drying-Different-Foods_6047.html",
-    "title": "How to Choose the Right Temperature for Drying Different Foods",
-    "excerpt": "Discover the optimal drying temperature for different foods. Improve product quality, reduce energy costs, and optimize your commercial food drying process.",
-    "img": "/upload/images/company/6105/baseset/2026/03/13/1773366476933430.webp"
+    "date": "02 Dec, 2026",
+    "href": "/articles/fgf-compressor-free-suction-path-deep-dive-20261202.html",
+    "title": "FGF Compressor-Free Suction Deep Dive: Hose Path, Filter Caps & Starvation Marks",
+    "excerpt": "How compressor-free pellet suction on enclosed FGF platforms actually moves material — hose ID, filter caps, dryer pairing, and the starvation signatures that look like slicer under-extrusion.",
+    "img": "/assets/articles/generated/fgf-compressor-free-suction-path-deep-dive-20261202.webp"
   },
   {
-    "date": "10 Mar, 2026",
-    "href": "/articles/Best-Foods-to-Dry-for-Profit-12-High-Margin-Products-for-Commercial-Food-Dryers_6017.html",
-    "title": "Best Foods to Dry for Profit: 12 High-Margin Products for Commercial Food Dryers",
-    "excerpt": "Discover the 12 most profitable foods to dry using a commercial food dryer. Learn how fruits, herbs, seafood, and spices can increase value and create profitable food processing businesses.",
-    "img": "/upload/images/company/6105/baseset/2026/03/10/1773124491536796.webp"
+    "date": "01 Dec, 2026",
+    "href": "/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html",
+    "title": "Filament Dryer Deep Dive: Dew Point, Hopper Residence & PA/PC Bubble Prevention",
+    "excerpt": "Device-level guidance for dehumidifying dryers on 1.75 mm lines — dew-point targets, hopper volume vs kg/h, regeneration traps, and how wet feed becomes bubbles the laser gauge cannot fix.",
+    "img": "/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp"
   },
   {
-    "date": "05 Mar, 2026",
-    "href": "/articles/How-Much-Does-a-Commercial-Food-Dryer-Cost-in-2026-Complete-Buyer-Guide_5990.html",
-    "title": "How Much Does a Commercial Food Dryer Cost in 2026? (Complete Buyer Guide)",
-    "excerpt": "Discover how much a commercial food dryer costs in 2026. Compare price ranges, electricity usage, and ROI to choose the right drying machine for your business.",
-    "img": "/upload/images/company/6105/baseset/2026/03/05/1772692678353976.webp"
+    "date": "30 Nov, 2026",
+    "href": "/articles/c40-gantry-stiffness-vibration-deep-dive-20261130.html",
+    "title": "C40 Gantry Stiffness Deep Dive: Rail Load, Bead Ripple & Vibration Paths",
+    "excerpt": "An equipment look at C40 LSAM gantries — how rail preload, head mass, and floor mounting show up as bead ripple, and what to measure before blaming slicer flow.",
+    "img": "/assets/articles/generated/c40-gantry-stiffness-vibration-deep-dive-20261130.webp"
   },
   {
-    "date": "03 Feb, 2026",
-    "href": "/articles/How-to-Start-a-Profitable-Dried-Fruit-Business-with-a-Commercial-Food-Dryer_5884.html",
-    "title": "How to Start a Profitable Dried Fruit Business with a Commercial Food Dryer",
-    "excerpt": "Start a profitable dried fruit business with a commercial food dryer. Learn the processing steps, best fruits to choose, market opportunities, and how low-temperature drying increases product value, shelf life, and export potential.",
-    "img": "/upload/images/company/6105/baseset/2026/02/03/1770113081668779.webp"
+    "date": "29 Nov, 2026",
+    "href": "/articles/p45-p55-melt-zone-lsam-deep-dive-20261129.html",
+    "title": "P45/P55 Melt-Zone Deep Dive: Heat Stages, Back Pressure & LSAM Bead Stability",
+    "excerpt": "How high-throughput P45/P55 pellet heads stage melt zones for C40 LSAM — zone setpoints, screen/back-pressure behavior, and bead collapse risks on long composite tooling paths.",
+    "img": "/assets/articles/generated/p45-p55-melt-zone-lsam-deep-dive-20261129.webp"
   },
   {
-    "date": "30 Jan, 2026",
-    "href": "/articles/Food-Drying-ROI-How-to-Calculate-Payback-Time-Before-Investing-in-a-Commercial-Dryer_5845.html",
-    "title": "Food Drying ROI: How to Calculate Payback Time Before Investing in a Commercial Dryer",
-    "excerpt": "Learn how to calculate ROI and payback time before investing in a commercial food dryer. Discover the key factors that impact profit, energy cost, and product value to make a smart drying equipment investment decision.",
-    "img": "/upload/images/company/6105/baseset/2026/01/30/1769738215777710.webp"
+    "date": "28 Nov, 2026",
+    "href": "/articles/c6-c9-bed-adhesion-plate-stack-deep-dive-20261128.html",
+    "title": "C6/C9 Bed Adhesion Deep Dive: Plate Stack, First-Layer Force & PC/ABS Release",
+    "excerpt": "Equipment-level notes on C6/C9 build plates — aluminum stack, surface films, first-layer Z force, and how shops keep PC/ABS stuck through the chamber soak then release cleanly.",
+    "img": "/assets/articles/generated/c6-c9-bed-adhesion-plate-stack-deep-dive-20261128.webp"
   },
   {
-    "date": "27 Jan, 2026",
-    "href": "/articles/Food-Safety-in-Drying-How-to-Prevent-Contamination-in-Commercial-Food-Dryers_5802.html",
-    "title": "Food Safety in Drying: How to Prevent Contamination in Commercial Food Dryers",
-    "excerpt": "Learn how to prevent contamination in commercial food drying. Discover key food safety risks, hygienic dryer design features, and how modern drying systems support safe, high-quality production.",
-    "img": "/upload/images/company/6105/baseset/2026/01/27/1769482447468251.webp"
+    "date": "27 Nov, 2026",
+    "href": "/articles/kbl-screw-barrel-melt-filtration-deep-dive-20261127.html",
+    "title": "KBL Filament Line Deep Dive: Screw/Barrel Geometry, Screen Packs & Melt-Pump Sync for 1.75 mm",
+    "excerpt": "A device-level research note on high-precision 1.75 mm filament lines — L/D and screw design for PA/PC/TPU, screen-changer mesh strategy, melt pump vs haul-off sync, and die-land choices that hold ±0.02 mm.",
+    "img": "/assets/articles/generated/kbl-screw-barrel-melt-filtration-deep-dive-20261127.webp"
   },
   {
-    "date": "21 Jan, 2026",
-    "href": "/articles/Hidden-Energy-Costs-in-Food-Drying-and-How-to-Reduce-Them-by-30_5711.html",
-    "title": "Hidden Energy Costs in Food Drying—and How to Reduce Them by 30%",
-    "excerpt": "Hidden energy costs are silently increasing food drying expenses. Learn where energy is wasted in food drying systems and how to reduce electricity consumption by up to 30% with smarter drying technology and system design.",
-    "img": "/upload/images/company/6105/baseset/2026/01/21/1768976305829860.webp"
+    "date": "26 Nov, 2026",
+    "href": "/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html",
+    "title": "Robot Pellet Head Deep Dive: Flange Mass, Hose Stiffness, TCP & Long-Bead Path Planning",
+    "excerpt": "Equipment-level notes for robot additive cells — how P18–P36 pellet head mass, feed hose stiffness, and TCP calibration interact with long FGF beads, singularity avoidance, and shop-floor acceptance tests.",
+    "img": "/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp"
   },
   {
-    "date": "19 Jan, 2026",
-    "href": "/articles/How-Moisture-Content-Determines-Drying-Time-Energy-Cost-and-Final-Quality_5688.html",
-    "title": "How Moisture Content Determines Drying Time, Energy Cost, and Final Quality？",
-    "excerpt": "Moisture content is the hidden factor behind drying time, energy cost, and final product quality. Learn how commercial food processors achieve consistent drying results through moisture-based process control.",
-    "img": "/upload/images/company/6105/baseset/2026/01/19/1768792295598683.webp"
+    "date": "25 Nov, 2026",
+    "href": "/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html",
+    "title": "C12/C16 Chamber Thermal Deep Dive: Heat Zones, Stratification & Warp Control for PC/ABS",
+    "excerpt": "An equipment-level look at enclosed C12 and C16 thermal architecture — air vs bed delta-T, heater placement, door seals, MAX-height thermal mass, and how shops stabilize PC, ABS and ASA on meter-class FGF/FDM platforms.",
+    "img": "/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp"
+  },
+  {
+    "date": "24 Nov, 2026",
+    "href": "/articles/shared-utilities-filament-fgf-shop-20261124.html",
+    "title": "Shared Utilities for a Filament Shop + FGF Print Floor: Dryer, Chiller, Tower & Air",
+    "excerpt": "How to size one utility backbone for filament extrusion and pellet FGF printing — dehumidifying dryers, chillers, cooling towers, and compressors — without double-buying plant gear.",
+    "img": "/assets/articles/generated/shared-utilities-filament-fgf-shop-20261124.webp"
+  },
+  {
+    "date": "23 Nov, 2026",
+    "href": "/articles/filament-line-qc-acceptance-20261123.html",
+    "title": "Filament Line QC & SAT Acceptance: Hitting 1.75 mm ±0.02 mm on Engineering Spools",
+    "excerpt": "A buyer and plant checklist for high-precision 1.75 mm filament lines — laser gauge closed-loop, ovality, 8-hour SAT runs, PA-CF trial lots, and vacuum packing before you sign the commissioning sheet.",
+    "img": "/assets/articles/generated/filament-line-qc-acceptance-20261123.webp"
+  },
+  {
+    "date": "22 Nov, 2026",
+    "href": "/articles/filament-factory-compounding-phase2-20261122.html",
+    "title": "Filament Factory Phase 2: When to Add Twin-Screw Compounding & Pelletizing for CF/GF Grades",
+    "excerpt": "After your 1.75 mm extrusion lines are stable, add a twin-screw compounding cell for PA-CF, GF fills, and captive pellets — screw wear package, side feed, vacuum venting, and how it pairs with QS filament lines.",
+    "img": "/assets/articles/generated/filament-factory-compounding-phase2-20261122.webp"
+  },
+  {
+    "date": "20 Nov, 2026",
+    "href": "/articles/c40-lsam-tooling-roi-guide-20261120.html",
+    "title": "C40 LSAM Tooling ROI: When Meter-Scale Pellet Printing Beats CNC Blank Machining",
+    "excerpt": "A practical ROI frame for composite tooling and large polymer molds — deposition rate, material cost, near-net shape vs full CNC, and when a C40 LSAM gantry with P36/P45/P55 heads pays back.",
+    "img": "/assets/articles/generated/c40-lsam-tooling-roi-guide-20261120.webp"
+  },
+  {
+    "date": "21 Nov, 2026",
+    "href": "/articles/filament-consumable-factory-equipment-20261121.html",
+    "title": "Build a 3D Filament Consumables Factory: Equipment List for Extrusion Workshop (Without Pelletizing)",
+    "excerpt": "A practical equipment map for a 1.75 mm engineering filament plant — high-precision extrusion lines, dehumidifying dryers, crushers, cooling towers, air compressors, and vacuum packing — based on industrial RFQ practice. Compounding/pelletizing can be added later.",
+    "img": "/assets/articles/generated/filament-consumable-factory-equipment-20261121.webp"
+  },
+  {
+    "date": "19 Nov, 2026",
+    "href": "/articles/enclosed-fdm-furniture-batch-guide-20261119.html",
+    "title": "Enclosed FDM for Furniture Short Runs: Batch Recipes, Chamber Control & When to Add FGF",
+    "excerpt": "How interior studios and furniture brands run small batches on enclosed industrial FDM — chamber settings for ABS/ASA, nesting for seats and brackets, and the trigger points to add pellet FGF for bulky shells.",
+    "img": "/assets/articles/generated/enclosed-fdm-furniture-batch-guide-20261119.webp"
+  },
+  {
+    "date": "18 Nov, 2026",
+    "href": "/articles/china-industrial-3d-printer-import-checklist-20261118.html",
+    "title": "Importing an Industrial 3D Printer from China: Buyer Checklist for FDM, FGF & LSAM",
+    "excerpt": "A practical export-buyer checklist — factory acceptance, packing, voltage, documentation, install utilities, and spare-parts planning when sourcing enclosed FDM/FGF or LSAM platforms from a Foshan source factory.",
+    "img": "/assets/articles/generated/china-industrial-3d-printer-import-checklist-20261118.webp"
+  },
+  {
+    "date": "17 Nov, 2026",
+    "href": "/articles/pellet-print-head-selection-guide-20261117.html",
+    "title": "Pellet Print Head Selection: P18/P20, P26/P36 & P45/P55 for FGF, Robot and LSAM",
+    "excerpt": "Match QS pellet extruder class to your cell — compact C6/C9 FGF, mid-size robot additive, or high-throughput C40 LSAM — with a practical checklist for kg/h, heat zones, and material window.",
+    "img": "/assets/articles/generated/pellet-print-head-selection-guide-20261117.webp"
+  },
+  {
+    "date": "15 Nov, 2026",
+    "href": "/articles/hybrid-fdm-fgf-production-cell-20261115.html",
+    "title": "Hybrid FDM + FGF Production Cells: Run Detail and Bulk Polymer on One Shop Floor",
+    "excerpt": "How factories combine enclosed filament FDM for precision with pellet FGF for bulk fills — shared drying, compressor-free auto feed options, and a layout that raises throughput without doubling utilities.",
+    "img": "/assets/articles/generated/hybrid-fdm-fgf-production-cell-20261115.webp"
+  },
+  {
+    "date": "16 Nov, 2026",
+    "href": "/articles/fgf-pellet-material-line-market-20261116.html",
+    "title": "FGF Pellet Material Production Lines: How Feedstock Is Made and Where the Market Is Going",
+    "excerpt": "From compounding and pelletizing to drying and QC — how industrial pellet feedstock for FGF printers is produced, who builds in-house lines, and a 2026 market view of demand, margins, and regional buyers.",
+    "img": "/assets/articles/generated/fgf-pellet-material-line-market-20261116.webp"
+  },
+  {
+    "date": "14 Nov, 2026",
+    "href": "/articles/choose-c6-c9-c12-c16-series-guide-20261114.html",
+    "title": "How to Choose C6, C9, C12 or C16: Enclosed Industrial 3D Printer Series Guide",
+    "excerpt": "A clear series picker for QS enclosed FDM/FGF platforms — build class, medical braces, furniture, fixtures, and when to jump to C40 LSAM or robot cells.",
+    "img": "/assets/articles/generated/choose-c6-c9-c12-c16-series-guide-20261114.webp"
+  },
+  {
+    "date": "13 Nov, 2026",
+    "href": "/articles/product-handboard-prototype-industrial-fdm-20261113.html",
+    "title": "Product Hand Boards on Industrial FDM: Faster Appearance & Assembly Prototypes",
+    "excerpt": "How industrial enclosed FDM (and selective FGF) shortens hand-board cycles for housings, consumer products, and packaging forms — without waiting on soft tooling.",
+    "img": "/assets/articles/generated/product-handboard-prototype-industrial-fdm-20261113.webp"
+  },
+  {
+    "date": "12 Nov, 2026",
+    "href": "/articles/shop-floor-jigs-fixtures-fgf-guide-20261112.html",
+    "title": "Shop-Floor Jigs & Fixtures on Industrial 3D Printers: When FGF Beats Machined Plastic",
+    "excerpt": "A practical guide for production engineers — nest fixtures, drill guides, and soft jaws on enclosed FDM vs pellet FGF, plus how C6–C12 cells pay back on the line.",
+    "img": "/assets/articles/generated/shop-floor-jigs-fixtures-fgf-guide-20261112.webp"
+  },
+  {
+    "date": "11 Nov, 2026",
+    "href": "/articles/industrial-3d-printer-application-scenarios-20261111.html",
+    "title": "Industrial 3D Printer Applications: Medical Braces, Home Design, Prototypes, Fixtures & Product Models",
+    "excerpt": "Five high-ROI application scenarios for enclosed FDM and pellet FGF platforms — orthotics, furniture/interior design, product hand boards, shop-floor jigs, and presentation models — plus how to pick C6–C16, robot, or LSAM.",
+    "img": "/assets/articles/generated/industrial-3d-printer-application-scenarios-20261111.webp"
+  },
+  {
+    "date": "10 Nov, 2026",
+    "href": "/articles/local-filament-factory-profit-playbook-20261110.html",
+    "title": "Build a Local 3D Filament Factory and Sell Nearby: How Regional Production Turns Pellets into Profit",
+    "excerpt": "A profit-first playbook for distributors, print farms, and regional brands — install a KBL-class extrusion line, make PLA/ABS/PETG locally, undercut imported spools on freight, and keep margin in your own market.",
+    "img": "/assets/articles/generated/local-filament-factory-profit-playbook-20261110.webp"
+  },
+  {
+    "date": "09 Nov, 2026",
+    "href": "/articles/pellet-drying-auto-feed-medical-brace-20261109.html",
+    "title": "Pellet Drying & Auto Feed for Medical Braces: How Enclosed FGF Shops Stay Stable Without Shop Air",
+    "excerpt": "A practical checklist for orthotics and brace workshops running plastic-pellet FGF — dryer sizing, moisture control, compressor-free auto suction, and when enclosed cells beat filament-only fleets.",
+    "img": "/assets/articles/generated/pellet-drying-auto-feed-medical-brace-20261109.webp"
+  },
+  {
+    "date": "06 Nov, 2026",
+    "href": "/articles/industrial-pellet-3d-printer-source-factory-20261106.html",
+    "title": "Source Factory for Industrial Pellet 3D Printers: Auto Feed Without Air Compressor, Medical-Brace Precision",
+    "excerpt": "Inside QS3Dmachine’s Foshan workshop — why we build industrial plastic-pellet (FGF) printers as a source factory, how auto suction works without an air compressor, and why the platforms suit medical braces and high value-for-money production.",
+    "img": "/assets/articles/generated/industrial-pellet-3d-printer-source-factory-20261106.webp"
+  },
+  {
+    "date": "05 Nov, 2026",
+    "href": "/articles/enclosed-chamber-high-temp-fdm-guide-20261105.html",
+    "title": "Enclosed Chamber Temperature for Industrial FDM: ABS, ASA, PC, PEI & When 200°C Matters",
+    "excerpt": "How actively heated chambers affect warping, interlayer strength, and material choice on enclosed industrial FDM — and when C6-HT class platforms justify a high-temp upgrade.",
+    "img": "/assets/articles/generated/enclosed-chamber-high-temp-fdm-guide-20261105.webp"
+  },
+  {
+    "date": "04 Nov, 2026",
+    "href": "/articles/robot-additive-cell-buyer-guide-20261104.html",
+    "title": "Robot Additive Manufacturing Cells: When to Choose Multi-Axis Over Gantry LSAM",
+    "excerpt": "A buyer checklist for hybrid robot cells — reach, end-effectors, FGF pellet heads, and when a 6-axis cell beats a fixed C40 gantry for tooling and large polymer parts.",
+    "img": "/assets/articles/generated/robot-additive-cell-buyer-guide-20261104.webp"
+  },
+  {
+    "date": "03 Nov, 2026",
+    "href": "/articles/fgf-pellet-production-guide-20261103.html",
+    "title": "FGF Pellet 3D Printing for Production: Cost, Throughput & When It Beats Filament",
+    "excerpt": "How pellet FGF platforms cut material cost and raise throughput for furniture-scale parts, tooling and short-run production — versus enclosed FDM filament systems.",
+    "img": "/assets/articles/generated/fgf-pellet-production-guide-20261103.webp"
+  },
+  {
+    "date": "02 Nov, 2026",
+    "href": "/articles/3d-printed-sculpture-lsam-guide-20261102.html",
+    "title": "3D Printed Sculpture & Cultural Installations: When to Use FGF, Robot Cells or C40 LSAM",
+    "excerpt": "A buyer guide for artists, foundries, and cultural projects — maquettes on enclosed FDM, large polymer sculptures on FGF/LSAM, and hybrid robot cells for finish-ready surfaces.",
+    "img": "/assets/articles/generated/3d-printed-sculpture-lsam-guide-20261102.webp"
+  },
+  {
+    "date": "01 Nov, 2026",
+    "href": "/articles/3d-printed-furniture-buyer-guide-20261102.html",
+    "title": "3D Printed Furniture Production: Choosing FDM, FGF or LSAM for Seating & Interiors",
+    "excerpt": "A practical guide for furniture brands and interior studios — when enclosed FDM is enough, when pellet FGF cuts cost, and when C40 LSAM or robot cells unlock meter-scale seating and fixtures.",
+    "img": "/assets/articles/generated/3d-printed-furniture-buyer-guide-20261102.webp"
+  },
+  {
+    "date": "01 Nov, 2026",
+    "href": "/articles/medical-device-3d-printing-guide-20261101.html",
+    "title": "Medical Device & Anatomical Model 3D Printing: Enclosed FDM Setup Guide",
+    "excerpt": "How clinics, device developers, and training labs specify enclosed industrial FDM for anatomical models, jigs, and custom interfaces — with notes on materials, chamber control, and traceable filament batches.",
+    "img": "/assets/articles/generated/medical-device-3d-printing-guide-20261101.webp"
+  },
+  {
+    "date": "30 Oct, 2026",
+    "href": "/articles/industrial-3d-furniture-medical-sculpture-20261030.html",
+    "title": "Industrial 3D Printing for Furniture, Medical Devices & Large Sculpture: Platform Selection Guide",
+    "excerpt": "How enclosed FDM, pellet FGF, and LSAM gantry systems support furniture makers, medical device developers, and sculpture studios — from custom seating to anatomical models and meter-scale art.",
+    "img": "/assets/articles/generated/industrial-3d-furniture-medical-sculpture-20261030.webp"
+  },
+  {
+    "date": "29 Oct, 2026",
+    "href": "/articles/local-filament-factory-extrusion-line-20261029.html",
+    "title": "How to Build a Local 3D Filament Factory with a KBL Extrusion Line",
+    "excerpt": "A practical roadmap for distributors, print farms, and regional brands to set up on-site PLA/ABS/PETG filament production — equipment layout, utilities, quality control, and go-to-market steps.",
+    "img": "/assets/articles/generated/local-filament-factory-extrusion-line-20261029.webp"
+  },
+  {
+    "date": "21 Oct, 2026",
+    "href": "/articles/filament-extrusion-line-kbl-buyer-guide-20261021.html",
+    "title": "3D Filament Extrusion Line (KBL45/28): Buyer Guide for Production-Scale PLA, ABS & Engineering Materials",
+    "excerpt": "Planning a 3D printing filament factory? This guide explains KBL45/28 line modules, 20–30 kg/h output, diameter control, materials, utilities, and how the line pairs with industrial FDM printers.",
+    "img": "/assets/articles/generated/filament-extrusion-line-kbl-buyer-guide-20261021.webp"
+  },
+  {
+    "date": "13 Oct, 2026",
+    "href": "/articles/industrial-3d-printing-overview.html",
+    "title": "Industrial 3D Printing: FDM vs FGF vs LSAM — Platform Guide",
+    "excerpt": "How to choose between enclosed FDM, pellet FGF, and large-format LSAM systems for aerospace, automotive, medical, furniture, and sculpture projects.",
+    "img": "/assets/product-visuals/home-banner.jpg"
   }
 ]

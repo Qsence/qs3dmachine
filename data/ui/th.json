@@ -9,25 +9,19 @@
     "contacts": "ผู้ติดต่อ"
   },
   "categories": {
-    "Cleaning-machine": "เครื่องซักผ้าผัก",
-    "Vegetable-slicer": "เครื่องตัดผัก",
-    "Meat-cutter": "เครื่องคัตตินเนื้อสัตว์",
-    "Dryer": "ห้องอบแห้ง",
-    "Stir-fry-machine": "คน-เครื่องทอด",
-    "Slaughtering-equipment": "อุปกรณ์เชือด"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "อุปกรณ์ฆ่าไก่",
-    "Small-Capacity-Standalone-Equipment": "อุปกรณ์สแตนด์อโลนความจุขนาดเล็ก",
-    "Live-Poultry-Conveying-Equipment": "อุปกรณ์ลำเลียงสัตว์ปีกมีชีวิต",
-    "Scalding---Plucking-Equipment": "การลวก & อุปกรณ์ถอนขน",
-    "Chicken-Feet-By-product-Processing-Equipment": "ตีนไก่ By-อุปกรณ์แปรรูปผลิตภัณฑ์",
-    "Cleaning---Pre-cooling-Equipment": "การทำความสะอาด & ก่อน-อุปกรณ์ทำความเย็น",
-    "-Cutting--Weighing---Packaging-Equipment": "การตัด การชั่งน้ำหนัก & อุปกรณ์บรรจุภัณฑ์",
-    "Spare-Parts---Supporting-Equipment": "อะไหล่ & อุปกรณ์สนับสนุน",
-    "Internal-Organs---By-product-Treatment-Equipment": "อวัยวะภายใน & โดย-อุปกรณ์บำบัดผลิตภัณฑ์"
-  },
-  "headerCta": "ติดต่อกลับ",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "ร่วมมือกับเรา!",
     "subtitle": "รอคอยที่จะได้ร่วมงานกับคุณ",
@@ -58,5 +52,37 @@
     "followUs": "ติดตามเรา",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "เครื่องพิมพ์ 3D อุตสาหกรรม FDM FGF LSAM และวัสดุ",
+    "heroSub": "แพลตฟอร์มปิด · เม็ดและเส้นใย · แกนทรีเมตรและเซลล์หุ่นยนต์",
+    "heroCtaPrimary": "ดูเพิ่มเติม",
+    "heroCtaSecondary": "ขอสเปก",
+    "solutionsBadge": "เครื่องพิมพ์ 3D · วัสดุ · สายอัดขึ้นรูป",
+    "solutionsTitle": "โซลูชันการผลิตแบบเติมวัสดุอุตสาหกรรม",
+    "panelIndustrial": "แพลตฟอร์มพิมพ์ 3D อุตสาหกรรม",
+    "panelExtrusion": "สายอัดขึ้นรูปเส้นใย 3D",
+    "itemPrintersTitle": "FDM / FGF แบบปิด",
+    "itemPrintersDesc": "ซีรีส์ C6–C16 สำหรับชิ้นงาน การแพทย์ และสถาปัตย์",
+    "itemLargeTitle": "LSAM และเซลล์หุ่นยนต์",
+    "itemLargeDesc": "แกนทรี C40 และสายหุ่นยนต์หลายกระบวนการสำหรับทูลคอมโพสิต",
+    "itemMaterialsTitle": "หัวฉีดและวัสดุ",
+    "itemMaterialsDesc": "หัวเม็ดซีรีส์ P และวัสดุวิศวกรรม",
+    "extrusionDesc": "สาย KBL ครบวงจร: อัดขึ้นรูป วัดเส้นผ่านศูนย์กลาง ม้วนสปูล",
+    "applicationsTitle": "การใช้งานอุตสาหกรรม",
+    "app1": "เฟอร์นิเจอร์และอินทีเรีย",
+    "app2": "อุปกรณ์การแพทย์และโมเดลกายวิภาค",
+    "app3": "ประติมากรรมและการติดตั้งวัฒนธรรมขนาดใหญ่",
+    "newsTitle": "ข่าวและอินไซต์",
+    "resourcesTitle": "เปรียบเทียบ การใช้งาน และการสนับสนุน",
+    "resourcesDesc": "เปรียบเทียบ C6–C40/หุ่นยนต์ เอกสารตามคำขอ"
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

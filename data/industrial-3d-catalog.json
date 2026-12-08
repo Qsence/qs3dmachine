@@ -1,0 +1,1068 @@
+{
+  "meta": {
+    "source": "3D Printer Product catalogue (docs/)",
+    "technologies": [
+      "FDM",
+      "FGF",
+      "LSAM"
+    ]
+  },
+  "seriesMap": {
+    "C6-Series": [
+      "c6-ht",
+      "c6-fgf",
+      "c6-fgf-med",
+      "c6-fdm"
+    ],
+    "C9-Series": [
+      "c9-ht",
+      "c9-fgf",
+      "c9-fdm"
+    ],
+    "C12-Series": [
+      "c12-fgf",
+      "c12-fdm"
+    ],
+    "C16-Series": [
+      "c16-fgf"
+    ],
+    "Large-Format-LSAM": [
+      "c40-lsam"
+    ],
+    "Robot-Series": [
+      "robot-series"
+    ],
+    "Pellet-Print-Heads": [
+      "pellet-print-heads",
+      "p18-p20",
+      "p26-p36",
+      "p45-p55"
+    ],
+    "Printing-Materials": [
+      "materials-pellets",
+      "materials-filament"
+    ],
+    "Filament-Extruder": [
+      "filament-extrusion-line-kbl45-28"
+    ]
+  },
+  "products": [
+    {
+      "id": "c6-ht",
+      "series": "C6-Series",
+      "title": "C6-HT High Temperature",
+      "tagline": "High-temperature FDM & FGF in one platform",
+      "description": "Industrial enclosed printer for high-performance polymers, composites, ceramics, and cement-based materials with optional 300°C chamber upgrade.",
+      "image": "/assets/product-photos/c6-enclosure.webp",
+      "highlights": [
+        "FDM and FGF high-temperature configurations",
+        "Chamber up to 200°C standard, 300°C optional",
+        "Polymer composites, metals, ceramics, and cement",
+        "Full servo drive — up to 600 mm/s (FGF-HT)"
+      ],
+      "variants": [
+        "C6-FDM-HT",
+        "C6-FGF-HT"
+      ],
+      "specs": [
+        {
+          "label": "Printing technology",
+          "C6-FDM-HT": "FDM",
+          "C6-FGF-HT": "FGF"
+        },
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C6-FDM-HT": "450 × 450 × 500",
+          "C6-FGF-HT": "400 × 400 × 400"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C6-FDM-HT": "900 × 880 × 1330",
+          "C6-FGF-HT": "900 × 880 × 1330"
+        },
+        {
+          "label": "Print speed",
+          "C6-FDM-HT": "400 mm/s",
+          "C6-FGF-HT": "600 mm/s"
+        },
+        {
+          "label": "Bed temperature",
+          "C6-FDM-HT": "≤ 160 °C",
+          "C6-FGF-HT": "≤ 160 °C"
+        },
+        {
+          "label": "Bed surface",
+          "C6-FDM-HT": "Aluminum alloy platform",
+          "C6-FGF-HT": "Aluminum alloy platform"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C6-FDM-HT": "0.4 – 2.0 mm",
+          "C6-FGF-HT": "0.6 – 3.0 mm"
+        },
+        {
+          "label": "Nozzle temperature",
+          "C6-FDM-HT": "≤ 400 °C",
+          "C6-FGF-HT": "≤ 400 °C"
+        },
+        {
+          "label": "Print head temperature control",
+          "C6-FDM-HT": "1-zone intelligent control",
+          "C6-FGF-HT": "2-zone intelligent control"
+        },
+        {
+          "label": "Connectivity",
+          "C6-FDM-HT": "SD / USB / WiFi",
+          "C6-FGF-HT": "SD / USB / WiFi"
+        },
+        {
+          "label": "File formats",
+          "C6-FDM-HT": "STL / OBJ / AMF / 3MF / STEP",
+          "C6-FGF-HT": "STL / OBJ / AMF / 3MF / STEP"
+        },
+        {
+          "label": "Materials",
+          "C6-FDM-HT": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay",
+          "C6-FGF-HT": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay"
+        },
+        {
+          "label": "Feedstock",
+          "C6-FDM-HT": "1.75 mm filament",
+          "C6-FGF-HT": "1 – 5 mm pellets"
+        },
+        {
+          "label": "Chamber temperature",
+          "C6-FDM-HT": "≤ 200 °C",
+          "C6-FGF-HT": "≤ 200 °C"
+        },
+        {
+          "label": "Drive motor",
+          "C6-FDM-HT": "Full servo motor",
+          "C6-FGF-HT": "Full servo motor"
+        },
+        {
+          "label": "Supply voltage",
+          "C6-FDM-HT": "Single-phase AC 220 V",
+          "C6-FGF-HT": "Single-phase AC 220 V"
+        },
+        {
+          "label": "Power",
+          "C6-FDM-HT": "5 kW",
+          "C6-FGF-HT": "6 kW"
+        },
+        {
+          "label": "Weight",
+          "C6-FDM-HT": "100 kg",
+          "C6-FGF-HT": "110 kg"
+        }
+      ]
+    },
+    {
+      "id": "c6-fgf",
+      "series": "C6-Series",
+      "title": "C6-FGF Pellet 3D Printer",
+      "tagline": "Direct pellet printing for industrial materials",
+      "description": "FGF pellet printer with rigid enclosed chamber for warp reduction and strong layer bonding. Prints 100+ industrial material types including engineering polymers, ceramics, and cement formulations.",
+      "image": "/assets/product-photos/c6-enclosure.webp",
+      "highlights": [
+        "High-rigidity body for accuracy at speed",
+        "Fully enclosed chamber",
+        "Direct 1–5 mm pellet feed — lower material cost vs filament",
+        "SD / USB / WiFi workflow"
+      ],
+      "variants": [
+        "C6-FGF",
+        "C6-FGF-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Printing technology",
+          "C6-FGF": "FGF",
+          "C6-FGF-MAX": "FGF"
+        },
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C6-FGF": "530 × 530 × 530",
+          "C6-FGF-MAX": "530 × 530 × 730"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C6-FGF": "900 × 880 × 1530",
+          "C6-FGF-MAX": "900 × 880 × 1530"
+        },
+        {
+          "label": "Print speed",
+          "C6-FGF": "400 mm/s",
+          "C6-FGF-MAX": "400 mm/s"
+        },
+        {
+          "label": "Bed temperature",
+          "C6-FGF": "≤ 120 °C",
+          "C6-FGF-MAX": "≤ 120 °C"
+        },
+        {
+          "label": "Bed surface",
+          "C6-FGF": "Aluminum alloy platform",
+          "C6-FGF-MAX": "Aluminum alloy platform"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C6-FGF": "0.4 – 3.0 mm",
+          "C6-FGF-MAX": "0.4 – 3.0 mm"
+        },
+        {
+          "label": "Nozzle temperature",
+          "C6-FGF": "≤ 400 °C",
+          "C6-FGF-MAX": "≤ 400 °C"
+        },
+        {
+          "label": "Print head temperature control",
+          "C6-FGF": "2-zone intelligent control",
+          "C6-FGF-MAX": "2-zone intelligent control"
+        },
+        {
+          "label": "Connectivity",
+          "C6-FGF": "SD / USB / WiFi",
+          "C6-FGF-MAX": "SD / USB / WiFi"
+        },
+        {
+          "label": "File formats",
+          "C6-FGF": "STL / OBJ / AMF / 3MF / STEP",
+          "C6-FGF-MAX": "STL / OBJ / AMF / 3MF / STEP"
+        },
+        {
+          "label": "Materials",
+          "C6-FGF": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay",
+          "C6-FGF-MAX": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay"
+        },
+        {
+          "label": "Pellet size",
+          "C6-FGF": "1 – 5 mm",
+          "C6-FGF-MAX": "1 – 5 mm"
+        },
+        {
+          "label": "Chamber temperature",
+          "C6-FGF": "≤ 60 °C",
+          "C6-FGF-MAX": "≤ 60 °C"
+        },
+        {
+          "label": "Drive motor",
+          "C6-FGF": "Full servo motor",
+          "C6-FGF-MAX": "Full servo motor"
+        },
+        {
+          "label": "Supply voltage",
+          "C6-FGF": "Single-phase AC 220 V",
+          "C6-FGF-MAX": "Single-phase AC 220 V"
+        },
+        {
+          "label": "Power",
+          "C6-FGF": "5 kW",
+          "C6-FGF-MAX": "5 kW"
+        },
+        {
+          "label": "Weight",
+          "C6-FGF": "100 kg",
+          "C6-FGF-MAX": "120 kg"
+        }
+      ]
+    },
+    {
+      "id": "c6-fgf-med",
+      "series": "C6-Series",
+      "title": "C6-FGF-MED Medical Pellet Printer",
+      "tagline": "Medical-grade pellet 3D printing",
+      "description": "Medical-oriented C6-FGF platform for regulated environments requiring enclosed pellet printing of engineering and specialty materials.",
+      "image": "/assets/product-photos/c6-enclosure.webp",
+      "highlights": [
+        "Same FGF performance as C6-FGF family",
+        "Enclosed chamber for process stability",
+        "Suitable for medical protective gear and custom orthotics workflows"
+      ],
+      "variants": [
+        "C6-FGF-MED"
+      ],
+      "specs": [
+        {
+          "label": "Printing technology",
+          "C6-FGF-MED": "FGF"
+        },
+        {
+          "label": "Platform",
+          "C6-FGF-MED": "C6-FGF family — contact us for medical configuration and validation support"
+        }
+      ]
+    },
+    {
+      "id": "c6-fdm",
+      "series": "C6-Series",
+      "title": "C6-FDM Filament 3D Printer",
+      "tagline": "High-speed precision filament printing",
+      "description": "Enclosed FDM system with full servo motion for fine features and production-speed printing up to 600 mm/s.",
+      "image": "/assets/product-photos/c6-enclosure.webp",
+      "highlights": [
+        "High-rigidity body and enclosed chamber",
+        "Complex fine-structure capability",
+        "Full servo — up to 600 mm/s",
+        "Engineering filaments: ABS, ASA, PC"
+      ],
+      "variants": [
+        "C6-FDM",
+        "C6-FDM-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Printing technology",
+          "C6-FDM": "FDM",
+          "C6-FDM-MAX": "FDM"
+        },
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C6-FDM": "600 × 600 × 600",
+          "C6-FDM-MAX": "600 × 600 × 800"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C6-FDM": "900 × 880 × 1330",
+          "C6-FDM-MAX": "900 × 880 × 1530"
+        },
+        {
+          "label": "Print speed",
+          "C6-FDM": "600 mm/s",
+          "C6-FDM-MAX": "600 mm/s"
+        },
+        {
+          "label": "Bed temperature",
+          "C6-FDM": "≤ 120 °C",
+          "C6-FDM-MAX": "≤ 120 °C"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C6-FDM": "0.4 – 2.0 mm",
+          "C6-FDM-MAX": "0.4 – 2.0 mm"
+        },
+        {
+          "label": "Nozzle temperature",
+          "C6-FDM": "≤ 400 °C",
+          "C6-FDM-MAX": "≤ 400 °C"
+        },
+        {
+          "label": "Print head temperature control",
+          "C6-FDM": "1-zone intelligent control",
+          "C6-FDM-MAX": "1-zone intelligent control"
+        },
+        {
+          "label": "Connectivity",
+          "C6-FDM": "SD / USB / WiFi",
+          "C6-FDM-MAX": "SD / USB / WiFi"
+        },
+        {
+          "label": "File formats",
+          "C6-FDM": "STL / OBJ / AMF / 3MF / STEP",
+          "C6-FDM-MAX": "STL / OBJ / AMF / 3MF / STEP"
+        },
+        {
+          "label": "Materials",
+          "C6-FDM": "ABS, ASA, PC",
+          "C6-FDM-MAX": "ABS, ASA, PC"
+        },
+        {
+          "label": "Filament",
+          "C6-FDM": "1.75 mm",
+          "C6-FDM-MAX": "1.75 mm"
+        },
+        {
+          "label": "Chamber temperature",
+          "C6-FDM": "≤ 60 °C",
+          "C6-FDM-MAX": "≤ 60 °C"
+        },
+        {
+          "label": "Power",
+          "C6-FDM": "5 kW",
+          "C6-FDM-MAX": "5 kW"
+        },
+        {
+          "label": "Weight",
+          "C6-FDM": "100 kg",
+          "C6-FDM-MAX": "110 kg"
+        }
+      ]
+    },
+    {
+      "id": "c9-ht",
+      "series": "C9-Series",
+      "title": "C9-HT High Temperature",
+      "tagline": "Mid-format high-temperature FDM & FGF",
+      "description": "Larger build envelope with high-temperature chamber for advanced polymers and composite pellet printing.",
+      "image": "/assets/product-photos/c9-enclosure.webp",
+      "highlights": [
+        "FDM & FGF high-temperature models",
+        "200 °C chamber, 300 °C optional",
+        "Full servo — up to 600 mm/s",
+        "Composites, metals, ceramics, cement"
+      ],
+      "variants": [
+        "C9-FDM-HT",
+        "C9-FGF-HT"
+      ],
+      "specs": [
+        {
+          "label": "Printing technology",
+          "C9-FDM-HT": "FDM",
+          "C9-FGF-HT": "FGF"
+        },
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C9-FDM-HT": "680 × 620 × 800",
+          "C9-FGF-HT": "680 × 620 × 800"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C9-FDM-HT": "1200 × 1220 × 1670",
+          "C9-FGF-HT": "1200 × 1220 × 1670"
+        },
+        {
+          "label": "Print speed",
+          "C9-FDM-HT": "600 mm/s",
+          "C9-FGF-HT": "600 mm/s"
+        },
+        {
+          "label": "Bed temperature",
+          "C9-FDM-HT": "≤ 160 °C",
+          "C9-FGF-HT": "≤ 160 °C"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C9-FDM-HT": "0.4 – 2.0 mm",
+          "C9-FGF-HT": "0.6 – 3.0 mm"
+        },
+        {
+          "label": "Chamber temperature",
+          "C9-FDM-HT": "≤ 200 °C (300 °C optional)",
+          "C9-FGF-HT": "≤ 200 °C (300 °C optional)"
+        },
+        {
+          "label": "Power",
+          "C9-FDM-HT": "10 kW",
+          "C9-FGF-HT": "12 kW"
+        },
+        {
+          "label": "Weight",
+          "C9-FDM-HT": "360 kg",
+          "C9-FGF-HT": "380 kg"
+        }
+      ]
+    },
+    {
+      "id": "c9-fgf",
+      "series": "C9-Series",
+      "title": "C9-FGF Pellet 3D Printer",
+      "tagline": "Large-format direct pellet printing",
+      "description": "800 mm-class FGF platform for cost-efficient industrial prototyping with pellet feedstock.",
+      "image": "/assets/product-photos/c9-enclosure.webp",
+      "highlights": [
+        "Enclosed chamber, 2-zone print head control",
+        "1 – 5 mm industrial pellets",
+        "400 mm/s print speed",
+        "Engineering and high-performance polymers"
+      ],
+      "variants": [
+        "C9-FGF",
+        "C9-FGF-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C9-FGF": "800 × 800 × 800",
+          "C9-FGF-MAX": "800 × 800 × 1000"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C9-FGF": "1200 × 1138 × 1550",
+          "C9-FGF-MAX": "1200 × 1138 × 1750"
+        },
+        {
+          "label": "Print speed",
+          "C9-FGF": "400 mm/s",
+          "C9-FGF-MAX": "400 mm/s"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C9-FGF": "0.6 – 3.0 mm",
+          "C9-FGF-MAX": "0.6 – 3.0 mm"
+        },
+        {
+          "label": "Materials",
+          "C9-FGF": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay",
+          "C9-FGF-MAX": "ABS, ASA, PC, PA, PPS, PEEK, ceramic clay"
+        },
+        {
+          "label": "Weight",
+          "C9-FGF": "350 kg",
+          "C9-FGF-MAX": "430 kg"
+        }
+      ]
+    },
+    {
+      "id": "c9-fdm",
+      "series": "C9-Series",
+      "title": "C9-FDM Filament 3D Printer",
+      "tagline": "910 mm-class high-speed FDM",
+      "description": "Production FDM with full servo motion and enclosed chamber for large precision parts.",
+      "image": "/assets/product-photos/c9-enclosure.webp",
+      "highlights": [
+        "Up to 600 mm/s with full servo",
+        "910 × 860 mm footprint class",
+        "Fine structure and large part capability"
+      ],
+      "variants": [
+        "C9-FDM",
+        "C9-FDM-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C9-FDM": "910 × 860 × 1000",
+          "C9-FDM-MAX": "910 × 860 × 1200"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C9-FDM": "1200 × 1180 × 1670",
+          "C9-FDM-MAX": "1200 × 1180 × 1900"
+        },
+        {
+          "label": "Print speed",
+          "C9-FDM": "600 mm/s",
+          "C9-FDM-MAX": "600 mm/s"
+        },
+        {
+          "label": "Materials",
+          "C9-FDM": "ABS, ASA, PC",
+          "C9-FDM-MAX": "ABS, ASA, PC"
+        },
+        {
+          "label": "Weight",
+          "C9-FDM": "350 kg",
+          "C9-FDM-MAX": "410 kg"
+        }
+      ]
+    },
+    {
+      "id": "c12-fgf",
+      "series": "C12-Series",
+      "title": "C12-FGF Pellet 3D Printer",
+      "tagline": "1100 mm pellet platform for large parts",
+      "description": "Double-door enclosed FGF system for architectural, industrial, and creative large-format pellet printing.",
+      "image": "/assets/product-photos/c12-enclosure.webp",
+      "highlights": [
+        "1100 × 1000 mm build area class",
+        "Nozzle up to 8.0 mm",
+        "Direct pellet — major material cost savings"
+      ],
+      "variants": [
+        "C12-FGF",
+        "C12-FGF-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C12-FGF": "1100 × 1000 × 1000",
+          "C12-FGF-MAX": "1100 × 1000 × 1200"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C12-FGF": "1500 × 1420 × 1860",
+          "C12-FGF-MAX": "1500 × 1420 × 2060"
+        },
+        {
+          "label": "Print speed",
+          "C12-FGF": "400 mm/s",
+          "C12-FGF-MAX": "400 mm/s"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C12-FGF": "0.6 – 8.0 mm",
+          "C12-FGF-MAX": "0.6 – 8.0 mm"
+        },
+        {
+          "label": "Weight",
+          "C12-FGF": "510 kg",
+          "C12-FGF-MAX": "560 kg"
+        }
+      ]
+    },
+    {
+      "id": "c12-fdm",
+      "series": "C12-Series",
+      "title": "C12-FDM Filament 3D Printer",
+      "tagline": "1200 mm-class production FDM",
+      "description": "Large enclosed FDM for sculptures, tooling prototypes, and industrial components.",
+      "image": "/assets/product-photos/c12-enclosure.webp",
+      "highlights": [
+        "1200 × 1000 mm build volume class",
+        "600 mm/s servo-driven printing",
+        "0.4 – 3.0 mm nozzle range"
+      ],
+      "variants": [
+        "C12-FDM",
+        "C12-FDM-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C12-FDM": "1200 × 1000 × 1200",
+          "C12-FDM-MAX": "1200 × 1000 × 1400"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C12-FDM": "1500 × 1420 × 1860",
+          "C12-FDM-MAX": "1500 × 1420 × 2060"
+        },
+        {
+          "label": "Print speed",
+          "C12-FDM": "600 mm/s",
+          "C12-FDM-MAX": "600 mm/s"
+        },
+        {
+          "label": "Power",
+          "C12-FDM": "4 kW",
+          "C12-FDM-MAX": "4 kW"
+        },
+        {
+          "label": "Weight",
+          "C12-FDM": "510 kg",
+          "C12-FDM-MAX": "560 kg"
+        }
+      ]
+    },
+    {
+      "id": "c16-fgf",
+      "series": "C16-Series",
+      "title": "C16-FGF Pellet 3D Printer",
+      "tagline": "1600 mm ultra-large pellet printing",
+      "description": "Flagship FGF platform for outdoor art, architecture, and extra-large industrial pellet parts.",
+      "image": "/assets/product-photos/c16-enclosure.webp",
+      "highlights": [
+        "1600 × 1300 mm horizontal build class",
+        "3-zone print head temperature control",
+        "Nozzle up to 10 mm",
+        "1100 kg+ industrial frame"
+      ],
+      "variants": [
+        "C16-FGF",
+        "C16-FGF-MAX"
+      ],
+      "specs": [
+        {
+          "label": "Build volume (L×W×H mm)",
+          "C16-FGF": "1600 × 1300 × 1250",
+          "C16-FGF-MAX": "1600 × 1300 × 2400"
+        },
+        {
+          "label": "Machine size (L×W×H mm)",
+          "C16-FGF": "2250 × 1700 × 2250",
+          "C16-FGF-MAX": "2250 × 1700 × 3250"
+        },
+        {
+          "label": "Print speed",
+          "C16-FGF": "400 mm/s",
+          "C16-FGF-MAX": "400 mm/s"
+        },
+        {
+          "label": "Nozzle diameter",
+          "C16-FGF": "0.6 – 10 mm",
+          "C16-FGF-MAX": "0.6 – 10 mm"
+        },
+        {
+          "label": "Chamber temperature",
+          "C16-FGF": "≤ 60 °C",
+          "C16-FGF-MAX": "≤ 50 °C"
+        },
+        {
+          "label": "Weight",
+          "C16-FGF": "1100 kg",
+          "C16-FGF-MAX": "1510 kg"
+        }
+      ]
+    },
+    {
+      "id": "c40-lsam",
+      "series": "Large-Format-LSAM",
+      "title": "C40 LSAM Gantry System",
+      "tagline": "Large-scale additive & subtractive manufacturing",
+      "description": "Modular LSAM gantry platform for aerospace and automotive composite tooling at meter scale.",
+      "image": "/assets/product-photos/c40-lsam.webp",
+      "highlights": [
+        "LSAM technology — default 4000 × 2000 × 2000 mm stroke",
+        "Custom sizes available",
+        "Modular additive-only or hybrid additive/subtractive",
+        "P36 / P45 / P55 print head options"
+      ],
+      "variants": [
+        "C40 Series"
+      ],
+      "specs": [
+        {
+          "label": "Technology",
+          "C40 Series": "LSAM (large-scale additive manufacturing)"
+        },
+        {
+          "label": "Working stroke (L×W×H mm)",
+          "C40 Series": "4000 × 2000 × 2000 (customizable)"
+        },
+        {
+          "label": "Configuration",
+          "C40 Series": "Additive-only or hybrid additive + subtractive"
+        },
+        {
+          "label": "Print heads",
+          "C40 Series": "P36, P45, P55 pellet heads"
+        },
+        {
+          "label": "Applications",
+          "C40 Series": "Aviation, aerospace, automotive composite molds"
+        }
+      ]
+    },
+    {
+      "id": "robot-series",
+      "series": "Robot-Series",
+      "title": "Robot Additive Manufacturing Line",
+      "tagline": "Flexible robot + rail additive/subtractive cells",
+      "description": "Multi-axis robot cells with printing, milling, and grinding heads for flexible large-part production lines.",
+      "image": "/assets/product-photos/robot-cell.webp",
+      "highlights": [
+        "Printing, milling, and grinding tool heads",
+        "Flexible additive + subtractive production line",
+        "Rail-mounted robots for extra-long work envelopes"
+      ],
+      "variants": [
+        "Robot Series"
+      ],
+      "specs": [
+        {
+          "label": "Integration",
+          "Robot Series": "6-axis robots with interchangeable heads"
+        },
+        {
+          "label": "Processes",
+          "Robot Series": "Additive printing, milling, grinding"
+        },
+        {
+          "label": "Layout",
+          "Robot Series": "Standalone cells or rail-guided multi-robot lines"
+        }
+      ]
+    },
+    {
+      "id": "pellet-print-heads",
+      "series": "Pellet-Print-Heads",
+      "title": "Pellet Printing Nozzle Series",
+      "tagline": "FGF extruders for robots and gantry LSAM",
+      "description": "Pellet extrusion print heads for integration with industrial robots or gantry machine tools.",
+      "image": "/assets/product-photos/pellet-heads.webp",
+      "highlights": [
+        "Robot-mounted or gantry-mounted configurations",
+        "P18 / P20 through P55 throughput classes",
+        "1 – 5 mm pellet feedstock"
+      ],
+      "variants": [
+        "P18/P20",
+        "P26/P36",
+        "P45/P55"
+      ],
+      "specs": [
+        {
+          "label": "Use cases",
+          "P18/P20": "Compact cells",
+          "P26/P36": "Mid-size LSAM / robot",
+          "P45/P55": "High-throughput LSAM"
+        }
+      ]
+    },
+    {
+      "id": "p18-p20",
+      "series": "Pellet-Print-Heads",
+      "title": "P18 / P20 Pellet Extruder",
+      "tagline": "Compact robot print head",
+      "description": "Lightweight pellet extruder for robotic additive cells.",
+      "image": "/assets/product-photos/pellet-heads.webp",
+      "variants": [
+        "P18",
+        "P20"
+      ],
+      "specs": [
+        {
+          "label": "Servo motor",
+          "P18": "1 kW",
+          "P20": "1 kW"
+        },
+        {
+          "label": "Heating zones",
+          "P18": "3",
+          "P20": "3"
+        },
+        {
+          "label": "Heating temperature",
+          "P18": "450 °C",
+          "P20": "450 °C"
+        },
+        {
+          "label": "Extrusion screw",
+          "P18": "Ø18",
+          "P20": "Ø20"
+        },
+        {
+          "label": "Max extrusion",
+          "P18": "≤ 12 kg/h",
+          "P20": "≤ 20 kg/h"
+        },
+        {
+          "label": "Nozzle diameter",
+          "P18": "Ø2 – 10 mm",
+          "P20": "Ø2 – 15 mm"
+        },
+        {
+          "label": "Print head weight",
+          "P18": "20 kg",
+          "P20": "20 kg"
+        },
+        {
+          "label": "Dimensions (L×W×H mm)",
+          "P18": "150 × 200 × 670",
+          "P20": "150 × 200 × 840"
+        }
+      ]
+    },
+    {
+      "id": "p26-p36",
+      "series": "Pellet-Print-Heads",
+      "title": "P26 / P36 Pellet Extruder",
+      "tagline": "Mid-size LSAM print head",
+      "description": "Higher-throughput pellet heads for gantry and robot LSAM integration.",
+      "image": "/assets/product-photos/pellet-heads.webp",
+      "variants": [
+        "P26",
+        "P36"
+      ],
+      "specs": [
+        {
+          "label": "Servo motor",
+          "P26": "3 kW",
+          "P36": "5 kW"
+        },
+        {
+          "label": "Heating zones",
+          "P26": "4",
+          "P36": "4"
+        },
+        {
+          "label": "Max extrusion",
+          "P26": "≤ 30 kg/h",
+          "P36": "≤ 30 kg/h"
+        },
+        {
+          "label": "Nozzle diameter",
+          "P26": "Ø2 – 20 mm",
+          "P36": "Ø2 – 20 mm"
+        },
+        {
+          "label": "Print head weight",
+          "P26": "75 kg",
+          "P36": "75 kg"
+        },
+        {
+          "label": "Dimensions (L×W×H mm)",
+          "P26": "210 × 410 × 1100",
+          "P36": "210 × 410 × 1450"
+        }
+      ]
+    },
+    {
+      "id": "p45-p55",
+      "series": "Pellet-Print-Heads",
+      "title": "P45 / P55 Pellet Extruder",
+      "tagline": "High-throughput LSAM print head",
+      "description": "Large pellet extruders for maximum deposition rate on C40-class gantry systems.",
+      "image": "/assets/product-photos/pellet-heads.webp",
+      "variants": [
+        "P45",
+        "P55"
+      ],
+      "specs": [
+        {
+          "label": "Servo motor",
+          "P45": "7.5 kW",
+          "P55": "11 kW"
+        },
+        {
+          "label": "Heating zones",
+          "P45": "5",
+          "P55": "5"
+        },
+        {
+          "label": "Max extrusion",
+          "P45": "≤ 50 kg/h",
+          "P55": "≤ 50 kg/h"
+        },
+        {
+          "label": "Nozzle diameter",
+          "P45": "Ø4 – 30 mm",
+          "P55": "Ø4 – 35 mm"
+        },
+        {
+          "label": "Hopper capacity",
+          "P45": "2.5 kg",
+          "P55": "2.5 kg"
+        },
+        {
+          "label": "Print head weight",
+          "P45": "135 kg",
+          "P55": "135 kg"
+        },
+        {
+          "label": "Dimensions (L×W×H mm)",
+          "P45": "310 × 410 × 1750",
+          "P55": "310 × 410 × 2150"
+        }
+      ]
+    },
+    {
+      "id": "materials-pellets",
+      "series": "Printing-Materials",
+      "title": "Pellet & Composite Materials",
+      "tagline": "Polymer pellets, ceramics, cement",
+      "description": "Industrial pellet feedstock for FGF and LSAM — polymer particles, ceramics, and cement-based formulations.",
+      "image": "/assets/product-photos/materials-pellets.webp",
+      "highlights": [
+        "Polymer pellet grades for production FGF",
+        "Ceramic and cement composite options",
+        "Good materials create good parts"
+      ],
+      "variants": [
+        "Materials Series"
+      ],
+      "specs": [
+        {
+          "label": "Categories",
+          "Materials Series": "Polymer particles; ceramics; cement"
+        }
+      ]
+    },
+    {
+      "id": "materials-filament",
+      "series": "Printing-Materials",
+      "title": "Engineering Filament",
+      "tagline": "Polymer wire for FDM platforms",
+      "description": "Production filament for enclosed FDM systems — multiple diameters and colors.",
+      "image": "/assets/product-photos/materials-filament.webp",
+      "highlights": [
+        "Diameters: 1.75 / 2.85 / 3.5 mm",
+        "Engineering grades for C-series FDM",
+        "Consistent diameter for high-speed printing"
+      ],
+      "variants": [
+        "Polymer wire"
+      ],
+      "specs": [
+        {
+          "label": "Diameter options",
+          "Polymer wire": "1.75 mm / 2.85 mm / 3.5 mm"
+        }
+      ]
+    },
+    {
+      "id": "filament-extrusion-line-kbl45-28",
+      "series": "Filament-Extruder",
+      "title": "3D Printing Filament Extrusion Line",
+      "tagline": "45/28 single-screw line — 20–30 kg/h filament output",
+      "description": "Turnkey 3D printing filament extrusion line with single-screw extruder, precision die, vacuum and cooling stages, online diameter monitoring, haul-off, accumulator, and servo winder. Suitable for PLA, ABS, PE, PETG, TPU and similar consumables.",
+      "image": "/assets/product-photos/extrusion-line-overview.webp",
+      "highlights": [
+        "Complete 8-module production line from extrusion to winding",
+        "Typical output 20–30 kg/h (material and formula dependent)",
+        "Materials: PLA, ABS, PE, PETG, TPU",
+        "Footprint about 15 m (L) × 1.5 m (W) × 2.5 m (H)",
+        "Indoor install: 0–40 °C, ≤85% RH (no condensation)",
+        "Power: 3-phase 380 V, 50 Hz; installed power about 40 kW"
+      ],
+      "variants": [
+        "KBL45/28 line"
+      ],
+      "specs": [
+        {
+          "label": "Line model",
+          "KBL45/28 line": "KBL45/28 single-screw extrusion line"
+        },
+        {
+          "label": "Included modules (×1 each)",
+          "KBL45/28 line": "Single-screw extruder; 3D filament die; vacuum cooling tank; 304 stainless cooling tank; single-axis diameter gauge; haul-off with hot-air dryer; 8 m horizontal accumulator; servo filament winder"
+        },
+        {
+          "label": "Compatible materials",
+          "KBL45/28 line": "PLA, ABS, PE, PETG, TPU"
+        },
+        {
+          "label": "Output capacity",
+          "KBL45/28 line": "20–30 kg/h"
+        },
+        {
+          "label": "Screw diameter / L/D",
+          "KBL45/28 line": "Ø45 mm / 28:1"
+        },
+        {
+          "label": "Screw & barrel material",
+          "KBL45/28 line": "38CrMoAlA, nitrided 0.5–0.70 mm (≥ HV850)"
+        },
+        {
+          "label": "Barrel heating zones",
+          "KBL45/28 line": "4 zones, 50–350 °C (die-cast aluminum heaters, fan cooling)"
+        },
+        {
+          "label": "Main extruder motor",
+          "KBL45/28 line": "5.5 kW servo motor with AC drive"
+        },
+        {
+          "label": "Die material / finish",
+          "KBL45/28 line": "S136 stainless, mirror polish; short flow path, minimal dead zones"
+        },
+        {
+          "label": "Constant-temperature water tank",
+          "KBL45/28 line": "Total length 4000 mm (hot section 1600 mm + warm section 1600 mm); 304 stainless; heating 9 kW × 2; pumps 65 W × 2"
+        },
+        {
+          "label": "Cooling water tank",
+          "KBL45/28 line": "304 stainless; circulation length about 3000 mm; pump 65 W"
+        },
+        {
+          "label": "Diameter gauge",
+          "KBL45/28 line": "Accuracy 0.001 mm; real-time online monitoring"
+        },
+        {
+          "label": "Haul-off machine",
+          "KBL45/28 line": "4 PU-coated wheels; 0.75 kW servo; speed 0–300 m/min; hot-air blower 1.1 kW"
+        },
+        {
+          "label": "Wire accumulator",
+          "KBL45/28 line": "8000 mm length × 2000 mm height; ABS guide wheels; ~150 m storage"
+        },
+        {
+          "label": "Winder",
+          "KBL45/28 line": "Servo positioning; 1.5 kW spindle motor; pneumatic roll change; length set-point stop/alarm"
+        },
+        {
+          "label": "Cooling water supply",
+          "KBL45/28 line": "≤ 20 °C, ≥ 0.3 MPa, about 25–35 m³/h"
+        },
+        {
+          "label": "Compressed air",
+          "KBL45/28 line": "≥ 0.6 MPa (0.6–0.8 MPa recommended)"
+        },
+        {
+          "label": "Lubrication",
+          "KBL45/28 line": "L-CKC220/320 industrial gear oil (reference fill ~170 kg)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "slug": "industrial-3d-printing-overview",
+  "en": {
+    "title": "Industrial 3D Printing: FDM vs FGF vs LSAM — Platform Guide",
+    "excerpt": "How to choose between enclosed FDM, pellet FGF, and large-format LSAM systems for aerospace, automotive, medical, furniture, and sculpture projects.",
+    "keywords": "industrial FDM printer, C6 FDM, C9 FDM, engineering filament, production 3D printing, 3D printed furniture, industrial 3D printing, FDM FGF LSAM, filament extrusion, medical 3D printing, sculpture 3D print, local filament factory, QS3Dmachine",
+    "bodyHtml": ""
+  },
+  "jp": {
+    "title": "産業用3Dプリンティング：FDM対FGF対LSAM — プラットフォームガイド",
+    "excerpt": "航空宇宙、自動車、医療、家具、彫刻のプロジェクトにおいて、密閉型FDM、ペレットFGF、および大型LSAMシステムのどれを選ぶか。",
+    "keywords": "産業用FDMプリンター、C6 FDM、C9 FDM、エンジニアリングフィラメント、量産3Dプリント、3Dプリント家具、産業用3Dプリント、FDM FGF LSAM、フィラメント押出、医療用3Dプリント、彫刻用3Dプリント、地元のフィラメント工場、QS3Dマシン",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "kor": {
+    "title": "산업용 3D 프린팅: FDM vs FGF vs LSAM — 플랫폼 가이드",
+    "excerpt": "항공우주, 자동차, 의료, 가구 및 조각 프로젝트를 위해 밀폐형 FDM, 펠릿 FGF, 대형 형식 LSAM 시스템 중에서 선택하는 방법.",
+    "keywords": "산업용 FDM 프린터, C6 FDM, C9 FDM, 엔지니어링 필라멘트, 생산용 3D 프린팅, 3D 프린트 가구, 산업용 3D 프린팅, FDM FGF LSAM, 필라멘트 압출, 의료용 3D 프린팅, 조각 3D 프린트, 지역 필라멘트 공장, QS3D기계",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "fra": {
+    "title": "Impression 3D Industrielle : FDM vs FGF vs LSAM — Guide de Plateforme",
+    "excerpt": "Comment choisir entre les systèmes FDM fermés, FGF à granulés et LSAM grand format pour des projets dans l'aérospatiale, l'automobile, le domaine médical, le mobilier et la sculpture.",
+    "keywords": "imprimante FDM industrielle, C6 FDM, C9 FDM, filament technique, impression 3D de production, mobilier imprimé en 3D, impression 3D industrielle, FDM FGF LSAM, extrusion de filament, impression 3D médicale, impression 3D de sculpture, usine locale de filament, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "spa": {
+    "title": "Impresión 3D Industrial: FDM vs FGF vs LSAM — Guía de Plataforma",
+    "excerpt": "Cómo elegir entre sistemas FDM cerrados, FGF de pellets y LSAM de gran formato para proyectos aeroespaciales, automotrices, médicos, de mobiliario y de escultura.",
+    "keywords": "impresora FDM industrial, C6 FDM, C9 FDM, filamento de ingeniería, impresión 3D de producción, muebles impresos en 3D, impresión 3D industrial, FDM FGF LSAM, extrusión de filamento, impresión 3D médica, escultura impresa en 3D, fábrica local de filamento, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "th": {
+    "title": "การพิมพ์ 3 มิติอุตสาหกรรม: FDM vs FGF vs LSAM — คู่มือแพลตฟอร์ม",
+    "excerpt": "วิธีการเลือกใช้งานระหว่างระบบ FDM แบบปิด, FGF แบบเม็ด, และ LSAM ขนาดใหญ่ สำหรับโครงการด้านอวกาศ ยานยนต์ การแพทย์ เฟอร์นิเจอร์ และงานประติมากรรม",
+    "keywords": "เครื่องพิมพ์ FDM อุตสาหกรรม, C6 FDM, C9 FDM, เส้นใยวิศวกรรม, การพิมพ์ 3 มิติสำหรับการผลิต, เฟอร์นิเจอร์พิมพ์ 3 มิติ, การพิมพ์ 3 มิติอุตสาหกรรม, FDM FGF LSAM, การอัดเส้นใย, การพิมพ์ 3 มิติทางการแพทย์, การพิมพ์ประติมากรรม 3 มิติ, โรงงานผลิตเส้นใยในพื้นที่, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "ara": {
+    "title": "الطباعة ثلاثية الأبعاد الصناعية: FDM مقابل FGF مقابل LSAM — دليل المنصة",
+    "excerpt": "كيفية الاختيار بين أنظمة FDM المغلقة، وFGF بالحبوب، وأنظمة LSAM ذات الحجم الكبير لمشاريع الطيران، والسيارات، والطب، والأثاث، والنحت.",
+    "keywords": "طابعة FDM صناعية، C6 FDM، C9 FDM، خيوط هندسية، الطباعة ثلاثية الأبعاد للإنتاج، الأثاث المطبوع ثلاثي الأبعاد، الطباعة الصناعية ثلاثية الأبعاد، FDM FGF LSAM، بثق الخيوط، الطباعة الطبية ثلاثية الأبعاد، طباعة التماثيل ثلاثية الأبعاد، مصنع خيوط محلي، QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "ru": {
+    "title": "Промышленная 3D-печать: FDM против FGF против LSAM — Руководство по платформам",
+    "excerpt": "Как выбрать между закрытой FDM, гранулированной FGF и крупноформатной LSAM системами для проектов в аэрокосмической, автомобильной, медицинской, мебельной и скульптурной сферах.",
+    "keywords": "промышленный FDM-принтер, C6 FDM, C9 FDM, инженерный филамент, производственная 3D-печать, мебель, напечатанная на 3D-принтере, промышленная 3D-печать, FDM FGF LSAM, экструзия филамента, медицинская 3D-печать, 3D-печать скульптур, местная фабрика филамента, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "pt": {
+    "title": "Impressão 3D Industrial: FDM vs FGF vs LSAM — Guia da Plataforma",
+    "excerpt": "Como escolher entre sistemas FDM fechados, FGF de pellets e LSAM de grande formato para projetos aeroespaciais, automotivos, médicos, de móveis e de escultura.",
+    "keywords": "impressora FDM industrial, C6 FDM, C9 FDM, filamento de engenharia, impressão 3D de produção, móveis impressos em 3D, impressão 3D industrial, FDM FGF LSAM, extrusão de filamento, impressão 3D médica, impressão 3D de esculturas, fábrica local de filamento, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "de": {
+    "title": "Industrielles 3D-Drucken: FDM vs FGF vs LSAM — Plattformleitfaden",
+    "excerpt": "Wie man zwischen geschlossenen FDM-, Pellet-FGF- und großformatigen LSAM-Systemen für Projekte in den Bereichen Luft- und Raumfahrt, Automobil, Medizin, Möbel und Skulptur wählt.",
+    "keywords": "industrieller FDM-Drucker, C6 FDM, C9 FDM, Konstruktionsfilament, Produktions-3D-Druck, 3D-gedruckte Möbel, industrieller 3D-Druck, FDM FGF LSAM, Filamentextrusion, medizinischer 3D-Druck, Skulptur-3D-Druck, lokale Filamentfabrik, QS3Dmaschine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "it": {
+    "title": "Stampa 3D Industriale: FDM vs FGF vs LSAM — Guida alla Piattaforma",
+    "excerpt": "Come scegliere tra sistemi FDM chiusi, FGF a pellet e LSAM di grande formato per progetti aerospaziali, automobilistici, medicali, di arredamento e scultura.",
+    "keywords": "stampante FDM industriale, C6 FDM, C9 FDM, filamento ingegneristico, stampa 3D di produzione, mobili stampati in 3D, stampa 3D industriale, FDM FGF LSAM, estrusione di filamento, stampa 3D medica, stampa 3D di sculture, fabbrica di filamento locale, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "el": {
+    "title": "Βιομηχανική Εκτύπωση 3D: FDM έναντι FGF έναντι LSAM — Οδηγός Πλατφόρμας",
+    "excerpt": "Πώς να επιλέξετε μεταξύ κλειστών συστημάτων FDM, συστημάτων pellet FGF και συστημάτων μεγάλης κλίμακας LSAM για έργα στον τομέα της αεροδιαστημικής, της αυτοκινητοβιομηχανίας, της ιατρικής, των επίπλων και της γλυπτικής.",
+    "keywords": "βιομηχανικός εκτυπωτής FDM, C6 FDM, C9 FDM, μηχανική νήματος, παραγωγή 3D εκτύπωσης, έπιπλα 3D εκτυπωμένα, βιομηχανική 3D εκτύπωση, FDM FGF LSAM, εξώθηση νήματος, ιατρική 3D εκτύπωση, γλυπτική 3D εκτύπωση, τοπικό εργοστάσιο νήματος, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "nl": {
+    "title": "Industrieel 3D-printen: FDM vs FGF vs LSAM — Platformgids",
+    "excerpt": "Hoe te kiezen tussen afgesloten FDM-, pellet-FGF- en grootformaat LSAM-systemen voor projecten in de luchtvaart, auto-industrie, medische sector, meubels en beeldhouwkunst.",
+    "keywords": "industriële FDM-printer, C6 FDM, C9 FDM, technisch filament, productie 3D-printen, 3D-geprinte meubels, industriële 3D-printen, FDM FGF LSAM, filamentextrusie, medische 3D-printen, sculptuur 3D-print, lokale filamentfabriek, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "pl": {
+    "title": "Druk 3D w przemyśle: FDM vs FGF vs LSAM — Przewodnik po platformach",
+    "excerpt": "Jak wybrać między zamkniętymi systemami FDM, systemami pelletowymi FGF a systemami LSAM o dużych formatach do projektów w lotnictwie, motoryzacji, medycynie, meblarstwie i rzeźbie.",
+    "keywords": "przemysłowa drukarka FDM, C6 FDM, C9 FDM, filament inżynieryjny, produkcyjny druk 3D, meble drukowane w 3D, przemysłowy druk 3D, FDM FGF LSAM, ekstruzja filamentu, medyczny druk 3D, rzeźba drukowana w 3D, lokalna fabryka filamentu, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "bul": {
+    "title": "Индустриален 3D печат: FDM срещу FGF срещу LSAM — Ръководство за платформа",
+    "excerpt": "Как да изберем между затворени FDM, гранулни FGF и големи LSAM системи за проекти в аерокосмическата, автомобилната, медицинската, мебелната и скулптурната област.",
+    "keywords": "индустриален FDM принтер, C6 FDM, C9 FDM, инженерна нишка, производствен 3D печат, 3D принтирани мебели, индустриален 3D печат, FDM FGF LSAM, екструзия на нишка, медицински 3D печат, 3D печат на скулптура, местна фабрика за нишки, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "est": {
+    "title": "Tööstuslik 3D-printimine: FDM vs FGF vs LSAM — platvormijuhend",
+    "excerpt": "Kuidas valida suletud FDM-i, pellet FGF-i ja suureformaadilise LSAM-i süsteemide vahel lennunduse, autotööstuse, meditsiini, mööbli ja skulptuuri projektide jaoks.",
+    "keywords": "tööstuslik FDM printer, C6 FDM, C9 FDM, insenerfilament, tootmis-3D printimine, 3D-prinditud mööbel, tööstuslik 3D printimine, FDM FGF LSAM, filamendi ekstrusioon, meditsiiniline 3D printimine, skulptuuri 3D printimine, kohalik filamendifabrik, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "dan": {
+    "title": "Industriel 3D-print: FDM vs FGF vs LSAM — Platformguide",
+    "excerpt": "Hvordan man vælger mellem lukkede FDM-, pellet-FGF- og large-format LSAM-systemer til luftfarts-, bil-, medicinske-, møbel- og skulpturprojekter.",
+    "keywords": "industriel FDM-printer, C6 FDM, C9 FDM, ingeniørfilament, produktions-3D-print, 3D-printet møbler, industriel 3D-print, FDM FGF LSAM, filamentekstrudering, medicinsk 3D-print, skulptur 3D-print, lokal filamentfabrik, QS3Dmaskine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "fin": {
+    "title": "Teollinen 3D-tulostus: FDM vs FGF vs LSAM — Alustaopas",
+    "excerpt": "Kuinka valita suljetun FDM:n, pellet-FGF:n ja suurikokoisen LSAM-järjestelmän välillä ilmailu-, auto-, lääketiede-, huonekalu- ja veistösuunnitteluprojekteissa.",
+    "keywords": "teollinen FDM-tulostin, C6 FDM, C9 FDM, insinöörifilamentti, tuotantotason 3D-tulostus, 3D-tulostettu huonekalu, teollinen 3D-tulostus, FDM FGF LSAM, filamentin ekstruusio, lääkinnällinen 3D-tulostus, veistoksen 3D-tulostus, paikallinen filamenttitehdas, QS3D-kone",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "cs": {
+    "title": "Průmyslová 3D tisk: FDM vs FGF vs LSAM — Průvodce platformou",
+    "excerpt": "Jak si vybrat mezi uzavřenými FDM, peletovými FFG a velkoformátovými LSAM systémy pro projekty v oblasti letectví, automobilového průmyslu, medicíny, nábytku a sochařství.",
+    "keywords": "průmyslová FDM tiskárna, C6 FDM, C9 FDM, inženýrský filament, produkční 3D tisk, 3D tištěný nábytek, průmyslový 3D tisk, FDM FGF LSAM, extruze filamentu, medicínský 3D tisk, sochařský 3D tisk, místní továrna na filament, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "rom": {
+    "title": "Printare 3D industrială: FDM vs FGF vs LSAM — Ghid de platformă",
+    "excerpt": "Cum să alegi între sistemele FDM închise, FGF pe granule și LSAM în format mare pentru proiecte în domeniile aerospațial, auto, medical, mobilier și sculptură.",
+    "keywords": "imprimantă industrială FDM, C6 FDM, C9 FDM, filament pentru inginerie, imprimare 3D de producție, mobilier printat 3D, imprimare 3D industrială, FDM FGF LSAM, extrudare filament, imprimare 3D medicală, print 3D sculptură, fabrică locală de filament, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "swe": {
+    "title": "Industriell 3D-utskrift: FDM vs FGF vs LSAM — Plattformsguide",
+    "excerpt": "Hur man väljer mellan slutna FDM-, pellet-FGF- och storformat LSAM-system för projekt inom flyg-, bil-, medicin-, möbel- och skulpturområdet.",
+    "keywords": "industriell FDM-skrivare, C6 FDM, C9 FDM, ingenjörsfilament, produktions-3D-utskrift, 3D-utskriven möbler, industriell 3D-utskrift, FDM FGF LSAM, filamentextrudering, medicinsk 3D-utskrift, skulptur 3D-utskrift, lokal filamentfabrik, QS3Dmaskin",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "hu": {
+    "title": "Ipari 3D nyomtatás: FDM vs FGF vs LSAM — Platform útmutató",
+    "excerpt": "Hogyan válasszunk a zárt FDM, pellet FGF és nagyméretű LSAM rendszerek között légiközlekedési, autóipari, orvosi, bútor- és szobrászati projektekhez.",
+    "keywords": "ipari FDM nyomtató, C6 FDM, C9 FDM, mérnöki filament, termelési 3D nyomtatás, 3D nyomtatott bútor, ipari 3D nyomtatás, FDM FGF LSAM, filament extrudálás, orvosi 3D nyomtatás, szobor 3D nyomtatás, helyi filamentgyár, QS3Dgép",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "vie": {
+    "title": "In 3D Công nghiệp: FDM vs FGF vs LSAM — Hướng dẫn Nền tảng",
+    "excerpt": "Cách chọn giữa các hệ thống FDM kín, FGF hạt và LSAM kích thước lớn cho các dự án hàng không, ô tô, y tế, nội thất và điêu khắc.",
+    "keywords": "máy in FDM công nghiệp, C6 FDM, C9 FDM, sợi nhựa kỹ thuật, in 3D sản xuất, nội thất in 3D, in 3D công nghiệp, FDM FGF LSAM, đùn sợi nhựa, in 3D y tế, in 3D điêu khắc, nhà máy sản xuất sợi nhựa địa phương, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "tr": {
+    "title": "Endüstriyel 3D Baskı: FDM vs FGF vs LSAM — Platform Rehberi",
+    "excerpt": "Havacılık, otomotiv, medikal, mobilya ve heykel projeleri için kapalı FDM, pelet FGF ve büyük format LSAM sistemleri arasında nasıl seçim yapılır.",
+    "keywords": "endüstriyel FDM yazıcı, C6 FDM, C9 FDM, mühendislik filamentleri, üretim 3D baskı, 3D baskılı mobilya, endüstriyel 3D baskı, FDM FGF LSAM, filament ekstrüzyonu, medikal 3D baskı, heykel 3D baskı, yerel filament fabrikası, QS3Dmakine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "ben": {
+    "title": "শিল্প 3ডি প্রিন্টিং: FDM বনাম FGF বনাম LSAM — প্ল্যাটফর্ম গাইড",
+    "excerpt": "বিমানচালনা, অটোমোবাইল, মেডিকেল, আসবাবপত্র, এবং ভাস্কর্য প্রকল্পের জন্য এনক্লোজড FDM, পেলেট FGF, এবং লার্জ-ফরম্যাট LSAM সিস্টেমের মধ্যে কীভাবে নির্বাচন করবেন।",
+    "keywords": "শিল্পকর FDM প্রিন터, C6 FDM, C9 FDM, ইঞ্জিনিয়ারিং ফিলামেন্ট, উৎপাদন 3D প্রিন্টিং, 3D প্রিন্ট করা ফার্নিচার, শিল্প 3D প্রিন্টিং, FDM FGF LSAM, ফিলামেন্ট এক্সট্রুশন, মেডিকেল 3D প্রিন্টিং, ভাস্কর্য 3D প্রিন্ট, স্থানীয় ফিলামেন্ট কারখানা, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "id": {
+    "title": "Percetakan 3D Industri: FDM vs FGF vs LSAM — Panduan Platform",
+    "excerpt": "Cara memilih antara sistem FDM tertutup, FGF pelet, dan LSAM format besar untuk proyek di bidang dirgantara, otomotif, medis, furnitur, dan patung.",
+    "keywords": "printer FDM industri, C6 FDM, C9 FDM, filamen teknik, pencetakan 3D produksi, furnitur cetak 3D, pencetakan 3D industri, FDM FGF LSAM, ekstrusi filamen, pencetakan 3D medis, cetak 3D patung, pabrik filamen lokal, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "km": {
+    "title": "ការបោះពុម្ព 3D ឧស្សាហកម្ម៖ FDM ប្រឆាំង FGF ប្រឆាំង LSAM — មគ្គុទេសក៍វេទិកា",
+    "excerpt": "វិធីជ្រើសរើសរវាងប្រព័ន្ធ FDM បិទទ្វារ, FGF ផ្នែកពុល, និង LSAM ទំហំធំសម្រាប់គម្រោងអាកាសចរណ៍, យានយន្ត, វេជ្ជសាស្ត្រ, សម្បត្តិផ្ទះ, និងរូបសំណាក។",
+    "keywords": "ម៉ាស៊ីនបោះពុម្ព FDM កម្រិតឧស្សាហកម្ម, C6 FDM, C9 FDM, ជ័រវិទ្យាសាស្ត្រវិស្វកម្ម, បោះពុម្ព 3D សំរាប់ផលិតកម្ម, គ្រឿងសង្ហារឹមបោះពុម្ព 3D, បោះពុម្ព 3D កម្រិតឧស្សាហកម្ម, FDM FGF LSAM, ការបញ្ចេញជ័រ, បោះពុម្ព 3D វេជ្ជសាស្ត្រ, បោះពុម្ព 3D បែបចម្លាក់, រោងចក្រជ័រហ្ស៊ី local, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "ms": {
+    "title": "Percetakan 3D Industri: FDM vs FGF vs LSAM — Panduan Platform",
+    "excerpt": "Bagaimana untuk memilih antara sistem FDM tertutup, FGF pelet, dan LSAM format besar untuk projek aeroangkasa, automotif, perubatan, perabot, dan arca.",
+    "keywords": "pencetak FDM industri, C6 FDM, C9 FDM, filamen kejuruteraan, percetakan 3D pengeluaran, perabot cetakan 3D, percetakan 3D industri, FDM FGF LSAM, ekstrusi filamen, percetakan 3D perubatan, cetakan 3D arca, kilang filamen tempatan, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "my": {
+    "title": "စက်မှု 3D ပရင်တင်း: FDM နှင့် FGF နှင့် LSAM — ပလက်ဖောင်းလမ်းညွှန်",
+    "excerpt": "လေကြောင်းလိုင်း၊ ယာဉ်ထုတ်လုပ်မှု၊ ဆေးဘက်ဆိုင်ရာ၊ ဖွဲ့စည်းပုံပစ္စည်းနှင့် ကျောက်ထည်ပန်းချီပညာပရောဂျက်များအတွက် အာရုံစိုက်ထားသော FDM၊ pellet FGF နှင့် အစွမ်းထက် အရွယ်အစား LSAM စနစ်များအတွက် ဘယ်ဟာကိုရွေးချယ်ရမလဲဆိုတာ ဘယ်လိုဆုံးဖြတ်ရမလဲ။",
+    "keywords": "စက်မှု FDM ပရင့်တာ, C6 FDM, C9 FDM, အင်ဂျင်နီယာ ဖီလာမင့်, ထုတ်လုပ်မှု 3D ပရင့်ခြင်း, 3D ပရင့် မိုင်ဖန်းပရီး, စက်မှု 3D ပရင့်ခြင်း, FDM FGF LSAM, ဖီလာမင့် အထုတ်လုပ်မှု, ဆေးဘက်ဆိုင်ရာ 3D ပရင့်ခြင်း, ပန်းတူ 3D ပရင့်, ဒေသဆိုင်ရာ ဖီလာမင့် စက်ရုံ, QS3D machine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  },
+  "uk": {
+    "title": "Промисловий 3D-друк: FDM проти FGF проти LSAM — Керівництво по платформі",
+    "excerpt": "Як обрати між закритими FDM, пелетними FGF та великоформатними LSAM системами для проектів у аерокосмічній, автомобільній, медичній, меблевій та скульптурній сферах.",
+    "keywords": "промисловий FDM-принтер, C6 FDM, C9 FDM, інженерний філамент, виробниче 3D-друкування, 3D-друковані меблі, промислове 3D-друкування, FDM FGF LSAM, екструзія філамента, медичний 3D-друк, 3D-друк скульптури, місцева фабрика філамента, QS3Dmachine",
+    "bodyHtml": "",
+    "bodyTranslated": true
+  }
+}

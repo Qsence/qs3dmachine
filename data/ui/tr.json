@@ -9,25 +9,19 @@
     "contacts": "Kontaklar"
   },
   "categories": {
-    "Cleaning-machine": "Sebze",
-    "Vegetable-slicer": "Sebze kesici",
-    "Meat-cutter": "Et Cuttin Makinesi",
-    "Dryer": "Gıda Kurutma Odası",
-    "Stir-fry-machine": "Karıştırmak-kızartma makinesi",
-    "Slaughtering-equipment": "Kesim ekipmanları"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Tavuk Kesim Ekipmanları",
-    "Small-Capacity-Standalone-Equipment": "Küçük Kapasiteli Bağımsız Ekipmanlar",
-    "Live-Poultry-Conveying-Equipment": "Canlı Kümes Hayvanları Taşıma Ekipmanları",
-    "Scalding---Plucking-Equipment": "haşlama & Yolma Ekipmanları",
-    "Chicken-Feet-By-product-Processing-Equipment": "Tavuk Ayağı-ürün İşleme Ekipmanları",
-    "Cleaning---Pre-cooling-Equipment": "Temizlik & Ön-soğutma Ekipmanları",
-    "-Cutting--Weighing---Packaging-Equipment": "Kesme, Tartma & Paketleme Ekipmanları",
-    "Spare-Parts---Supporting-Equipment": "Yedek Parçalar & Destekleyici Ekipmanlar",
-    "Internal-Organs---By-product-Treatment-Equipment": "İç Organlar & Tarafından-ürün Arıtma Ekipmanları"
-  },
-  "headerCta": "Temasa geçmek",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Bizimle işbirliği!",
     "subtitle": "Sizinle çalışmayı dört gözle bekliyorum",
@@ -58,5 +52,37 @@
     "followUs": "Bizi takip edin",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Endüstriyel FDM, FGF ve LSAM 3D yazıcılar ve malzemeler",
+    "heroSub": "Kapalı üretim platformları · Pelet ve filament · Metre sınıfı gantry ve robot hücreleri",
+    "heroCtaPrimary": "Daha fazla",
+    "heroCtaSecondary": "Spec isteyin",
+    "solutionsBadge": "3D yazıcılar · Malzemeler · Ekstrüzyon hatları",
+    "solutionsTitle": "Endüstriyel eklemeli imalat çözümleri",
+    "panelIndustrial": "Endüstriyel 3D baskı platformları",
+    "panelExtrusion": "3D filament ekstrüzyon hattı",
+    "itemPrintersTitle": "Kapalı FDM / FGF",
+    "itemPrintersDesc": "Üretim, medikal ve mimari için C6–C16 serisi",
+    "itemLargeTitle": "LSAM ve robot hücreleri",
+    "itemLargeDesc": "Kompozit takım için C40 gantry ve çok prosesli robot hatları",
+    "itemMaterialsTitle": "Kafalar ve malzemeler",
+    "itemMaterialsDesc": "P serisi pelet kafaları ve mühendislik malzemeleri",
+    "extrusionDesc": "Anahtar teslim KBL hatları: ekstrüzyon, online çap, sarım.",
+    "applicationsTitle": "Endüstriyel uygulamalar",
+    "app1": "Mobilya ve iç mekan",
+    "app2": "Medikal cihazlar ve anatomik modeller",
+    "app3": "Heykel ve büyük kültürel kurulumlar",
+    "newsTitle": "Haberler ve içgörüler",
+    "resourcesTitle": "Karşılaştır, uygulamalar ve destek",
+    "resourcesDesc": "C6–C40/robot karşılaştırın. Belgeler talep üzerine."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

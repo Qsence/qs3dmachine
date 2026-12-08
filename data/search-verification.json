@@ -1,0 +1,6 @@
+{
+  "google": "",
+  "yandex": "",
+  "bing": "",
+  "_comment": "Paste tokens from Google Search Console / Yandex Webmaster / Bing Webmaster. Rebuild site after filling. Env overrides: GOOGLE_SITE_VERIFICATION, YANDEX_VERIFICATION, BING_MSVALIDATE"
+}

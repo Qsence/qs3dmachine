@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Generate one SEO-optimized news article per day (template-based).
- * Usage: node scripts/generate-daily-article.mjs
+ * Usage: node scripts/generate-daily-article.mjs [--date YYYY-MM-DD]
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -21,8 +21,16 @@ const INDEX_PATH = path.join(ARTICLES_DIR, "index.json");
 const LOG_PATH = path.join(ROOT, "data", "seo-ops-log.jsonl");
 const KEYWORDS_PATH = path.join(ROOT, "data", "seo-keywords.json");
 
-function todayISO() {
+function parseArticleDate() {
+  const idx = process.argv.indexOf("--date");
+  if (idx >= 0 && process.argv[idx + 1]) return process.argv[idx + 1];
   return new Date().toISOString().slice(0, 10);
+}
+
+const ARTICLE_DATE = parseArticleDate();
+
+function todayISO() {
+  return ARTICLE_DATE;
 }
 
 function formatDisplayDate(iso) {
@@ -42,17 +50,27 @@ function slugify(text) {
 function pickTopic() {
   const data = JSON.parse(fs.readFileSync(KEYWORDS_PATH, "utf8"));
   const topics = data.topics || [];
-  const dayIndex = Math.floor(Date.now() / 86400000) % topics.length;
+  const dayIndex =
+    Math.floor(new Date(`${ARTICLE_DATE}T12:00:00Z`).getTime() / 86400000) % topics.length;
   return topics[dayIndex] || topics[0];
+}
+
+function dateFromFilename(filename) {
+  const m = filename.match(/(\d{8})\.html$/);
+  return m ? m[1] : "00000000";
+}
+
+function sortNewsList(list) {
+  return list.sort((a, b) => dateFromFilename(b.filename).localeCompare(dateFromFilename(a.filename)));
 }
 
 async function buildArticle(topic) {
   const keyword = topic.keyword;
   const related = (topic.related || []).slice(0, 4);
-  const title = `${keyword.charAt(0).toUpperCase() + keyword.slice(1)}: Buyer Guide for Commercial Food Processing (2026)`;
+  const title = `${keyword.charAt(0).toUpperCase() + keyword.slice(1)}: Industrial Buyer Guide (2026)`;
   const slug = slugify(keyword) + "-buyer-guide-" + todayISO().replace(/-/g, "");
   const filename = `${slug}.html`;
-  const excerpt = `Planning a ${keyword} project? This guide covers capacity selection, hygiene standards, energy use and ROI for export food processors using QSfoodmach equipment.`;
+  const excerpt = `Planning a ${keyword} investment? This guide covers capacity, process modules, utilities, quality control, and integration with QS3Dmachine industrial 3D printing platforms.`;
   const keywords = articleSeoFromTitle(title, excerpt);
   const coverImg = await generateArticleImage({ keyword, slug, title });
   const coverFullUrl = `${SITE_URL}${coverImg}`;
@@ -61,21 +79,21 @@ async function buildArticle(topic) {
           <figure class="article-hero-image">
             <img src="${coverImg}" width="960" height="540" alt="${esc(title)}" loading="eager" decoding="async" />
           </figure>
-          <p><strong>${esc(keyword)}</strong> remains one of the most searched terms among importers, central kitchens and food factories upgrading their processing lines. The right machine choice affects throughput, labor cost and export compliance.</p>
+          <p><strong>${esc(keyword)}</strong> is a core topic for factories, print farms, and material compounders scaling additive production. Equipment choice affects part cost, uptime, and whether you can certify materials in-house.</p>
 
-          <h2>1. Define your product and daily volume</h2>
-          <p>Start with raw material type, target output (kg/h or pieces/h), and shift pattern. For ${keyword} projects, buyers often compare standalone units vs integrated lines — especially when pairing with <a href="/Vegetable-slicer/index.html">vegetable cutters</a>, <a href="/Dryer/index.html">food dryers</a> or <a href="/Slaughtering-equipment/index.html">poultry processing equipment</a>.</p>
+          <h2>1. Define output and material scope</h2>
+          <p>Start with target throughput (kg/h or build volume), polymers or feedstock grades, and shift pattern. Compare standalone cells vs integrated lines — often paired with <a href="/Industrial-3D-Printers/index.html">industrial 3D printers</a>, <a href="/Filament-Extruder/index.html">filament extrusion</a>, or <a href="/Printing-Materials/index.html">printing materials</a>.</p>
           <ul>
-            <li><strong>Batch vs continuous</strong> — match washing, cutting or drying cycles.</li>
-            <li><strong>Hygiene class</strong> — stainless contact surfaces, drainage, clean-in-place access.</li>
-            <li><strong>Power &amp; utilities</strong> — confirm voltage, gas/steam and exhaust on site.</li>
+            <li><strong>Process window</strong> — temperature, moisture, and diameter or layer requirements.</li>
+            <li><strong>Utilities</strong> — power, chilled water, compressed air, and floor loading.</li>
+            <li><strong>Quality metrics</strong> — gauge repeatability, ovality, or print tolerance needed for your market.</li>
           </ul>
 
           <h2>2. Compare total cost, not sticker price</h2>
-          <p>Include installation, spare parts, energy and downtime. Related topics buyers also research: ${related.map((r) => esc(r)).join(", ")}.</p>
+          <p>Include installation, spare parts, energy, and downtime. Related topics buyers also research: ${related.map((r) => esc(r)).join(", ")}.</p>
 
           <h2>3. Request factory verification before PO</h2>
-          <p>Ask for video trial with your material, reference projects in your region, and clear warranty terms. QSfoodmach supports OEM customization from Foshan with export documentation.</p>
+          <p>Ask for video or on-site trial with your material, regional references, and clear warranty terms. QS3Dmachine supports configuration and export documentation from Foshan.</p>
 
           <div class="hero-cta" style="margin-top:24px">
             <a class="btn btn-primary" href="/contact.html">Get a Quote</a>
@@ -86,7 +104,7 @@ async function buildArticle(topic) {
   const meta = resolveSeoMeta({
     pageKey: "article",
     lang: "en",
-    title: `${title} | QSfoodmach`,
+    title: `${title} | QS3Dmachine`,
     description: excerpt,
     canonicalPath,
     keywords,
@@ -147,20 +165,29 @@ function prependNewsIndex(entry) {
     excerpt: entry.excerpt,
     img: entry.coverImg,
   });
-  fs.writeFileSync(INDEX_PATH, JSON.stringify(list, null, 2), "utf8");
+  fs.writeFileSync(INDEX_PATH, JSON.stringify(sortNewsList(list), null, 2), "utf8");
 
   const newsEnPath = path.join(ROOT, "data", "news-en.json");
   let newsItems = [];
   if (fs.existsSync(newsEnPath)) {
     newsItems = JSON.parse(fs.readFileSync(newsEnPath, "utf8"));
   }
-  newsItems.unshift({
-    date: formatDisplayDate(todayISO()),
-    href,
-    title: entry.title,
-    excerpt: entry.excerpt,
-    img: entry.coverImg,
-  });
+  const hrefFromFilename = (filename) => `/articles/${filename}`;
+  if (!newsItems.some((item) => item.href === href)) {
+    newsItems.unshift({
+      date: formatDisplayDate(todayISO()),
+      href,
+      title: entry.title,
+      excerpt: entry.excerpt,
+      img: entry.coverImg,
+    });
+  }
+  newsItems = sortNewsList(
+    newsItems.map((item) => ({
+      ...item,
+      filename: item.href?.split("/").pop() || "",
+    }))
+  ).map(({ filename, ...item }) => item);
   fs.writeFileSync(newsEnPath, JSON.stringify(newsItems, null, 2), "utf8");
   return true;
 }
@@ -169,7 +196,7 @@ function appendLog(entry) {
   fs.mkdirSync(path.dirname(LOG_PATH), { recursive: true });
   fs.appendFileSync(
     LOG_PATH,
-    JSON.stringify({ at: new Date().toISOString(), action: "daily_article", ...entry }) + "\n",
+    JSON.stringify({ at: `${ARTICLE_DATE}T12:00:00.000Z`, action: "daily_article", ...entry }) + "\n",
     "utf8"
   );
 }

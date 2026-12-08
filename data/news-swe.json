@@ -1,86 +1,282 @@
 [
   {
-    "date": "26 Mar, 2026",
-    "href": "/articles/Same-Product-2X-Profit-Sun-Drying-vs-Machine-Drying-in-2026_6141.html",
-    "title": "Samma produkt, 2X vinst: soltorkning vs maskintorkning 2026",
-    "excerpt": "Upptäck de viktigaste skillnaderna mellan soltorkning och maskintorkning 2026. Lär dig hur modern mattorkningsteknik kan förbättra produktkvaliteten, säkerställa konsistens och hjälpa dig att uppnå högre vinster med samma råvaror.",
-    "img": "/upload/images/company/6105/baseset/2026/03/26/1774489162102853.webp"
+    "date": "07 Dec, 2026",
+    "href": "/lang_swe/articles/enclosed-chamber-door-seal-gasket-deep-dive-20261207.html",
+    "title": "Djupdykning i kammardörrens tätning: Packningar, läckvägar och över natten hållning av inställt värde",
+    "excerpt": "Varför instängda C-serie-skrivare förlorar kammartemperaturinställningen över natten — dörrpackningskompression, glasläckvägar, låskraft och en underhållschecklista som skyddar PC/ABS-kampanjer.",
+    "img": "/assets/articles/generated/enclosed-chamber-door-seal-gasket-deep-dive-20261207.webp"
   },
   {
-    "date": "24 Mar, 2026",
-    "href": "/articles/How-to-Avoid-Overpaying-for-a-Food-Dryer-7-Costly-Mistakes-Buyers-Make_6113.html",
-    "title": "Hur man undviker att betala för mycket för en mattork: 7 kostsamma misstag som köpare gör",
-    "excerpt": "Undvik att betala för mycket för en mattork genom att förstå de vanligaste misstagen köpare gör. Den här guiden visar hur du väljer rätt torkmaskin baserat på kapacitet, energiförbrukning, luftflödesdesign och ROI – vilket hjälper dig att göra en smartare investering och maximera din vinst.",
-    "img": "/upload/images/company/6105/baseset/2026/03/24/1774315257974524.webp"
+    "date": "06 Dec, 2026",
+    "href": "/lang_swe/articles/lsam-vacuum-table-fixture-deep-dive-20261206.html",
+    "title": "LSAM Vakuumbord och Fixtur Djupdykning: Håll-ner, Värmesåldning och Verktygsfrigöring",
+    "excerpt": "Fixturing stora LSAM-utskrifter — vakuumbord vs mekaniska klämmor, värmegenomsotningseffekter på fastsättning och släppstrategier som skyddar nästan färdiga verktygsytor.",
+    "img": "/assets/articles/generated/lsam-vacuum-table-fixture-deep-dive-20261206.webp"
   },
   {
-    "date": "20 Mar, 2026",
-    "href": "/articles/Complete-Drying-Solution-for-Tomatoes-Apricots-From-Fresh-Processing-to-Packaging-Step-by-Step-Guide_6096.html",
-    "title": "Komplett torkningslösning för tomater & Aprikoser: Från färsk bearbetning till förpackning (Steg-av-Stegguide)",
-    "excerpt": "Starta en lönsam affär med torkade tomater och aprikoser med rätt torklösning. Utforska steg-av-stegbearbetning, utrustningsrekommendationer och kostnad-spartips för kommersiell framgång.",
-    "img": "/upload/images/company/6105/baseset/2026/03/20/1773994064616547.webp"
+    "date": "05 Dec, 2026",
+    "href": "/lang_swe/articles/kbl-cooling-bath-ovality-cascade-deep-dive-20261205.html",
+    "title": "KBL Kylbadskaskad Djupdykning: Varm/Kalla Tankar, Ovalitet & Mätkrets Timing",
+    "excerpt": "Hur heta-sedan-kalla badkaskader på filamentlinjer låser ovalitet — tanktemperaturer, banlängd till lasermätaren och dragavsynkronisering som håller 1,75 mm rund under TPU och PA-CF.",
+    "img": "/assets/articles/generated/kbl-cooling-bath-ovality-cascade-deep-dive-20261205.webp"
   },
   {
-    "date": "18 Mar, 2026",
-    "href": "/articles/Maximize-Profit-and-Quality-The-Ultimate-Guide-to-Choosing-the-Perfect-Commercial-Food-Dryer_6075.html",
-    "title": "Maximera vinst och kvalitet: Den ultimata guiden för att välja den perfekta kommersiella mattorken",
-    "excerpt": "Att välja rätt kommersiell mattork är avgörande för att förbättra produktkvaliteten och maximera vinsten. Den här guiden hjälper dig att förstånyckelfaktorer som uppvärmningsmetoder, luftflöde, energieffektivitet och kapacitet, så att du kan välja den bästa torklösningen för ditt företag och uppnå konsekvent, hög-värdera resultat.",
-    "img": "/upload/images/company/6105/baseset/2026/03/18/1773798120666335.webp"
+    "date": "04 Dec, 2026",
+    "href": "/lang_swe/articles/cf-gf-nozzle-wear-pellet-head-deep-dive-20261204.html",
+    "title": "CF/GF Munstyckeslitage Djupdykning: Härdade Spitzen, Diametersvankning & Reservdelar för Huvud",
+    "excerpt": "Hur kol- och glasfyllda pellets sliter på FGF/LSAM-tips — när diametrarna börjar variera i pärlbredd, vilka reservdelskit som bör finnas i lager, och SAT-kontroller före en produktionskampanj.",
+    "img": "/assets/articles/generated/cf-gf-nozzle-wear-pellet-head-deep-dive-20261204.webp"
   },
   {
-    "date": "13 Mar, 2026",
-    "href": "/articles/How-to-Choose-the-Right-Temperature-for-Drying-Different-Foods_6047.html",
-    "title": "Hur man väljer rätt temperatur för att torka olika livsmedel",
-    "excerpt": "Upptäck den optimala torktemperaturen för olika livsmedel. Förbättra produktkvaliteten, minska energikostnaderna och optimera din kommersiella livsmedelstorkningsprocess.",
-    "img": "/upload/images/company/6105/baseset/2026/03/13/1773366476933430.webp"
+    "date": "03 Dec, 2026",
+    "href": "/lang_swe/articles/c12-c16-servo-motion-path-deep-dive-20261203.html",
+    "title": "C12/C16 Servo Motion Djupdykning: Vägens Mjukhet, Kurvtagning & FGF Perlebredd",
+    "excerpt": "Varför full-servo C12/C16-plattformar fortfarande behöver schaktning — ryckgränser, kurvhastighet vs däckbredd, och accepterade utskrifter som skiljer rörelsefel från smältfel.",
+    "img": "/assets/articles/generated/c12-c16-servo-motion-path-deep-dive-20261203.webp"
   },
   {
-    "date": "10 Mar, 2026",
-    "href": "/articles/Best-Foods-to-Dry-for-Profit-12-High-Margin-Products-for-Commercial-Food-Dryers_6017.html",
-    "title": "Bästa livsmedel att torka för vinst: 12 hög-Marginalprodukter för kommersiella livsmedelstorkar",
-    "excerpt": "Upptäck de 12 mest lönsamma livsmedel att torka med en kommersiell mattork. Lär dig hur frukt, örter, skaldjur och kryddor kan öka värdet och skapa lönsamma livsmedelsförädlingsföretag.",
-    "img": "/upload/images/company/6105/baseset/2026/03/10/1773124491536796.webp"
+    "date": "02 Dec, 2026",
+    "href": "/lang_swe/articles/fgf-compressor-free-suction-path-deep-dive-20261202.html",
+    "title": "FGF Kompressorfri Sugdjupdykning: Slangväg, Filterlock & Svältningsmärken",
+    "excerpt": "Hur kompressor-fri pelletssugning på slutna FGF-plattformar faktiskt förflyttar material — slangens innerdiameter, filterlock, torkarkoppling och de svältningssignaturer som ser ut som underextrudering i skivare.",
+    "img": "/assets/articles/generated/fgf-compressor-free-suction-path-deep-dive-20261202.webp"
   },
   {
-    "date": "05 Mar, 2026",
-    "href": "/articles/How-Much-Does-a-Commercial-Food-Dryer-Cost-in-2026-Complete-Buyer-Guide_5990.html",
-    "title": "Hur mycket kostar en kommersiell mattork 2026? (Komplett köpguide)",
-    "excerpt": "Upptäck hur mycket en kommersiell mattork kostar 2026. Jämför prisklasser, elanvändning och ROI för att välja rätt torkmaskin för ditt företag.",
-    "img": "/upload/images/company/6105/baseset/2026/03/05/1772692678353976.webp"
+    "date": "01 Dec, 2026",
+    "href": "/lang_swe/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html",
+    "title": "Filamenttork Djupdykning: Daggpunk, Trattens Uppehållstid & PA/PC Bubbel Förebyggande",
+    "excerpt": "Enhetsnivåvägledning för avfuktande torktumlare på 1,75 mm-linjer — daggpunktsmål, trattformens volym vs kg/h, regenereringstrappor och hur vått gods blir bubblor som lasermätaren inte kan åtgärda.",
+    "img": "/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp"
   },
   {
-    "date": "03 Feb, 2026",
-    "href": "/articles/How-to-Start-a-Profitable-Dried-Fruit-Business-with-a-Commercial-Food-Dryer_5884.html",
-    "title": "Hur man startar ett lönsamt företag med torkad frukt med en kommersiell mattork",
-    "excerpt": "Starta ett lönsamt företag med torkad frukt med en kommersiell mattork. Lär dig bearbetningsstegen, de bästa frukterna att välja på, marknadsmöjligheter och hur lågt-temperaturtorkning ökar produktvärdet, hållbarheten och exportpotentialen.",
-    "img": "/upload/images/company/6105/baseset/2026/02/03/1770113081668779.webp"
+    "date": "30 Nov, 2026",
+    "href": "/lang_swe/articles/c40-gantry-stiffness-vibration-deep-dive-20261130.html",
+    "title": "C40 Portalstyvhet Djupdykning: Rälbelastning, Perleffekt & Vibrationsvägar",
+    "excerpt": "En utrustningsgenomgång av C40 LSAM-portaler — hur rälsförspänning, huvudmassa och golvmontering visar sig som pärlrandighet, och vad man ska mäta innan man skyller på skivarflödet.",
+    "img": "/assets/articles/generated/c40-gantry-stiffness-vibration-deep-dive-20261130.webp"
   },
   {
-    "date": "30 Jan, 2026",
-    "href": "/articles/Food-Drying-ROI-How-to-Calculate-Payback-Time-Before-Investing-in-a-Commercial-Dryer_5845.html",
-    "title": "Mattorkning ROI: Hur man beräknar återbetalningstid innan du investerar i en kommersiell torktumlare",
-    "excerpt": "Lär dig hur du beräknar ROI och återbetalningstid innan du investerar i en kommersiell mattork. Upptäcknyckelfaktorerna som påverkar vinst, energikostnad och produktvärde för att fatta ett smart investeringsbeslut för torkutrustning.",
-    "img": "/upload/images/company/6105/baseset/2026/01/30/1769738215777710.webp"
+    "date": "29 Nov, 2026",
+    "href": "/lang_swe/articles/p45-p55-melt-zone-lsam-deep-dive-20261129.html",
+    "title": "P45/P55 Smältzon Djupdykning: Värmestadier, Baktryck & LSAM Perlstabilitet",
+    "excerpt": "Hur höggenomströmnings P45/P55 pelletshuvuden stegar smältzoner för C40 LSAM — zoninställningar, skärm-/baktrycksbeteende och risker för pärlkollaps på långa kompositverktygsbanor.",
+    "img": "/assets/articles/generated/p45-p55-melt-zone-lsam-deep-dive-20261129.webp"
   },
   {
-    "date": "27 Jan, 2026",
-    "href": "/articles/Food-Safety-in-Drying-How-to-Prevent-Contamination-in-Commercial-Food-Dryers_5802.html",
-    "title": "Livsmedelssäkerhet vid torkning: Hur man förhindrar kontaminering i kommersiella mattorkar",
-    "excerpt": "Lär dig hur du förhindrar kontaminering vid kommersiell torkning av livsmedel. Upptäck viktiga livsmedelssäkerhetsrisker, designfunktioner för hygieniska torktumlare och hur moderna torksystem stödjer säker, hög-kvalitetsproduktion.",
-    "img": "/upload/images/company/6105/baseset/2026/01/27/1769482447468251.webp"
+    "date": "28 Nov, 2026",
+    "href": "/lang_swe/articles/c6-c9-bed-adhesion-plate-stack-deep-dive-20261128.html",
+    "title": "C6/C9 Sängadhesion Djupdykning: Plattstack, Första skikts kraft & PC/ABS Frigöring",
+    "excerpt": "Utrustningsnivåanteckningar om C6/C9-byggplattor — aluminiumstack, ytfiler, första lagrets Z-kraft, och hur verkstäder får PC/ABS att sitta fast genom kammarens blötläggning och sedan släppa rent.",
+    "img": "/assets/articles/generated/c6-c9-bed-adhesion-plate-stack-deep-dive-20261128.webp"
   },
   {
-    "date": "21 Jan, 2026",
-    "href": "/articles/Hidden-Energy-Costs-in-Food-Drying-and-How-to-Reduce-Them-by-30_5711.html",
-    "title": "Dolda energikostnader vid torkning av mat – och hur man kan minska dem med 30%",
-    "excerpt": "Dolda energikostnader ökar tyst kostnaderna för mattorkning. Lär dig var energi slösas bort i mattorkningssystem och hur du kan minska elförbrukningen med upp till 30% med smartare torkteknik och systemdesign.",
-    "img": "/upload/images/company/6105/baseset/2026/01/21/1768976305829860.webp"
+    "date": "27 Nov, 2026",
+    "href": "/lang_swe/articles/kbl-screw-barrel-melt-filtration-deep-dive-20261127.html",
+    "title": "Fördjupning i KBL:s filamentlinje: Skruv-/cylindergeometri, silpaket och synkronisering av smältpump för 1,75 mm",
+    "excerpt": "En forskningsnot på enhetsnivå om högprecisionsfilamentlinjer på 1,75 mm – L/D- och skruvdesign för PA/PC/TPU, strategier för silbyten, smältpump jämfört med avdragssynkronisering och val av munstyckesöppning som håller ±0,02 mm.",
+    "img": "/assets/articles/generated/kbl-screw-barrel-melt-filtration-deep-dive-20261127.webp"
   },
   {
-    "date": "19 Jan, 2026",
-    "href": "/articles/How-Moisture-Content-Determines-Drying-Time-Energy-Cost-and-Final-Quality_5688.html",
-    "title": "Hur fukthalt bestämmer torktid, energikostnad och slutkvalitet?",
-    "excerpt": "Fukthalten är den dolda faktorn bakom torktid, energikostnad och slutproduktens kvalitet. Lär dig hur kommersiella matberedare uppnår konsekventa torkningsresultat genom fukt-baserad processkontroll.",
-    "img": "/upload/images/company/6105/baseset/2026/01/19/1768792295598683.webp"
+    "date": "26 Nov, 2026",
+    "href": "/lang_swe/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html",
+    "title": "Robot Pellet Head Djupdykning: Flänsmassa, Slangstyvhet, TCP och Långpärlebanesplanering",
+    "excerpt": "Utrustningsnivåanteckningar för robotadditivceller — hur P18–P36 pelletshuvudets massa, matarslangens styvhet och TCP-kalibrering samverkar med långa FGF-kulor, undvikande av singulariteter och accepterande tester på verkstadsgolvet.",
+    "img": "/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp"
+  },
+  {
+    "date": "25 Nov, 2026",
+    "href": "/lang_swe/articles/c12-c16-chamber-thermal-control-deep-dive-20261125.html",
+    "title": "C12/C16 Kammartermal djupdykning: Värmezoner, stratifiering och deformationkontroll för PC/ABS",
+    "excerpt": "En utrustningsnivågenomgång av den slutna C12- och C16-termiska arkitekturen — luft kontra bädd delta-T, värmarplacering, dörrtätningar, MAX-höjd termisk massa, och hur verkstäder stabiliserar PC, ABS och ASA på meter-klass FGF/FDM-plattformar.",
+    "img": "/assets/articles/generated/c12-c16-chamber-thermal-control-deep-dive-20261125.webp"
+  },
+  {
+    "date": "24 Nov, 2026",
+    "href": "/lang_swe/articles/shared-utilities-filament-fgf-shop-20261124.html",
+    "title": "Delade verktyg för en filamentbutik + FGF-utskriftsgolv: Tork, Kylare, Torn och Luft",
+    "excerpt": "Hur man dimensionerar en enda verktygsstam för filamentextrusion och pellet-FGF-utskrift — avfuktande torktumlare, kylare, kylsystem och kompressorer — utan att köpa anläggningsutrustning dubbelt.",
+    "img": "/assets/articles/generated/shared-utilities-filament-fgf-shop-20261124.webp"
+  },
+  {
+    "date": "23 Nov, 2026",
+    "href": "/lang_swe/articles/filament-line-qc-acceptance-20261123.html",
+    "title": "Filamentlinje QC & SAT-godkännande: Uppnår 1,75 mm ±0,02 mm på ingenjörsspolar",
+    "excerpt": "En köpare- och fabrikschecklista för högprecisionslinjer med 1,75 mm filament — lasermätare med slutet styrsystem, ovalitet, 8-timmars SAT-körningar, PA-CF provpartier och vakuumpackning innan du skriver under driftsättningsbladet.",
+    "img": "/assets/articles/generated/filament-line-qc-acceptance-20261123.webp"
+  },
+  {
+    "date": "22 Nov, 2026",
+    "href": "/lang_swe/articles/filament-factory-compounding-phase2-20261122.html",
+    "title": "Filamentfabrik Fas 2: När man ska lägga till tvålskruvsblandning och pelletisering för CF/GF-kvaliteter",
+    "excerpt": "När dina 1,75 mm-extruderingslinjer är stabila, lägg till en dubbelskruvskomponentcell för PA-CF, GF-fyllningar och inneslutna pellets — skruvslitpaket, sidomatning, vakuumventilering och hur den passar med QS-filamentlinjer.",
+    "img": "/assets/articles/generated/filament-factory-compounding-phase2-20261122.webp"
+  },
+  {
+    "date": "20 Nov, 2026",
+    "href": "/lang_swe/articles/c40-lsam-tooling-roi-guide-20261120.html",
+    "title": "C40 LSAM-verktyg ROI: När meterstor pelletsutskrift slår CNC-blankbearbetning",
+    "excerpt": "En praktisk ROI-ram för kompositverktyg och stora polymerformar — deponeringshastighet, materialkostnad, near-net-form vs full CNC, och när en C40 LSAM-portal med P36/P45/P55-huvuden betalar sig.",
+    "img": "/assets/articles/generated/c40-lsam-tooling-roi-guide-20261120.webp"
+  },
+  {
+    "date": "21 Nov, 2026",
+    "href": "/lang_swe/articles/filament-consumable-factory-equipment-20261121.html",
+    "title": "Bygg en 3D-filamentförbrukningsfabrik: Utrustningslista för extrusionsverkstad (utan pelletering)",
+    "excerpt": "En praktisk utrustningskarta för en 1,75 mm ingenjörsfilamentanläggning — högprecisions extruderingslinjer, avfuktningstorkar, krossar, kyltower, luftkompressorer och vakuumförpackning — baserad på industriell RFQ-praktik. Blandning/pelletisering kan läggas till senare.",
+    "img": "/assets/articles/generated/filament-consumable-factory-equipment-20261121.webp"
+  },
+  {
+    "date": "19 Nov, 2026",
+    "href": "/lang_swe/articles/enclosed-fdm-furniture-batch-guide-20261119.html",
+    "title": "Bifogat FDM för korta serier av möbler: Batchrecept, kammarkontroll och när man ska tillsätta FGF",
+    "excerpt": "Hur interiörstudios och möbelvarumärken kör små serier på slutna industriella FDM — kammarinställningar för ABS/ASA, nischning för säten och fästen, och triggpunkter för att lägga till pellet FGF för skrymmande skal.",
+    "img": "/assets/articles/generated/enclosed-fdm-furniture-batch-guide-20261119.webp"
+  },
+  {
+    "date": "18 Nov, 2026",
+    "href": "/lang_swe/articles/china-industrial-3d-printer-import-checklist-20261118.html",
+    "title": "Importera en industriell 3D-skrivare från Kina: Köparens checklista för FDM, FGF och LSAM",
+    "excerpt": "En praktisk checklista för exportköpare — fabriksacceptans, packning, spänning, dokumentation, installationsverktyg och planering av reservdelar vid inköp av inneslutna FDM/FGF- eller LSAM-plattformar från en fabrikskälla i Foshan.",
+    "img": "/assets/articles/generated/china-industrial-3d-printer-import-checklist-20261118.webp"
+  },
+  {
+    "date": "17 Nov, 2026",
+    "href": "/lang_swe/articles/pellet-print-head-selection-guide-20261117.html",
+    "title": "Val av pelletutskriftshuvud: P18/P20, P26/P36 & P45/P55 för FGF, Robot och LSAM",
+    "excerpt": "Matcha QS-pelletekstruderklass till din cell — kompakt C6/C9 FGF, mellanstor robottillsats eller högkapacitets C40 LSAM — med en praktisk checklista för kg/h, värmezoner och materialfönster.",
+    "img": "/assets/articles/generated/pellet-print-head-selection-guide-20261117.webp"
+  },
+  {
+    "date": "15 Nov, 2026",
+    "href": "/lang_swe/articles/hybrid-fdm-fgf-production-cell-20261115.html",
+    "title": "Hybrid FDM + FGF-produktionsceller: Kördetalj och bulkpolymer på en och samma verkstadsgolv",
+    "excerpt": "Hur fabriker kombinerar innesluten filament-FDM för precision med pellet-FGF för stora fyllningar — delad torkning, kompressorfria automatmatare och en layout som ökar genomströmningen utan att dubblera verktygen.",
+    "img": "/assets/articles/generated/hybrid-fdm-fgf-production-cell-20261115.webp"
+  },
+  {
+    "date": "16 Nov, 2026",
+    "href": "/lang_swe/articles/fgf-pellet-material-line-market-20261116.html",
+    "title": "FGF-pelletmaterialproduktionslinjer: Hur råmaterial tillverkas och vart marknaden är på väg",
+    "excerpt": "Från blandning och pelletering till torkning och kvalitetskontroll — hur industriellt pelleterat råmaterial för FGF-skrivare produceras, vem som bygger interna produktionslinjer, och en marknadsöversikt för 2026 över efterfrågan, marginaler och regionala köpare.",
+    "img": "/assets/articles/generated/fgf-pellet-material-line-market-20261116.webp"
+  },
+  {
+    "date": "14 Nov, 2026",
+    "href": "/lang_swe/articles/choose-c6-c9-c12-c16-series-guide-20261114.html",
+    "title": "Hur man väljer C6, C9, C12 eller C16: Guide till den inneslutna industriella 3D-skrivarserien",
+    "excerpt": "En tydlig serieväljare för QS inneslutna FDM/FGF-plattformar — byggklass, medicinska ortoser, möbler, inventarier och när man ska gå över till C40 LSAM eller robotceller.",
+    "img": "/assets/articles/generated/choose-c6-c9-c12-c16-series-guide-20261114.webp"
+  },
+  {
+    "date": "13 Nov, 2026",
+    "href": "/lang_swe/articles/product-handboard-prototype-industrial-fdm-20261113.html",
+    "title": "Produkt Hand Boards på Industriell FDM: Snabbare Utseende & Monteringsprototyper",
+    "excerpt": "Hur industriell slutna FDM (och selektiv FGF) förkortar handbordscykler för höljen, konsumentprodukter och förpackningsformer — utan att vänta på mjuka verktyg.",
+    "img": "/assets/articles/generated/product-handboard-prototype-industrial-fdm-20261113.webp"
+  },
+  {
+    "date": "12 Nov, 2026",
+    "href": "/lang_swe/articles/shop-floor-jigs-fixtures-fgf-guide-20261112.html",
+    "title": "Butiksgolvstycken och fixturer på industriella 3D-skrivare: När FGF slår bearbetad plast",
+    "excerpt": "En praktisk guide för produktionsingenjörer — nest-fixturer, borrguider och mjuka käftar på inneslutna FDM kontra pellet-FGF, plus hur C6–C12-celler betalar tillbaka på linjen.",
+    "img": "/assets/articles/generated/shop-floor-jigs-fixtures-fgf-guide-20261112.webp"
+  },
+  {
+    "date": "11 Nov, 2026",
+    "href": "/lang_swe/articles/industrial-3d-printer-application-scenarios-20261111.html",
+    "title": "Industriella 3D-skrivarapplikationer: Medicinska ortoser, heminredning, prototyper, fixturer och produktmodeller",
+    "excerpt": "Fem applikationsscenarier med hög avkastning för slutna FDM- och pellet-FGF-plattformar — ortoser, möbler/inredningsdesign, produktprototyper, verkstadsgjutar och presentationsmodeller — samt hur man väljer C6–C16, robot eller LSAM.",
+    "img": "/assets/articles/generated/industrial-3d-printer-application-scenarios-20261111.webp"
+  },
+  {
+    "date": "10 Nov, 2026",
+    "href": "/lang_swe/articles/local-filament-factory-profit-playbook-20261110.html",
+    "title": "Bygg en lokal 3D-filamentfabrik och sälj i närheten: Hur regional produktion förvandlar pellets till vinst",
+    "excerpt": "En vinst-först-handbok för distributörer, tryckfarmar och regionala varumärken — installera en KBL-klass extrusionlinje, tillverka PLA/ABS/PETG lokalt, underbjud importerade spolar på frakt och behåll marginalen på din egen marknad.",
+    "img": "/assets/articles/generated/local-filament-factory-profit-playbook-20261110.webp"
+  },
+  {
+    "date": "09 Nov, 2026",
+    "href": "/lang_swe/articles/pellet-drying-auto-feed-medical-brace-20261109.html",
+    "title": "Pelletttorkning och automatisk matning för medicinska ortoser: Hur slutna FGF-verkstäder håller sig stabila utan verkstadsluft",
+    "excerpt": "En praktisk checklista för ortos- och skenverkstäder som använder plastpellet-FGF — torkstorlek, fuktkontroll, kompressorfri automatisk sugning, och när slutna celler slår filamentendast-flottor.",
+    "img": "/assets/articles/generated/pellet-drying-auto-feed-medical-brace-20261109.webp"
+  },
+  {
+    "date": "06 Nov, 2026",
+    "href": "/lang_swe/articles/industrial-pellet-3d-printer-source-factory-20261106.html",
+    "title": "Källfabrik för industriella pellet 3D-skrivare: Automatisk matning utan luftkompressor, medicinsk-ortopedisk precision",
+    "excerpt": "Inuti QS3Dmachines verkstad i Foshan — varför vi bygger industriella plastpellets (FGF) skrivare som en källfabrik, hur automatisk sug fungerar utan en luftkompressor, och varför plattformarna passar medicinska ortoser och produktion med högt värde för pengarna.",
+    "img": "/assets/articles/generated/industrial-pellet-3d-printer-source-factory-20261106.webp"
+  },
+  {
+    "date": "05 Nov, 2026",
+    "href": "/lang_swe/articles/enclosed-chamber-high-temp-fdm-guide-20261105.html",
+    "title": "Innesluten kammartemperatur för industriell FDM: ABS, ASA, PC, PEI och när 200°C är viktigt",
+    "excerpt": "Hur aktivt uppvärmda kammare påverkar skevning, lager-till-lager-styrka och materialval på slutna industriella FDM — och när C6-HT-klassade plattformar motiverar en uppgradering till hög temperatur.",
+    "img": "/assets/articles/generated/enclosed-chamber-high-temp-fdm-guide-20261105.webp"
+  },
+  {
+    "date": "04 Nov, 2026",
+    "href": "/lang_swe/articles/robot-additive-cell-buyer-guide-20261104.html",
+    "title": "Robottilläggstillverkningsceller: När man ska välja multi-axel över Gantry LSAM",
+    "excerpt": "En köparchecklista för hybrida robotceller — räckvidd, ändeffektorer, FGF-pelletshuvuden, och när en 6-axlig cell slår en fast C40-portal för verktyg och stora polymerdelar.",
+    "img": "/assets/articles/generated/robot-additive-cell-buyer-guide-20261104.webp"
+  },
+  {
+    "date": "03 Nov, 2026",
+    "href": "/lang_swe/articles/fgf-pellet-production-guide-20261103.html",
+    "title": "FGF-pellet 3D-utskrift för produktion: Kostnad, genomströmning och när det slår filament",
+    "excerpt": "Hur pellet-FGF-plattformar minskar materialkostnader och ökar genomströmningen för möbelstora delar, verktyg och kortserietillverkning – jämfört med slutna FDM-filamentsystem.",
+    "img": "/assets/articles/generated/fgf-pellet-production-guide-20261103.webp"
+  },
+  {
+    "date": "02 Nov, 2026",
+    "href": "/lang_swe/articles/3d-printed-sculpture-lsam-guide-20261102.html",
+    "title": "3D-tryckt skulptur och kulturella installationer: När man ska använda FGF, robotceller eller C40 LSAM",
+    "excerpt": "En köparguide för konstnärer, gjuterier och kulturprojekt — modeller på slutna FDM, stora polymerskulpturer på FGF/LSAM och hybrida robotceller för ytor färdiga för efterbehandling.",
+    "img": "/assets/articles/generated/3d-printed-sculpture-lsam-guide-20261102.webp"
+  },
+  {
+    "date": "01 Nov, 2026",
+    "href": "/lang_swe/articles/3d-printed-furniture-buyer-guide-20261102.html",
+    "title": "3D-printad möbeltillverkning: Välja FDM, FGF eller LSAM för sittplatser och interiörer",
+    "excerpt": "En praktisk guide för möbelmärken och inredningsstudior — när sluten FDM räcker, när pellet FGF sänker kostnaden, och när C40 LSAM eller robotceller möjliggör möbler och inredning i meterskala.",
+    "img": "/assets/articles/generated/3d-printed-furniture-buyer-guide-20261102.webp"
+  },
+  {
+    "date": "01 Nov, 2026",
+    "href": "/lang_swe/articles/medical-device-3d-printing-guide-20261101.html",
+    "title": "Medicinsk utrustning och anatomisk modell 3D-utskrift: Innesluten FDM-installationsguide",
+    "excerpt": "Hur kliniker, enhetsutvecklare och träningslaboratorier anger innesluten industriell FDM för anatomiska modeller, jiggar och anpassade gränssnitt — med anteckningar om material, kammarkontroll och spårbara filamentpartier.",
+    "img": "/assets/articles/generated/medical-device-3d-printing-guide-20261101.webp"
+  },
+  {
+    "date": "30 Oct, 2026",
+    "href": "/lang_swe/articles/industrial-3d-furniture-medical-sculpture-20261030.html",
+    "title": "Industriell 3D-utskrift för möbler, medicinska enheter och stora skulpturer: Guide för val av plattform",
+    "excerpt": "Hur slutna FDM-, pellet-FGF- och LSAM-gantrysystem stöder möbeltillverkare, utvecklare av medicinska enheter och skulpturstudior — från skräddarsydda sittmöbler till anatomiska modeller och konst i meterskala.",
+    "img": "/assets/articles/generated/industrial-3d-furniture-medical-sculpture-20261030.webp"
+  },
+  {
+    "date": "29 Oct, 2026",
+    "href": "/lang_swe/articles/local-filament-factory-extrusion-line-20261029.html",
+    "title": "Hur man bygger en lokal 3D-filamentfabrik med en KBL-extruderingslinje",
+    "excerpt": "En praktisk vägkarta för distributörer, tryckfarmar och regionala varumärken för att sätta upp produktion av PLA/ABS/PETG-filament på plats — utrustningslayout, verktyg, kvalitetskontroll och steg för att gå till marknaden.",
+    "img": "/assets/articles/generated/local-filament-factory-extrusion-line-20261029.webp"
+  },
+  {
+    "date": "21 Oct, 2026",
+    "href": "/lang_swe/articles/filament-extrusion-line-kbl-buyer-guide-20261021.html",
+    "title": "3D-filamentextruderingslinje (KBL45/28): Köparguide för produktionsskala PLA, ABS och tekniska material",
+    "excerpt": "Planerar du en 3D-utskrift filamentfabrik? Denna guide förklarar KBL45/28 linjemoduler, 20–30 kg/h kapacitet, diametarkontroll, material, verktyg och hur linjen kan paras med industriella FDM-skrivare.",
+    "img": "/assets/articles/generated/filament-extrusion-line-kbl-buyer-guide-20261021.webp"
+  },
+  {
+    "date": "13 Oct, 2026",
+    "href": "/lang_swe/articles/industrial-3d-printing-overview.html",
+    "title": "Industriell 3D-utskrift: FDM vs FGF vs LSAM — Plattformsguide",
+    "excerpt": "Hur man väljer mellan slutna FDM-, pellet-FGF- och storformat LSAM-system för projekt inom flyg-, bil-, medicin-, möbel- och skulpturområdet.",
+    "img": "/assets/product-visuals/home-banner.jpg"
   }
 ]

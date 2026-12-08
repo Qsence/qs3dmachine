@@ -9,25 +9,19 @@
     "contacts": "Liên hệ"
   },
   "categories": {
-    "Cleaning-machine": "Máy giặt rau",
-    "Vegetable-slicer": "Máy cắt rau",
-    "Meat-cutter": "Máy cuttin thịt",
-    "Dryer": "Buồng sấy thực phẩm",
-    "Stir-fry-machine": "Khuấy-Máy chiên",
-    "Slaughtering-equipment": "Thiết bị giết mổ"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Thiết bị giết mổ gà",
-    "Small-Capacity-Standalone-Equipment": "Thiết bị độc lập công suấtnhỏ",
-    "Live-Poultry-Conveying-Equipment": "Thiết bị vận chuyển gia cầm sống",
-    "Scalding---Plucking-Equipment": "bỏng & Thiết bịnhổ lông",
-    "Chicken-Feet-By-product-Processing-Equipment": "Chân gà bởi-thiết bị chế biến sản phẩm",
-    "Cleaning---Pre-cooling-Equipment": "Vệ sinh & trước-thiết bị làm mát",
-    "-Cutting--Weighing---Packaging-Equipment": "Vágás, súlymérés & Csomagoló berendezések",
-    "Spare-Parts---Supporting-Equipment": "Phụ tùng thay thế & Thiết bị hỗ trợ",
-    "Internal-Organs---By-product-Treatment-Equipment": "Internal Organs & Bởi-product Treatment Equipment"
-  },
-  "headerCta": "Hãy liên lạc",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Hợp tác với chúng tôi!",
     "subtitle": "Mong được làm việc với bạn",
@@ -58,5 +52,37 @@
     "followUs": "Theo chúng tôi",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Máy in 3D công nghiệp FDM, FGF & LSAM và vật liệu",
+    "heroSub": "Nền tảng kín · Hạt & filament · Gantry mét và cell robot",
+    "heroCtaPrimary": "Tìm hiểu thêm",
+    "heroCtaSecondary": "Yêu cầu thông số",
+    "solutionsBadge": "Máy in 3D · Vật liệu · Dây chuyền đùn",
+    "solutionsTitle": "Giải pháp sản xuất bồi đắp công nghiệp",
+    "panelIndustrial": "Nền tảng in 3D công nghiệp",
+    "panelExtrusion": "Dây chuyền đùn filament 3D",
+    "itemPrintersTitle": "FDM / FGF kín",
+    "itemPrintersDesc": "Dòng C6–C16 cho chi tiết, y tế và kiến trúc",
+    "itemLargeTitle": "LSAM & cell robot",
+    "itemLargeDesc": "Gantry C40 và dây chuyền robot đa quy trình cho khuôn composite",
+    "itemMaterialsTitle": "Đầu đùn & vật liệu",
+    "itemMaterialsDesc": "Đầu pellet series P và vật liệu kỹ thuật",
+    "extrusionDesc": "Dây chuyền KBL chìa khóa trao tay: đùn, đo đường kính, cuốn spool.",
+    "applicationsTitle": "Ứng dụng công nghiệp",
+    "app1": "Nội thất & thiết kế nhà",
+    "app2": "Thiết bị y tế & mô hình giải phẫu",
+    "app3": "Điêu khắc & lắp đặt văn hóa lớn",
+    "newsTitle": "Tin tức & góc nhìn",
+    "resourcesTitle": "So sánh, ứng dụng & hỗ trợ",
+    "resourcesDesc": "So sánh C6–C40/robot, ứng dụng và giao hàng. Tài liệu theo yêu cầu."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

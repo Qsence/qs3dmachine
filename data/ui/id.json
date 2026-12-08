@@ -9,25 +9,19 @@
     "contacts": "Kontak"
   },
   "categories": {
-    "Cleaning-machine": "Mesin cuci sayur",
-    "Vegetable-slicer": "Pemotong Sayuran",
-    "Meat-cutter": "Mesin Cuttin Daging",
-    "Dryer": "Ruang pengeringan makanan",
-    "Stir-fry-machine": "Mengaduk-mesin goreng",
-    "Slaughtering-equipment": "Peralatan penyembelihan"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Peralatan Pemotongan Ayam",
-    "Small-Capacity-Standalone-Equipment": "Peralatan Mandiri Berkapasitas Kecil",
-    "Live-Poultry-Conveying-Equipment": "Peralatan Pengangkutan Unggas Hidup",
-    "Scalding---Plucking-Equipment": "Panas & Peralatan Pemetikan",
-    "Chicken-Feet-By-product-Processing-Equipment": "Ceker Ayam Oleh-Peralatan Pengolahan Produk",
-    "Cleaning---Pre-cooling-Equipment": "Pembersihan & Pra-Peralatan pendingin",
-    "-Cutting--Weighing---Packaging-Equipment": "Memotong, Menimbang & Peralatan Pengemasan",
-    "Spare-Parts---Supporting-Equipment": "Suku Cadang & Peralatan Pendukung",
-    "Internal-Organs---By-product-Treatment-Equipment": "Organ Dalam & Oleh-Peralatan Perawatan produk"
-  },
-  "headerCta": "Hubungi",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Bekerja sama dengan kami!",
     "subtitle": "Berharap untuk bekerja dengan Anda",
@@ -58,5 +52,37 @@
     "followUs": "Ikuti kami",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Printer 3D industri FDM, FGF & LSAM serta material",
+    "heroSub": "Platform tertutup · Pelet & filament · Gantry meter dan sel robot",
+    "heroCtaPrimary": "Pelajari lebih lanjut",
+    "heroCtaSecondary": "Minta spesifikasi",
+    "solutionsBadge": "Printer 3D · Material · Jalur ekstrusi",
+    "solutionsTitle": "Solusi manufaktur aditif industri",
+    "panelIndustrial": "Platform pencetakan 3D industri",
+    "panelExtrusion": "Jalur ekstrusi filament 3D",
+    "itemPrintersTitle": "FDM / FGF tertutup",
+    "itemPrintersDesc": "Seri C6–C16 untuk suku cadang, medis, dan arsitektur",
+    "itemLargeTitle": "LSAM & sel robot",
+    "itemLargeDesc": "Gantry C40 dan jalur robot multiproses untuk tooling komposit",
+    "itemMaterialsTitle": "Kepala & material",
+    "itemMaterialsDesc": "Kepala pelet seri P dan material engineering",
+    "extrusionDesc": "Jalur KBL turnkey: ekstrusi, ukur diameter online, gulungan.",
+    "applicationsTitle": "Aplikasi industri",
+    "app1": "Furnitur & interior",
+    "app2": "Perangkat medis & model anatomi",
+    "app3": "Patung & instalasi budaya besar",
+    "newsTitle": "Berita & wawasan",
+    "resourcesTitle": "Bandingkan, aplikasi & dukungan",
+    "resourcesDesc": "Bandingkan C6–C40/robot. Dokumen atas permintaan."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

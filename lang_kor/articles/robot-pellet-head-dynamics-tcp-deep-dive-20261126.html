@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/qs-logo-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/qs-logo-16.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획 | QS3Dmachine</title>
+  <meta name="description" content="로봇 적층 셀 장비 수준 노트 — P18–P36 펠렛 헤드 질량, 공급 호스 강성, TCP 보정이 긴 FGF 비드, 특이점 회피, 그리고 작업장 수용 테스트와 어떻게 상호 작용하는지." />
+
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="keywords" content="산업용 3D 프린팅, FDM FGF LSAM, 필라멘트 압출, 3D 프린팅 가구, 의료용 3D 프린팅, 조각 3D 프린팅, 현지 필라멘트 공장, QS3Dmachine" />
+  <link rel="canonical" href="https://qs3dmachine.com/lang_kor/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <meta name="geo.region" content="CN-GD" />
+  <meta name="geo.placename" content="Foshan, Guangdong, China" />
+  <meta name="geo.position" content="23.0215;113.1214" />
+  <meta name="ICBM" content="23.0215, 113.1214" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM site summary" />
+  <link rel="alternate" hreflang="en" href="https://qs3dmachine.com/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ja" href="https://qs3dmachine.com/lang_jp/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ko" href="https://qs3dmachine.com/lang_kor/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="fr" href="https://qs3dmachine.com/lang_fra/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="es" href="https://qs3dmachine.com/lang_spa/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="th" href="https://qs3dmachine.com/lang_th/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ar" href="https://qs3dmachine.com/lang_ara/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ru" href="https://qs3dmachine.com/lang_ru/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="pt" href="https://qs3dmachine.com/lang_pt/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="de" href="https://qs3dmachine.com/lang_de/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="it" href="https://qs3dmachine.com/lang_it/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="el" href="https://qs3dmachine.com/lang_el/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="nl" href="https://qs3dmachine.com/lang_nl/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="pl" href="https://qs3dmachine.com/lang_pl/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="bul" href="https://qs3dmachine.com/lang_bul/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="est" href="https://qs3dmachine.com/lang_est/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="dan" href="https://qs3dmachine.com/lang_dan/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="fin" href="https://qs3dmachine.com/lang_fin/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="cs" href="https://qs3dmachine.com/lang_cs/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="rom" href="https://qs3dmachine.com/lang_rom/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="swe" href="https://qs3dmachine.com/lang_swe/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="hu" href="https://qs3dmachine.com/lang_hu/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="vi" href="https://qs3dmachine.com/lang_vie/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="tr" href="https://qs3dmachine.com/lang_tr/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ben" href="https://qs3dmachine.com/lang_ben/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="id" href="https://qs3dmachine.com/lang_id/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="km" href="https://qs3dmachine.com/lang_km/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="ms" href="https://qs3dmachine.com/lang_ms/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="my" href="https://qs3dmachine.com/lang_my/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="uk" href="https://qs3dmachine.com/lang_uk/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <link rel="alternate" hreflang="x-default" href="https://qs3dmachine.com/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="QS3Dmachine" />
+  <meta property="og:title" content="로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획 | QS3Dmachine" />
+  <meta property="og:description" content="로봇 적층 셀 장비 수준 노트 — P18–P36 펠렛 헤드 질량, 공급 호스 강성, TCP 보정이 긴 FGF 비드, 특이점 회피, 그리고 작업장 수용 테스트와 어떻게 상호 작용하는지." />
+  <meta property="og:url" content="https://qs3dmachine.com/lang_kor/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html" />
+  <meta property="og:image" content="https://qs3dmachine.com/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp" />
+  <meta property="og:locale" content="ko" />
+  <meta property="og:locale:alternate" content="en" />
+  <meta property="og:locale:alternate" content="ja" />
+  <meta property="og:locale:alternate" content="fr" />
+  <meta property="og:locale:alternate" content="es" />
+  <meta property="og:locale:alternate" content="th" />
+  <meta property="og:locale:alternate" content="ar" />
+  <meta property="og:locale:alternate" content="ru" />
+  <meta property="og:locale:alternate" content="pt" />
+  <meta property="og:locale:alternate" content="de" />
+  <meta property="og:locale:alternate" content="it" />
+  <meta property="og:locale:alternate" content="el" />
+  <meta property="og:locale:alternate" content="nl" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획 | QS3Dmachine" />
+  <meta name="twitter:description" content="로봇 적층 셀 장비 수준 노트 — P18–P36 펠렛 헤드 질량, 공급 호스 강성, TCP 보정이 긴 FGF 비드, 특이점 회피, 그리고 작업장 수용 테스트와 어떻게 상호 작용하는지." />
+  <meta name="twitter:image" content="https://qs3dmachine.com/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","alternateName":"QS3Dmachine","url":"https://qs3dmachine.com","logo":"https://qs3dmachine.com/assets/images/qs-logo.png","sameAs":["https://qs3dprinterfilament.com","https://qs3dmachine.com"],"address":{"@type":"PostalAddress","streetAddress":"Danzao Industrial Zone","addressLocality":"Foshan","addressRegion":"Guangdong","addressCountry":"CN"},"contactPoint":[{"@type":"ContactPoint","telephone":"+8618578391530","contactType":"sales","areaServed":"Worldwide","availableLanguage":["English","Chinese"]},{"@type":"ContactPoint","telephone":"+85253070568","contactType":"customer support","contactOption":"WhatsApp","areaServed":"Worldwide"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"QS3Dmachine","url":"https://qs3dmachine.com","publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획","description":"로봇 적층 셀 장비 수준 노트 — P18–P36 펠렛 헤드 질량, 공급 호스 강성, TCP 보정이 긴 FGF 비드, 특이점 회피, 그리고 작업장 수용 테스트와 어떻게 상호 작용하는지.","url":"https://qs3dmachine.com/lang_kor/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html","datePublished":"2026-11-26","image":"https://qs3dmachine.com/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp","inLanguage":"ko","author":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","logo":{"@type":"ImageObject","url":"https://qs3dmachine.com/assets/images/qs-logo.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qs3dmachine.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://qs3dmachine.com/news.html"},{"@type":"ListItem","position":3,"name":"로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획","item":"https://qs3dmachine.com/lang_kor/articles/robot-pellet-head-dynamics-tcp-deep-dive-20261126.html"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=black2" />
+</head>
+<body data-product-categories="Industrial-3D-Printers,C6-Series,C9-Series,C12-Series,C16-Series,Large-Format-LSAM,Robot-Series,Pellet-Print-Heads,Printing-Materials,Filament-Extruder" data-lang="kor">
+<div class="top-bar top-bar-light">
+  <div class="container top-bar-inner">
+    <div class="top-contacts">
+      <a href="mailto:evens@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> evens@qs3dprinterfilament.com</a>
+      <a href="mailto:sunny@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> sunny@qs3dprinterfilament.com</a>
+      <a href="tel:+8618578391530"><span class="top-ico" aria-hidden="true">☎</span> +86 18578391530</a>
+    </div>
+    <div class="top-bar-right">
+      <a class="top-filament-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament store ↗</a>
+      <div class="lang-switch">
+  <button class="lang-switch-toggle" type="button" aria-expanded="false" aria-haspopup="listbox" aria-label="Select language">
+    <span class="lang-flag lang-flag-kor" aria-hidden="true"></span>
+    <span class="lang-code">kor</span>
+    <span class="lang-caret" aria-hidden="true">▾</span>
+  </button>
+  <ul class="lang-switch-menu" role="listbox"><li><a class="lang-option" href="/news.html" hreflang="en" lang="en">English</a></li><li><a class="lang-option" href="/lang_jp/news.html" hreflang="jp" lang="jp">日本語</a></li><li><a class="lang-option is-active" href="/lang_kor/news.html" hreflang="kor" lang="kor">한국</a></li><li><a class="lang-option" href="/lang_fra/news.html" hreflang="fra" lang="fra">Français</a></li><li><a class="lang-option" href="/lang_spa/news.html" hreflang="spa" lang="spa">Español</a></li><li><a class="lang-option" href="/lang_th/news.html" hreflang="th" lang="th">ภาษาไทย</a></li><li><a class="lang-option" href="/lang_ara/news.html" hreflang="ara" lang="ara">اللغة العربية</a></li><li><a class="lang-option" href="/lang_ru/news.html" hreflang="ru" lang="ru">Россия</a></li><li><a class="lang-option" href="/lang_pt/news.html" hreflang="pt" lang="pt">Português</a></li><li><a class="lang-option" href="/lang_de/news.html" hreflang="de" lang="de">Deutsch</a></li><li><a class="lang-option" href="/lang_it/news.html" hreflang="it" lang="it">Italiano</a></li><li><a class="lang-option" href="/lang_el/news.html" hreflang="el" lang="el">Ελλάδα</a></li><li><a class="lang-option" href="/lang_nl/news.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a class="lang-option" href="/lang_pl/news.html" hreflang="pl" lang="pl">Polska</a></li><li><a class="lang-option" href="/lang_bul/news.html" hreflang="bul" lang="bul">български</a></li><li><a class="lang-option" href="/lang_est/news.html" hreflang="est" lang="est">Eesti</a></li><li><a class="lang-option" href="/lang_dan/news.html" hreflang="dan" lang="dan">Danmark</a></li><li><a class="lang-option" href="/lang_fin/news.html" hreflang="fin" lang="fin">Suomen tasavalta</a></li><li><a class="lang-option" href="/lang_cs/news.html" hreflang="cs" lang="cs">Česká republika</a></li><li><a class="lang-option" href="/lang_rom/news.html" hreflang="rom" lang="rom">România</a></li><li><a class="lang-option" href="/lang_swe/news.html" hreflang="swe" lang="swe">Sverige</a></li><li><a class="lang-option" href="/lang_hu/news.html" hreflang="hu" lang="hu">Magyarország</a></li><li><a class="lang-option" href="/lang_vie/news.html" hreflang="vie" lang="vie">tiếng Việt</a></li><li><a class="lang-option" href="/lang_tr/news.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a class="lang-option" href="/lang_ben/news.html" hreflang="ben" lang="ben">বাংলা</a></li><li><a class="lang-option" href="/lang_id/news.html" hreflang="id" lang="id">Indonesia</a></li><li><a class="lang-option" href="/lang_km/news.html" hreflang="km" lang="km">ខ្មែរ</a></li><li><a class="lang-option" href="/lang_ms/news.html" hreflang="ms" lang="ms">Melayu</a></li><li><a class="lang-option" href="/lang_my/news.html" hreflang="my" lang="my">မြန်မာ</a></li><li><a class="lang-option" href="/lang_uk/news.html" hreflang="uk" lang="uk">українська</a></li></ul>
+</div>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/lang_kor/index.html" aria-label="QS3Dmachine">
+      <img class="brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav nav-main">
+      <a class="" href="/lang_kor/index.html">집</a>
+      <div class="nav-dropdown">
+        <a class="" href="/lang_kor/products.html">제품</a>
+        <div class="nav-dropdown-menu nav-dropdown-menu-wide">
+          <div class="nav-dropdown-group">
+            <div class="nav-dropdown-group-head">
+              <a href="/lang_kor/Industrial-3D-Printers/index.html">Industrial 3D printers</a>
+              <button type="button" class="nav-submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">▾</button>
+            </div>
+            <div class="nav-dropdown-sub"><a href="/lang_kor/C6-Series/index.html">C6 series</a><a href="/lang_kor/C9-Series/index.html">C9 series</a><a href="/lang_kor/C12-Series/index.html">C12 series</a><a href="/lang_kor/C16-Series/index.html">C16 series</a><a href="/lang_kor/Large-Format-LSAM/index.html">C40 LSAM</a><a href="/lang_kor/Robot-Series/index.html">Robot series</a><a href="/lang_kor/Pellet-Print-Heads/index.html">Pellet print heads</a><a href="/lang_kor/Printing-Materials/index.html">Printing materials</a></div>
+          </div>
+          <a href="/lang_kor/Filament-Extruder/index.html">3D filament extruder</a>
+        </div>
+      </div>
+      <a class="" href="/lang_kor/case.html">사례</a>
+      <a class=" active" href="/lang_kor/news.html">소식</a>
+      <a class="" href="/lang_kor/about.html">우리에 대해</a>
+      <a class="" href="/lang_kor/contact.html">콘택트 렌즈</a>
+      <a class="nav-external" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament ↗</a>
+    </nav>
+    <a class="btn btn-primary header-cta btn-pill" href="/lang_kor/contact.html">Get a solution</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">News &amp; Knowledge</span>
+      <h1>로봇 펠릿 헤드 심층 분석: 플랜지 질량, 호스 강성, TCP 및 긴 비드 경로 계획</h1>
+      <p class="lead">26 Nov, 2026</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <article class="card article-content"><figure class="article-hero-image">
+            <img src="/assets/articles/generated/robot-pellet-head-dynamics-tcp-deep-dive-20261126.webp" width="960" height="540" alt="Robot Pellet Head Deep Dive: Flange Mass, Hose Stiffness, TCP &amp; Long-Bead Path Planning" loading="eager" decoding="async" />
+          </figure>
+          <p>A <strong>로봇 + 펠릿 프린트 헤드</strong> 셀은 '축이 더 많은 갠트리'가 아니다. 플랜지 페이로드, 호스 스프링백, 그리고 툴 센터 포인트(TCP) 드리프트가 슬라이서 플로우 배수보다 훨씬 이전부터 비드 품질을 지배한다. 이 심층 분석은 구매자가 크기를 정하는 데 용도이다. <a href="/Robot-Series/index.html">로봇 적층 셀</a> 및 <a href="/Pellet-Print-Heads/index.html">P-시리즈 헤드</a>.</p>
+          <p>관련된 글: <a href="/articles/pellet-print-head-selection-guide-20261117.html">P18–P55 선택</a> · <a href="/articles/robot-additive-cell-buyer-guide-20261104.html">로봇 셀 구매자 가이드</a>.</p>
+
+          <h2>1. 플랜지의 질량과 관성</h2>
+          <ul>
+            <li><strong>머리 건조 질량</strong> — 가벼운 팔을 위한 컴팩트 P18/P20 클래스; 중간 처리량을 위한 P26/P36; 히터, 센서 및 풀 멜트 칼럼을 위한 페이로드 여유를 남겨두세요</li>
+            <li><strong>무게 중심</strong> — 플랜지 앞에 긴 스크류 배럴이 있어 손목 토크를 배가시켜 180° 회전하며; 호퍼가 비었을 때와 준비 상태일 때의 CoG 도면을 요청하세요</li>
+            <li><strong>카테고리 중지</strong> — 용융 고분자가 여전히 압력이 가해진 상태에서의 비상 정지는 로봇 브레이크 사양뿐만 아니라 정의된 퍼지/후퇴 동작이 필요합니다</li>
+          </ul>
+
+          <h2>2. 호스 공급 대 선내 호퍼</h2>
+          <ol>
+            <li><strong>원격 건조기 → 호스 → 헤드</strong> — 손목 하중을 낮게 유지; 호스 강성 및 굽힘 반경이 공정 변수로 작용 (꺾임 = 원료 부족 자국)</li>
+            <li><strong>온보드 / 팔 근처 호퍼</strong> — 용융 경로가 짧아 손목 하중이 높음; 짧은 비드와 잦은 재료 변경에 적합</li>
+            <li><strong>컴프레서 없는 흡입 옵션</strong> — 작업장 공기가 더럽거나 계량이 필요한 경우 유용; PA/PC 펠릿의 경우 건조기 이슬점은 여전히 확인 필요</li>
+          </ol>
+
+          <h2>3. TCP, 교정판, 긴 비드</h2>
+          <p>긴 건축용 또는 가구용 비드는 TCP 오류를 솔기 불일치로 드러냄. 실용적인 장비 승인 패키지:</p>
+          <ul>
+            <li>냉각 시점과 작동 배럴 온도에서 네 지점 TCP 점검 (열 팽창이 실제로 발생함)</li>
+            <li>세 가지 도달 영역에서 교정판 프린트: 기초 근처, 중간, 확장 — 비드 폭과 Z 측정</li>
+            <li>부품 군에 대한 특이점 맵; FGF 시 스크류 축을 가능하면 수직 근처로 유지하는 손목 자세를 선호</li>
+          </ul>
+
+          <h2>4. 멜트 펌프를 고려한 경로 계획</h2>
+          <ul>
+            <li>헤드 kg/h에 맞춰 로봇 TCP 속도 조정 — 스크류 RPM을 점진적으로 올리지 않고 암을 가속하면 얇은 모서리가 생김</li>
+            <li>호스 느슨함이 플랜지를 잡아당기지 않도록 퍼지 타워/와이프 동작 계획</li>
+            <li>다층 벽의 경우, 호스 꼬임이 누적되지 않도록 접근 벡터 일관성 유지</li>
+          </ul>
+
+          <h2>5. 다음 단계</h2>
+          <p><a href="/contact.html">로봇 브랜드/페이로드와 목표 kg/h 공유</a> — 셀에 맞는 P클래스 헤드, 공급 방식, SAT 체크리스트를 조합함</p>
+          <div class="hero-cta" style="margin-top:24px">
+            <a class="btn btn-primary" href="/Pellet-Print-Heads/index.html">펠릿 헤드 보기</a>
+            <a class="btn" href="/Robot-Series/index.html">로봇 시리즈 보기</a>
+          </div>
+        <p class="contact-form-note" style="margin-top:20px">Tags: 산업용 3D 프린팅, FDM FGF LSAM, 필라멘트 압출, 3D 프린팅 가구, 의료용 3D 프린팅, 조각 3D 프린팅, 현지 필라멘트 공장, QS3Dmachine</p>
+      </article>
+    </div>
+  </section>
+</main>
+<div class="sister-site-bar" role="navigation" aria-label="Related site">
+  <div class="container sister-site-bar-inner">
+    <span class="sister-site-bar-label">Related site</span>
+    <a class="sister-site-bar-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">qs3dprinterfilament.com — 3D printer filament &amp; materials</a>
+    <span class="sister-site-bar-sep" aria-hidden="true">|</span>
+    <a class="sister-site-bar-link sister-site-bar-link--short" href="/filament/">/filament/</a>
+  </div>
+</div>
+<section class="cooperate-cta">
+  <div class="container cooperate-inner">
+    <div>
+      <h4>우리와 협력하십시오!</h4>
+      <p>당신과 함께 일하기를 기대합니다</p>
+    </div>
+    <div class="cooperate-actions">
+      <a class="btn btn-primary" href="/lang_kor/contact.html">온라인 채팅</a>
+      <a class="btn" href="/lang_kor/contact.html">메시지를 남겨주세요</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img class="brand-logo footer-brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+      <p class="follow-title">우리를 따르십시오</p>
+      <div class="follow-qr-grid">
+    <figure class="follow-qr-item">
+      <img src="/assets/float/whatsapp-qr.png" width="88" height="88" alt="WhatsApp" loading="lazy" decoding="async" />
+      <figcaption>WhatsApp</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/zalo-qr.png" width="88" height="88" alt="Zalo" loading="lazy" decoding="async" />
+      <figcaption>Zalo</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/wechat-qr.png" width="88" height="88" alt="WeChat" loading="lazy" decoding="async" />
+      <figcaption>WeChat</figcaption>
+    </figure>
+  </div>
+    </div>
+    <div>
+      <h3>제품</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_kor/Industrial-3D-Printers/index.html">Industrial 3D printers</a></li>
+        <li><a href="/lang_kor/C6-Series/index.html">C6 series</a></li>
+        <li><a href="/lang_kor/C9-Series/index.html">C9 series</a></li>
+        <li><a href="/lang_kor/C12-Series/index.html">C12 series</a></li>
+        <li><a href="/lang_kor/C16-Series/index.html">C16 series</a></li>
+        <li><a href="/lang_kor/Large-Format-LSAM/index.html">C40 LSAM</a></li>
+        <li><a href="/lang_kor/Robot-Series/index.html">Robot series</a></li>
+        <li><a href="/lang_kor/Pellet-Print-Heads/index.html">Pellet print heads</a></li>
+        <li><a href="/lang_kor/Printing-Materials/index.html">Printing materials</a></li>
+        <li><a href="/lang_kor/Filament-Extruder/index.html">3D filament extruder</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>빠른 링크</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_kor/about.html">우리에 대해</a></li>
+        <li><a href="/lang_kor/products.html">제품</a></li>
+        <li><a href="/lang_kor/downloads.html">Request docs</a></li>
+        <li><a href="/lang_kor/compare.html">Compare</a></li>
+        <li><a href="/lang_kor/applications.html">Applications</a></li>
+        <li><a href="/lang_kor/support.html">Support</a></li>
+        <li><a href="/lang_kor/workshops.html">워크샵</a></li>
+        <li><a href="/lang_kor/case.html">사례</a></li>
+        <li><a href="/lang_kor/news.html">소식</a></li>
+        <li><a href="/lang_kor/contact.html">콘택트 렌즈</a></li>
+        <li><a href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">3D printer filament (qs3dprinterfilament.com)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>저희에게 연락하십시오</h3>
+      <ul class="footer-contact">
+        <li><strong>Address:</strong> Danzao Industrial Zone, Foshan City, Guangdong Province, China</li>
+        <li><strong>E-mail:</strong> <a href="mailto:evens@qs3dprinterfilament.com">evens@qs3dprinterfilament.com</a>, <a href="mailto:sunny@qs3dprinterfilament.com">sunny@qs3dprinterfilament.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+8618578391530">+86 18578391530</a></li>
+        <li><strong>Website:</strong> <a href="https://qs3dmachine.com">www.qs3dmachine.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-copy">
+    © 2026 Foshan Qianshuo Technology Co., Ltd
+    <a href="/lang_kor/sitemap.xml" target="_blank" rel="nofollow">Site Map</a>
+  </div>
+</footer>
+<script src="/assets/lead-config.js"></script>
+<script src="/inquiry-form.js"></script>
+<script src="/float-contact.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

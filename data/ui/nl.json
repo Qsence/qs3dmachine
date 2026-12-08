@@ -9,25 +9,19 @@
     "contacts": "Contacten"
   },
   "categories": {
-    "Cleaning-machine": "Groentewasser",
-    "Vegetable-slicer": "Groenteknipper",
-    "Meat-cutter": "Meat Cuttin Machine",
-    "Dryer": "Voedsel droogkamer",
-    "Stir-fry-machine": "Roeren-bakmachine",
-    "Slaughtering-equipment": "Slachtapparatuur"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Apparatuur voor het slachten van kippen",
-    "Small-Capacity-Standalone-Equipment": "Stand-alone apparatuur met kleine capaciteit",
-    "Live-Poultry-Conveying-Equipment": "Transportapparatuur voor levend pluimvee",
-    "Scalding---Plucking-Equipment": "Verbranden & Plukapparatuur",
-    "Chicken-Feet-By-product-Processing-Equipment": "Kippenpoten langs-productverwerkingsapparatuur",
-    "Cleaning---Pre-cooling-Equipment": "Reiniging & Voor-koelapparatuur",
-    "-Cutting--Weighing---Packaging-Equipment": "Snijden, wegen & Verpakkingsapparatuur",
-    "Spare-Parts---Supporting-Equipment": "Reserveonderdelen & Ondersteunende apparatuur",
-    "Internal-Organs---By-product-Treatment-Equipment": "Interne organen & Door-productbehandelingsapparatuur"
-  },
-  "headerCta": "Contact opnemen",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Werk samen met ons samen!",
     "subtitle": "Ik kijk ernaar uit om met je samen te werken",
@@ -58,5 +52,37 @@
     "followUs": "Volg ons",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Industriële FDM-, FGF- & LSAM-3D-printers en materialen",
+    "heroSub": "Gesloten platforms · Pellet & filament · Meter-gantries en robotcellen",
+    "heroCtaPrimary": "Meer informatie",
+    "heroCtaSecondary": "Specs aanvragen",
+    "solutionsBadge": "3D-printers · Materialen · Extrusielijnen",
+    "solutionsTitle": "Oplossingen voor industriële additive manufacturing",
+    "panelIndustrial": "Industriële 3D-printplatforms",
+    "panelExtrusion": "3D-filamentextrusielijn",
+    "itemPrintersTitle": "Gesloten FDM / FGF",
+    "itemPrintersDesc": "C6–C16 voor productiedelen, medisch en architectuur",
+    "itemLargeTitle": "LSAM & robotcellen",
+    "itemLargeDesc": "C40-gantry en multiproces-robotlijnen voor composietgereedschap",
+    "itemMaterialsTitle": "Koppen & materialen",
+    "itemMaterialsDesc": "P-serie pelletkoppen en engineeringmaterialen",
+    "extrusionDesc": "Turnkey KBL-lijnen: extrusie, online diameter, wikkelen.",
+    "applicationsTitle": "Industriële toepassingen",
+    "app1": "Meubels & interieur",
+    "app2": "Medische hulpmiddelen & anatomische modellen",
+    "app3": "Sculptuur & grote culturele installaties",
+    "newsTitle": "Nieuws & inzichten",
+    "resourcesTitle": "Vergelijken, toepassingen & support",
+    "resourcesDesc": "Vergelijk C6–C40/robot. Documenten op verzoek."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

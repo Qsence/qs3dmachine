@@ -109,7 +109,7 @@ export function buildAllNewsPages({ lang = "en", depth = 0, outDir = ROOT, title
   const ui = getUi(lang);
   const defaultTitle = `${ui.nav.news} | Foshan QSence Technology Co., Ltd.`;
   const defaultDesc =
-    "Latest blog posts and knowledge articles about commercial food dryers, vegetable processing, meat cutting and poultry slaughtering equipment from QSfoodmach.";
+    "Industrial 3D printing news, FDM/FGF/LSAM application guides, and additive manufacturing insights from QSfoodmach.";
 
   const written = [];
   for (let page = 1; page <= totalPages; page += 1) {

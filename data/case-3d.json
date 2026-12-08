@@ -1,0 +1,42 @@
+[
+  {
+    "img": "/assets/product-photos/c16-enclosure.webp",
+    "title": "Large-format pellet printing",
+    "caption": "Architectural and industrial parts on C16-class enclosed FGF platforms"
+  },
+  {
+    "img": "/assets/product-photos/c12-enclosure.webp",
+    "title": "Product prototypes & hand boards",
+    "caption": "C12-class enclosed cells for appearance models and assembly prototypes"
+  },
+  {
+    "img": "/assets/product-photos/robot-cell.webp",
+    "title": "Robot additive manufacturing",
+    "caption": "Flexible robot lines with multi-process pellet tool heads"
+  },
+  {
+    "img": "/assets/product-photos/c40-lsam.webp",
+    "title": "LSAM composite tooling",
+    "caption": "Meter-scale gantry systems for aviation and automotive molds"
+  },
+  {
+    "img": "/assets/product-photos/c9-enclosure.webp",
+    "title": "Medical braces & orthotics",
+    "caption": "C9-class enclosed printing for orthotics, braces and structural medical fixtures"
+  },
+  {
+    "img": "/assets/product-photos/c6-enclosure.webp",
+    "title": "Jigs, fixtures & compact cells",
+    "caption": "C6-series FDM and FGF for lab work, jigs and short-run production"
+  },
+  {
+    "img": "/assets/product-photos/materials-pellets.webp",
+    "title": "Engineering feedstock",
+    "caption": "Pellet and composite materials for FGF and LSAM"
+  },
+  {
+    "img": "/assets/product-photos/extrusion-line-overview.webp",
+    "title": "Local filament production",
+    "caption": "Turnkey filament lines from extrusion through gauging to winding"
+  }
+]

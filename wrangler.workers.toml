@@ -1,0 +1,8 @@
+name = "qs3dmachine"
+compatibility_date = "2024-11-01"
+main = "workers/static-router.js"
+
+[assets]
+directory = ".cf-out"
+binding = "ASSETS"
+not_found_handling = "404-page"

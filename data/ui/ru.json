@@ -9,25 +9,19 @@
     "contacts": "Контакты"
   },
   "categories": {
-    "Cleaning-machine": "Овощная шайба",
-    "Vegetable-slicer": "Овощный резак",
-    "Meat-cutter": "Мясная машина",
-    "Dryer": "Пищевая сушка камера",
-    "Stir-fry-machine": "Помешивать-жарить машину",
-    "Slaughtering-equipment": "Убойное оборудование"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Оборудование для убоя курицы",
-    "Small-Capacity-Standalone-Equipment": "Автономное оборудование малой мощности",
-    "Live-Poultry-Conveying-Equipment": "Транспортировочное оборудование для живой птицы",
-    "Scalding---Plucking-Equipment": "ошпаривание & щипковое оборудование",
-    "Chicken-Feet-By-product-Processing-Equipment": "Куриные ножки-Оборудование для обработки продукции",
-    "Cleaning---Pre-cooling-Equipment": "Очистка & Предварительно-охлаждающее оборудование",
-    "-Cutting--Weighing---Packaging-Equipment": "Резка, Взвешивание & Упаковочное оборудование",
-    "Spare-Parts---Supporting-Equipment": "Запасные части & Вспомогательное оборудование",
-    "Internal-Organs---By-product-Treatment-Equipment": "Внутренние органы & Автор-Оборудование для обработки продукта"
-  },
-  "headerCta": "Свяжитесь с нами",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Сотрудничать с нами!",
     "subtitle": "С нетерпением жду возможности поработать с вами",
@@ -58,5 +52,37 @@
     "followUs": "Подписывайтесь на нас",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Промышленные 3D-принтеры FDM, FGF и LSAM и материалы",
+    "heroSub": "Закрытые платформы · Пеллеты и филамент · Метровые порталы и робототехнические ячейки",
+    "heroCtaPrimary": "Подробнее",
+    "heroCtaSecondary": "Запросить спецификации",
+    "solutionsBadge": "3D-принтеры · Материалы · Линии экструзии",
+    "solutionsTitle": "Решения промышленной аддитивной печати",
+    "panelIndustrial": "Промышленные платформы 3D-печати",
+    "panelExtrusion": "Линия экструзии 3D-филамента",
+    "itemPrintersTitle": "Закрытый FDM / FGF",
+    "itemPrintersDesc": "Серии C6–C16 для деталей, медицины и архитектуры",
+    "itemLargeTitle": "LSAM и роботоячейки",
+    "itemLargeDesc": "Портал C40 и многопроцессные роботолинии для композитной оснастки",
+    "itemMaterialsTitle": "Головки и материалы",
+    "itemMaterialsDesc": "Пеллетные головки серии P и инженерные материалы",
+    "extrusionDesc": "Линии KBL под ключ: экструзия, онлайн-калибр, намотка.",
+    "applicationsTitle": "Отраслевые применения",
+    "app1": "Мебель и интерьер",
+    "app2": "Медтех и анатомические модели",
+    "app3": "Скульптура и крупные инсталляции",
+    "newsTitle": "Новости и обзоры",
+    "resourcesTitle": "Сравнение, применения и поддержка",
+    "resourcesDesc": "Сравните C6–C40/робот, применения и поставку. Документы по запросу."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

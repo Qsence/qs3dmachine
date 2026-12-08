@@ -9,25 +9,19 @@
     "contacts": "Contatti"
   },
   "categories": {
-    "Cleaning-machine": "Rondella vegetale",
-    "Vegetable-slicer": "Cutter di verdure",
-    "Meat-cutter": "Macchina da taglio di carne",
-    "Dryer": "Camera di asciugatura del cibo",
-    "Stir-fry-machine": "Mescolata-macchina fritta",
-    "Slaughtering-equipment": "Attrezzature per la macellazione"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Attrezzatura per la macellazione del pollo",
-    "Small-Capacity-Standalone-Equipment": "Attrezzatura autonoma di piccola capacità",
-    "Live-Poultry-Conveying-Equipment": "Attrezzature per il trasporto di pollame vivo",
-    "Scalding---Plucking-Equipment": "Scottatura & Attrezzatura per spiumatura",
-    "Chicken-Feet-By-product-Processing-Equipment": "Zampe di gallina-Attrezzature per la lavorazione del prodotto",
-    "Cleaning---Pre-cooling-Equipment": "Pulizia & Pre-Attrezzatura di raffreddamento",
-    "-Cutting--Weighing---Packaging-Equipment": "Taglio, pesatura & Attrezzature per l'imballaggio",
-    "Spare-Parts---Supporting-Equipment": "Pezzi di ricambio & Attrezzatura di supporto",
-    "Internal-Organs---By-product-Treatment-Equipment": "Organi interni & Di-Apparecchiature per il trattamento del prodotto"
-  },
-  "headerCta": "Mettiti in contatto",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Cooperare connoi!",
     "subtitle": "Non vedo l'ora di lavorare con te",
@@ -58,5 +52,37 @@
     "followUs": "Seguici",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Stampanti 3D industriali FDM, FGF e LSAM e materiali",
+    "heroSub": "Piattaforme chiuse · Pellet e filament · Gantry metrici e celle robot",
+    "heroCtaPrimary": "Scopri di più",
+    "heroCtaSecondary": "Richiedi le specifiche",
+    "solutionsBadge": "Stampanti 3D · Materiali · Linee di estrusione",
+    "solutionsTitle": "Soluzioni di manifattura additiva industriale",
+    "panelIndustrial": "Piattaforme di stampa 3D industriale",
+    "panelExtrusion": "Linea di estrusione filament 3D",
+    "itemPrintersTitle": "FDM / FGF chiuso",
+    "itemPrintersDesc": "Serie C6–C16 per pezzi, medicale e architettura",
+    "itemLargeTitle": "LSAM e celle robot",
+    "itemLargeDesc": "Gantry C40 e linee robot multiprocesso per utensili compositi",
+    "itemMaterialsTitle": "Testine e materiali",
+    "itemMaterialsDesc": "Testine pellet serie P e materiali engineering",
+    "extrusionDesc": "Linee KBL chiavi in mano: estrusione, calibro online, avvolgimento.",
+    "applicationsTitle": "Applicazioni industriali",
+    "app1": "Arredi e interior",
+    "app2": "Dispositivi medicali e modelli anatomici",
+    "app3": "Scultura e installazioni culturali",
+    "newsTitle": "News e insight",
+    "resourcesTitle": "Confronta, applicazioni e supporto",
+    "resourcesDesc": "Confronta C6–C40/robot, applicazioni e processo. Documenti su richiesta."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

@@ -8,8 +8,11 @@ node scripts/daily-seo-ops.mjs --deploy
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 $date = Get-Date -Format "yyyy-MM-dd"
-git add articles/ assets/articles/generated/ data/ news*.html index.html sitemap.xml 2>$null
+$prevEap = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+git add articles/ assets/articles/generated/ data/ news*.html index.html sitemap.xml 2>&1 | Out-Null
 $staged = git diff --staged --name-only
 if ($staged) {
-  git commit -m "chore: daily SEO update $date"
+  git commit -m "chore: daily SEO update $date" 2>&1 | Out-Null
 }
+$ErrorActionPreference = $prevEap

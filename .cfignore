@@ -1,0 +1,14 @@
+.git
+.vercel
+.cf-out
+node_modules
+docs
+articles/_archive-food
+assets/catalog
+data/brochure-pages
+data/lang
+config/chat.env
+config/bing-webmaster.env
+data/inquiries.json
+*.log
+_tmp-*

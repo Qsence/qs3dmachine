@@ -2,122 +2,433 @@
   "pages": {
     "index.html": {
       "en": {
-        "keywords": "commercial food machinery,food processing equipment,vegetable washer,vegetable cutter,meat cutting machine,food dryer,stir fry machine,poultry slaughtering line,chicken processing equipment,QSfoodmach,Qianshuo Technology,Foshan China,OEM food machine,export food equipment"
+        "title": "Industrial 3D Printers & Filament Extrusion | QS3Dmachine",
+        "description": "Industrial FDM, FGF & LSAM 3D printing equipment and filament extrusion lines for furniture, medical devices, sculpture, tooling and production — Foshan, China.",
+        "keywords": "industrial 3D printer,FDM FGF LSAM,filament extrusion line,3D printing furniture,medical 3D printing,sculpture 3D printer,QS3Dmachine,Foshan additive manufacturing"
+      },
+      "de": {
+        "title": "Industrielle 3D-Drucker & Filament-Extrusion | QS3Dmachine",
+        "description": "Industrielle FDM-, FGF- und LSAM-3D-Drucksysteme sowie Filament-Extrusionslinien für Möbel, Medizintechnik, Skulptur und Fertigung.",
+        "keywords": "industrieller 3D-Drucker,FDM FGF LSAM,Filament Extrusionslinie,3D-Druck Möbel,medizinischer 3D-Druck,QS3Dmachine"
+      },
+      "fra": {
+        "title": "Imprimantes 3D industrielles & extrusion de filament | QS3Dmachine",
+        "description": "Équipements FDM, FGF et LSAM industriels et lignes d'extrusion de filament pour mobilier, dispositifs médicaux, sculpture et production.",
+        "keywords": "imprimante 3D industrielle,FDM FGF LSAM,ligne extrusion filament,impression 3D mobilier,impression 3D médicale,QS3Dmachine"
+      },
+      "spa": {
+        "title": "Impresoras 3D industriales y extrusión de filamento | QS3Dmachine",
+        "description": "Equipos FDM, FGF y LSAM industriales y líneas de extrusión de filamento para muebles, dispositivos médicos, escultura y producción.",
+        "keywords": "impresora 3D industrial,FDM FGF LSAM,línea extrusión filamento,impresión 3D muebles,impresión 3D médica,QS3Dmachine"
+      },
+      "jp": {
+        "title": "産業用3Dプリンタ＆フィラメント押出 | QS3Dmachine",
+        "description": "家具・医療・彫刻・生産向けの産業用FDM / FGF / LSAM 3Dプリンタとフィラメント押出ライン。",
+        "keywords": "産業用3Dプリンタ,FDM FGF LSAM,フィラメント押出ライン,家具3Dプリント,医療3Dプリント,QS3Dmachine"
+      },
+      "kor": {
+        "title": "산업용 3D 프린터 & 필라멘트 압출 | QS3Dmachine",
+        "description": "가구, 의료기기, 조각 및 생산을 위한 산업용 FDM·FGF·LSAM 3D 프린터와 필라멘트 압출 라인.",
+        "keywords": "산업용 3D 프린터,FDM FGF LSAM,필라멘트 압출 라인,가구 3D 프린팅,의료 3D 프린팅,QS3Dmachine"
+      },
+      "ru": {
+        "title": "Промышленные 3D-принтеры и экструзия филамента | QS3Dmachine",
+        "description": "Промышленные FDM, FGF и LSAM системы и линии экструзии филамента для мебели, медицины, скульптуры и производства.",
+        "keywords": "промышленный 3D-принтер,FDM FGF LSAM,линия экструзии филамента,3D-печать мебели,медицинская 3D-печать,QS3Dmachine"
+      },
+      "pt": {
+        "title": "Impressoras 3D industriais e extrusão de filamento | QS3Dmachine",
+        "description": "Equipamentos FDM, FGF e LSAM industriais e linhas de extrusão de filamento para móveis, dispositivos médicos, escultura e produção.",
+        "keywords": "impressora 3D industrial,FDM FGF LSAM,linha extrusão filamento,impressão 3D móveis,impressão 3D médica,QS3Dmachine"
+      },
+      "it": {
+        "title": "Stampanti 3D industriali ed estrusione filament | QS3Dmachine",
+        "description": "Sistemi FDM, FGF e LSAM industriali e linee di estrusione filament per arredi, dispositivi medicali, scultura e produzione.",
+        "keywords": "stampante 3D industriale,FDM FGF LSAM,linea estrusione filament,stampa 3D arredi,stampa 3D medicale,QS3Dmachine"
+      },
+      "ara": {
+        "title": "طابعات ثلاثية الأبعاد الصناعية وبثق الفتيل | QS3Dmachine",
+        "description": "معدات FDM وFGF وLSAM الصناعية وخطوط بثق الفتيل للأثاث والأجهزة الطبية والنحت والإنتاج.",
+        "keywords": "طابعة ثلاثية الأبعاد صناعية,FDM FGF LSAM,خط بثق الفتيل,طباعة أثاث ثلاثية الأبعاد,QS3Dmachine"
+      },
+      "vie": {
+        "title": "Máy in 3D công nghiệp & đùn filament | QS3Dmachine",
+        "description": "Thiết bị FDM, FGF, LSAM công nghiệp và dây chuyền đùn filament cho nội thất, y tế, điêu khắc và sản xuất.",
+        "keywords": "máy in 3D công nghiệp,FDM FGF LSAM,dây chuyền đùn filament,in 3D nội thất,in 3D y tế,QS3Dmachine"
+      },
+      "tr": {
+        "title": "Endüstriyel 3D yazıcılar ve filament ekstrüzyon | QS3Dmachine",
+        "description": "Mobilya, medikal, heykel ve üretim için endüstriyel FDM, FGF, LSAM ve filament ekstrüzyon hatları.",
+        "keywords": "endüstriyel 3D yazıcı,FDM FGF LSAM,filament ekstrüzyon hattı,mobilya 3D baskı,QS3Dmachine"
+      },
+      "id": {
+        "title": "Printer 3D industri & ekstrusi filament | QS3Dmachine",
+        "description": "Peralatan FDM, FGF, LSAM industri dan jalur ekstrusi filament untuk furnitur, medis, patung, dan produksi.",
+        "keywords": "printer 3D industri,FDM FGF LSAM,jalur ekstrusi filament,cetak 3D furnitur,QS3Dmachine"
+      },
+      "th": {
+        "title": "เครื่องพิมพ์ 3D อุตสาหกรรมและเส้นใย | QS3Dmachine",
+        "description": "เครื่อง FDM FGF LSAM อุตสาหกรรมและสายอัดขึ้นรูปเส้นใยสำหรับเฟอร์นิเจอร์ การแพทย์ ประติมากรรม และการผลิต",
+        "keywords": "เครื่องพิมพ์ 3D อุตสาหกรรม,FDM FGF LSAM,สายอัดขึ้นรูปเส้นใย,พิมพ์ 3D เฟอร์นิเจอร์,QS3Dmachine"
+      },
+      "nl": {
+        "title": "Industriële 3D-printers & filamentextrusie | QS3Dmachine",
+        "description": "Industriële FDM-, FGF- en LSAM-systemen en filamentextrusielijnen voor meubels, medisch, sculptuur en productie.",
+        "keywords": "industriële 3D-printer,FDM FGF LSAM,filamentextrusielijn,3D-printen meubels,QS3Dmachine"
+      },
+      "pl": {
+        "title": "Przemysłowe drukarki 3D i ekstruzja filamentu | QS3Dmachine",
+        "description": "Przemysłowe systemy FDM, FGF i LSAM oraz linie ekstruzji filamentu do mebli, medycyny, rzeźby i produkcji.",
+        "keywords": "przemysłowa drukarka 3D,FDM FGF LSAM,linia ekstruzji filamentu,druk 3D mebli,QS3Dmachine"
+      },
+      "cs": {
+        "title": "Průmyslové 3D tiskárny a extruze filamentu | QS3Dmachine",
+        "description": "Průmyslové FDM, FGF a LSAM systémy a linky pro extruzi filamentu pro nábytek, medicínu, sochařství a výrobu.",
+        "keywords": "průmyslová 3D tiskárna,FDM FGF LSAM,linka extruze filamentu,3D tisk nábytku,QS3Dmachine"
+      },
+      "uk": {
+        "title": "Промислові 3D-принтери та екструзія філаменту | QS3Dmachine",
+        "description": "Промислові FDM, FGF і LSAM системи та лінії екструзії філаменту для меблів, медицини, скульптури та виробництва.",
+        "keywords": "промисловий 3D-принтер,FDM FGF LSAM,лінія екструзії філаменту,3D-друк меблів,QS3Dmachine"
+      },
+      "el": {
+        "title": "Βιομηχανικοί 3D Εκτυπωτές & Εξώθηση Νήματος | QS3Dmachine",
+        "description": "Βιομηχανικός εξοπλισμός 3D εκτύπωσης FDM, FGF & LSAM και γραμμές εξώθησης νήματος για έπιπλα, ιατρικές συσκευές, γλυπτική, εργαλεία και παραγωγή — Foshan, Κίνα.",
+        "keywords": "βιομηχανικός 3D εκτυπωτής, FDM FGF LSAM, γραμμή εξώθησης νήματος, 3D εκτύπωση επίπλων, ιατρική 3D εκτύπωση, 3D εκτυπωτής γλυπτών, QS3Dμηχανή, Foshan κατασκευή κατά πρόσθεση"
+      },
+      "bul": {
+        "title": "Индустриални 3D принтери и екструдиране на филамент | QS3Dmachine",
+        "description": "Индустриално FDM, FGF и LSAM 3D принтиране оборудване и линии за екструдиране на филамент за мебели, медицински устройства, скулптури, инструменти и производство — Фошан, Китай.",
+        "keywords": "индустриален 3D принтер, FDM FGF LSAM, линия за екструзия на филамент, 3D принтиране на мебели, медицинско 3D принтиране, 3D принтер за скулптури, QS3D машина, Foshan адитивно производство"
+      },
+      "est": {
+        "title": "Tööstuslikud 3D-printerid ja filamendi ekstrusioon | QS3Dmachine",
+        "description": "Tööstuslikud FDM, FGF ja LSAM 3D-printimise seadmed ning filamentide ekstrudeerimisliinid mööbli, meditsiiniseadmete, skulptuuri, tööriistade ja tootmise jaoks — Foshan, Hiina.",
+        "keywords": "tööstuslik 3D-printer, FDM FGF LSAM, filamendi ekstruuderliin, 3D-prinditud mööbel, meditsiiniline 3D-printimine, skulptuuri 3D-printer, QS3D-masin, Foshani lisandväärtusetootmine"
+      },
+      "dan": {
+        "title": "Industrielle 3D-printere og filamentekstrudering | QS3Dmaskine",
+        "description": "Industrielt FDM, FGF & LSAM 3D-printeudstyr og filamentekstruderingslinjer til møbler, medicinsk udstyr, skulptur, værktøj og produktion — Foshan, Kina.",
+        "keywords": "industriel 3D-printer, FDM FGF LSAM, filamentekstruderingslinje, 3D-print af møbler, medicinsk 3D-print, skulptur 3D-printer, QS3D-maskine, Foshan additiv fremstilling"
+      },
+      "fin": {
+        "title": "Teollisuus 3D-tulostimet ja filamentin ekstruusio | QS3Dmachine",
+        "description": "Teollisuuden FDM-, FGF- ja LSAM-3D-tulostuslaitteet sekä filamentin ekstrusiolinjat huonekaluille, lääkinnällisille laitteille, veistoksille, työkaluvalmistukseen ja tuotantoon — Foshan, Kiina.",
+        "keywords": "teollinen 3D-tulostin, FDM FGF LSAM, filamenttiekstruusiolinja, 3D-tulostettu huonekalu, lääketieteellinen 3D-tulostus, veistos 3D-tulostin, QS3D-kone, Foshan lisäainevalmistus"
+      },
+      "rom": {
+        "title": "Imprimante 3D Industriale & Extrudare de Filament | QS3Dmachine",
+        "description": "Echipamente de imprimare 3D industriale FDM, FGF și LSAM și linii de extrudare a filamentului pentru mobilier, dispozitive medicale, sculptură, unelte și producție — Foshan, China.",
+        "keywords": "imprimantă 3D industrială, FDM FGF LSAM, linie de extrudare a filamentului, imprimare 3D mobilă, imprimare 3D medicală, imprimantă 3D pentru sculptură, QS3Dmachine, Foshan fabricație aditivă"
+      },
+      "swe": {
+        "title": "Industriella 3D-skrivare och filamentextrudering | QS3Dmachine",
+        "description": "Industriell FDM, FGF och LSAM 3D-skrivarutrustning och filamentextruderingslinjer för möbler, medicintekniska produkter, skulpturer, verktyg och produktion — Foshan, Kina.",
+        "keywords": "industriell 3D-skrivare, FDM FGF LSAM, filamentextruderingslinje, 3D-printa möbler, medicinsk 3D-printning, skulptur 3D-skrivare, QS3D-maskin, Foshan additiv tillverkning"
+      },
+      "hu": {
+        "title": "Ipari 3D nyomtatók és filament extrudálás | QS3Dmachine",
+        "description": "Ipari FDM, FGF és LSAM 3D nyomtató berendezések és filament extrudáló sorok bútorokhoz, orvosi eszközökhöz, szobrászathoz, szerszámkészítéshez és gyártáshoz — Foshan, Kína.",
+        "keywords": "ipari 3D nyomtató, FDM FGF LSAM, filament extrudáló sor, 3D nyomtatott bútorok, orvosi 3D nyomtatás, szobor 3D nyomtató, QS3D gép, Foshan additív gyártás"
+      },
+      "ben": {
+        "title": "শিল্প 3D প্রিন্টার এবং ফিলামেন্ট এক্সট্রুশন | QS3Dmachine",
+        "description": "ফোসান, চীন এর জন্য আসবাবপত্র, চিকিৎসা যন্ত্রপাতি, ভাস্কর্য, টুলিং এবং উৎপাদনের জন্য শিল্প FDM, FGF ও LSAM 3D প্রিন্টিং সরঞ্জাম এবং ফিলামেন্ট এক্সট্রুশন লাইন।",
+        "keywords": "শিল্প 3D প্রিন্টার, FDM FGF LSAM, ফিলামেন্ট এক্সট্রুশন লাইন, 3D প্রিন্টিং ফার্নিচার, মেডিকেল 3D প্রিন্টিং, ভাস্কর্য 3D প্রিন্টার, QS3D মেশিন, Foshan অ্যাডিটিভ ম্যানুফ্যাকচারিং"
+      },
+      "km": {
+        "title": "ម៉ាស៊ីនបោះពុម្ព 3D ឧស្សាហកម្ម និងការបញ្ចេញស្រទាប់ខ្សែ | QS3Dmachine",
+        "description": "ឧបករណ៍ និងខ្សែបញ្ចេញសម្ភារៈ FDM, FGF និង LSAM 3D សម្រាប់គ្រឿងសង្ហារិម ការព្យាបាលវេជ្ជសាស្ត្រ រូបសំណាក ឧបករណ៍ និងការផលិត — Foshan, ប្រទេសចិន។",
+        "keywords": "ម៉ាស៊ីនបោះពុម្ព 3D ឧស្សាហកម្ម, FDM FGF LSAM, ខ្សែបោះពុម្ពបោះចេញ, ការបោះពុម្ព 3D គ្រឿងសង្ហារឹម, ការបោះពុម្ព 3D វេជ្ជសាស្រ្ត, ម៉ាស៊ីនបោះពុម្ព 3D សំណំចម្លាក់, ម៉ាស៊ីន QS3D, Foshan ការផលិតបន្ថែម"
+      },
+      "ms": {
+        "title": "Pencetak 3D Industri & Ekstrusi Filamen | QS3Dmachine",
+        "description": "Peralatan percetakan 3D FDM, FGF & LSAM industri dan talian ekstrusi filamen untuk perabot, peranti perubatan, arca, peralatan dan pengeluaran — Foshan, China.",
+        "keywords": "pencetak 3D industri, FDM FGF LSAM, talian ekstrusi filament, percetakan 3D perabot, percetakan 3D perubatan, pencetak 3D arca, mesin QS3D, pembuatan tambahan Foshan"
+      },
+      "my": {
+        "title": "စက်မှု 3D ပရင်တာများနှင့် ဖီလာမင့်ထုတ်လုပ်ခြင်း | QS3Dmachine",
+        "description": "စက်မှု FDM, FGF နှင့် LSAM 3D ပရင့်ထုတ်ကိရိယာများနှင့် သံပန်းထုတ်လုပ်ရေးလိုင်းများ၊ ဖျားပစ္စည်းများ၊ ဆေးဘက်ဆိုင်ရာ စက်ပစ္စည်းများ၊ ချယ်ရီပန်းပန်းချီ၊ ကိရိယာများနှင့် ထုတ်လုပ်မှုအတွက် — Foshan, တရုတ်နိုင်ငံ။",
+        "keywords": "စက်မှု 3D ပရင်တာ၊ FDM FGF LSAM၊ ဖီလမင့်ထုတ်လုပ်နည်းလိုင်း၊ 3D မျိုးဖြင့် ပရိဘောဂပျော်ပေါင်းခြင်း၊ ဆေးဘက်ဆိုင်ရာ 3D ပရင်တင်း၊ သားပုံလက်ရာ 3D ပရင်တာ၊ QS3D စက်၊ Foshan အပိုဆောင်းထုတ်လုပ်မှု"
       }
     },
     "about.html": {
       "en": {
-        "keywords": "QSfoodmach about,food machinery manufacturer,Foshan food equipment factory,vegetable processing machine supplier,poultry slaughtering equipment OEM,commercial kitchen equipment China"
+        "title": "About QS3Dmachine | Industrial 3D Printing Manufacturer",
+        "description": "Foshan Qianshuo Technology manufactures industrial FDM, FGF and LSAM platforms plus filament extrusion lines for global B2B buyers.",
+        "keywords": "QS3Dmachine about,industrial 3D printer manufacturer,Foshan additive manufacturing,filament extrusion OEM"
+      },
+      "de": {
+        "title": "Über QS3Dmachine | Hersteller industrieller 3D-Drucker",
+        "description": "Foshan Qianshuo Technology fertigt industrielle FDM-, FGF- und LSAM-Plattformen sowie Filament-Extrusionslinien.",
+        "keywords": "QS3Dmachine,Hersteller industrieller 3D-Drucker,Filament Extrusion OEM"
+      },
+      "fra": {
+        "title": "À propos de QS3Dmachine | Fabricant d'impression 3D industrielle",
+        "description": "Foshan Qianshuo Technology fabrique des plateformes FDM, FGF et LSAM industrielles et des lignes d'extrusion de filament.",
+        "keywords": "QS3Dmachine,fabricant imprimante 3D industrielle,extrusion filament OEM"
+      },
+      "spa": {
+        "title": "Sobre QS3Dmachine | Fabricante de impresión 3D industrial",
+        "description": "Foshan Qianshuo Technology fabrica plataformas FDM, FGF y LSAM industriales y líneas de extrusión de filamento.",
+        "keywords": "QS3Dmachine,fabricante impresora 3D industrial,extrusión filamento OEM"
+      },
+      "jp": {
+        "title": "QS3Dmachineについて | 産業用3Dプリンタメーカー",
+        "description": "仏山銭碩科技は産業用FDM・FGF・LSAMとフィラメント押出ラインを製造します。",
+        "keywords": "QS3Dmachine,産業用3Dプリンタメーカー,フィラメント押出 OEM"
       }
     },
     "products.html": {
       "en": {
-        "keywords": "food processing machines catalog,commercial vegetable washer,industrial meat cutter,food drying chamber,stir fry machine,poultry slaughtering equipment,QSfoodmach products"
+        "title": "Products | Industrial 3D Printers & Filament Extruders | QS3Dmachine",
+        "description": "Browse C6–C16 FDM/FGF printers, C40 LSAM, robot cells, pellet heads, materials, and KBL filament extrusion lines.",
+        "keywords": "industrial 3D printer catalog,C6 C9 C12 C16,C40 LSAM,filament extruder,pellet print head,QS3Dmachine products"
+      },
+      "de": {
+        "title": "Produkte | Industrielle 3D-Drucker & Filament-Extruder | QS3Dmachine",
+        "description": "C6–C16 FDM/FGF, C40 LSAM, Roboterzellen, Pelletköpfe und KBL-Filamentlinien.",
+        "keywords": "industrieller 3D-Drucker Katalog,C40 LSAM,Filament Extruder,QS3Dmachine"
+      },
+      "fra": {
+        "title": "Produits | Imprimantes 3D industrielles & extrudeuses | QS3Dmachine",
+        "description": "Imprimantes FDM/FGF C6–C16, LSAM C40, cellules robot, têtes pellet et lignes KBL.",
+        "keywords": "catalogue imprimante 3D industrielle,extrudeuse filament,QS3Dmachine"
+      },
+      "spa": {
+        "title": "Productos | Impresoras 3D industriales y extrusoras | QS3Dmachine",
+        "description": "Impresoras FDM/FGF C6–C16, LSAM C40, celdas robot, cabezales pellet y líneas KBL.",
+        "keywords": "catálogo impresora 3D industrial,extrusora filamento,QS3Dmachine"
+      },
+      "jp": {
+        "title": "製品 | 産業用3Dプリンタ＆押出機 | QS3Dmachine",
+        "description": "C6–C16 FDM/FGF、C40 LSAM、ロボットセル、ペレットヘッド、KBLフィラメントライン。",
+        "keywords": "産業用3Dプリンタ カタログ,フィラメント押出機,QS3Dmachine"
       }
     },
     "news.html": {
       "en": {
-        "keywords": "food machinery news,commercial food dryer guide,food drying tips,poultry processing insights,vegetable processing knowledge,QSfoodmach blog"
+        "title": "News & Insights | Industrial 3D Printing | QS3Dmachine",
+        "description": "Guides on industrial 3D printing for furniture, medical devices, sculpture, and building a local filament factory.",
+        "keywords": "industrial 3D printing news,3D printed furniture,medical 3D printing,sculpture additive manufacturing,filament factory guide,QS3Dmachine blog"
+      },
+      "de": {
+        "title": "News & Insights | Industrieller 3D-Druck | QS3Dmachine",
+        "description": "Leitfäden zu 3D-Druck für Möbel, Medizintechnik, Skulptur und lokale Filamentfabriken.",
+        "keywords": "industrieller 3D-Druck News,3D-gedruckte Möbel,medizinische 3D-Druck,Filamentfabrik,QS3Dmachine"
+      },
+      "fra": {
+        "title": "Actualités | Impression 3D industrielle | QS3Dmachine",
+        "description": "Guides sur l'impression 3D pour mobilier, médical, sculpture et usines de filament locales.",
+        "keywords": "actualité impression 3D industrielle,mobilier imprimé 3D,usine filament,QS3Dmachine"
+      },
+      "spa": {
+        "title": "Noticias | Impresión 3D industrial | QS3Dmachine",
+        "description": "Guías sobre impresión 3D para muebles, médico, escultura y fábricas locales de filamento.",
+        "keywords": "noticias impresión 3D industrial,muebles impresos 3D,fábrica filamento,QS3Dmachine"
+      },
+      "jp": {
+        "title": "ニュース | 産業用3Dプリント | QS3Dmachine",
+        "description": "家具・医療・彫刻向け産業用3Dプリントと地域フィラメント工場のガイド。",
+        "keywords": "産業用3Dプリント ニュース,家具3Dプリント,フィラメント工場,QS3Dmachine"
       }
     },
     "contact.html": {
       "en": {
-        "keywords": "contact QSfoodmach,food machinery quote,commercial food equipment inquiry,OEM food processing machine,Foshan factory contact"
+        "title": "Contact QS3Dmachine | Industrial 3D Printer Quotes",
+        "description": "Request quotes for industrial FDM/FGF/LSAM printers and KBL filament extrusion lines. Foshan factory, worldwide support.",
+        "keywords": "contact QS3Dmachine,industrial 3D printer quote,filament extrusion inquiry,Foshan 3D equipment"
+      },
+      "de": {
+        "title": "Kontakt QS3Dmachine | Angebot industrieller 3D-Drucker",
+        "description": "Anfragen für FDM/FGF/LSAM-Drucker und KBL-Filamentlinien. Werk Foshan, weltweiter Support.",
+        "keywords": "Kontakt QS3Dmachine,Angebot industrieller 3D-Drucker,Filament Extrusion Anfrage"
+      },
+      "fra": {
+        "title": "Contact QS3Dmachine | Devis imprimante 3D industrielle",
+        "description": "Demandez un devis pour imprimantes FDM/FGF/LSAM et lignes d'extrusion KBL.",
+        "keywords": "contact QS3Dmachine,devis imprimante 3D industrielle,extrusion filament"
+      },
+      "spa": {
+        "title": "Contacto QS3Dmachine | Cotización impresora 3D industrial",
+        "description": "Solicite cotización de impresoras FDM/FGF/LSAM y líneas de extrusión KBL.",
+        "keywords": "contacto QS3Dmachine,cotización impresora 3D industrial,extrusión filamento"
+      },
+      "jp": {
+        "title": "お問い合わせ | QS3Dmachine 産業用3Dプリンタ",
+        "description": "産業用FDM/FGF/LSAMおよびKBLフィラメント押出ラインのお見積り。",
+        "keywords": "QS3Dmachine 問い合わせ,産業用3Dプリンタ 見積,フィラメント押出"
       }
     },
     "workshops.html": {
       "en": {
-        "keywords": "QSfoodmach factory,food machinery workshop,manufacturing plant Foshan,stainless steel food equipment production"
+        "title": "Factory & Workshops | QS3Dmachine",
+        "description": "See QS3Dmachine manufacturing facilities for industrial 3D printers and filament extrusion equipment in Foshan.",
+        "keywords": "QS3Dmachine factory,3D printer workshop Foshan,filament extrusion plant"
       }
     },
     "case.html": {
       "en": {
-        "keywords": "food machinery case studies,food processing project reference,poultry line installation,dryer project success"
+        "title": "Application Cases | Industrial 3D Printing | QS3Dmachine",
+        "description": "Application gallery for furniture, medical models, sculpture, tooling and production additive manufacturing.",
+        "keywords": "3D printing case studies,furniture additive manufacturing,medical 3D print cases,sculpture 3D printing"
+      },
+      "de": {
+        "title": "Anwendungsfälle | Industrieller 3D-Druck | QS3Dmachine",
+        "description": "Anwendungsgalerie für Möbel, Medizin, Skulptur und Fertigung.",
+        "keywords": "3D-Druck Fallstudien,Möbel Additive Fertigung,medizinische 3D-Druck Fälle"
+      },
+      "fra": {
+        "title": "Cas d'application | Impression 3D industrielle | QS3Dmachine",
+        "description": "Galerie d'applications pour mobilier, médical, sculpture et production.",
+        "keywords": "études de cas impression 3D,mobilier fabrication additive"
+      },
+      "spa": {
+        "title": "Casos de aplicación | Impresión 3D industrial | QS3Dmachine",
+        "description": "Galería de aplicaciones para muebles, médico, escultura y producción.",
+        "keywords": "casos de impresión 3D,muebles fabricación aditiva"
+      },
+      "jp": {
+        "title": "導入事例 | 産業用3Dプリント | QS3Dmachine",
+        "description": "家具・医療・彫刻・生産向け産業用3Dプリント事例。",
+        "keywords": "3Dプリント事例,家具 付加製造,医療 3Dプリント"
+      }
+    },
+    "article": {
+      "en": {
+        "keywords": "industrial 3D printing,FDM FGF LSAM,filament extrusion,3D printed furniture,medical 3D printing,sculpture 3D print,local filament factory,QS3Dmachine"
+      }
+    },
+    "product": {
+      "en": {
+        "keywords": "industrial 3D printer specs,filament extrusion line,QS3Dmachine product,FDM FGF LSAM"
       }
     }
   },
   "categories": {
-    "Cleaning-machine": {
-      "keywords": "commercial vegetable washer,industrial bubble washer,fruit vegetable cleaning machine,leafy greens washer,stainless steel washing machine"
+    "Industrial-3D-Printers": {
+      "keywords": "industrial 3D printers,enclosed FDM,FGF pellet printer,production 3D printing,QS3Dmachine"
     },
-    "Vegetable-slicer": {
-      "keywords": "vegetable cutter machine,commercial vegetable slicer,industrial dicer shredder,potato cutter,french fries machine,corn thresher"
+    "C6-Series": {
+      "keywords": "C6 industrial 3D printer,C6 FDM,C6 FGF,enclosed production printer"
     },
-    "Meat-cutter": {
-      "keywords": "commercial meat cutting machine,fresh meat slicer,frozen meat cutter,ribs cutting machine,industrial meat processing equipment"
+    "C9-Series": {
+      "keywords": "C9 industrial 3D printer,C9 FDM,C9 FGF,high speed FDM"
     },
-    "Dryer": {
-      "keywords": "commercial food dryer,industrial dehydrator,heat pump food dryer,fruit vegetable drying machine,dehumidification dryer"
+    "C12-Series": {
+      "keywords": "C12 industrial 3D printer,C12 FDM,C12 FGF,large enclosed printer"
     },
-    "Stir-fry-machine": {
-      "keywords": "automatic stir fry machine,commercial wok machine,induction stir fry cooker,gas stir fry machine,central kitchen equipment"
+    "C16-Series": {
+      "keywords": "C16 industrial 3D printer,C16 FGF,large format pellet printer"
     },
-    "Slaughtering-equipment": {
-      "keywords": "poultry slaughtering equipment,chicken processing line,broiler slaughter machine,poultry abattoir equipment"
+    "Large-Format-LSAM": {
+      "keywords": "C40 LSAM,large scale additive manufacturing,gantry 3D printer,meter-scale 3D print"
     },
-    "Chicken-Slaughtering-Equipment": {
-      "keywords": "chicken slaughtering line,broiler processing equipment,poultry slaughter machine,hanging conveyor slaughter"
+    "Robot-Series": {
+      "keywords": "robot 3D printing cell,additive robot,multi-process robot AM"
     },
-    "Small-Capacity-Standalone-Equipment": {
-      "keywords": "small poultry slaughter equipment,standalone plucking machine,bleeding cone,scalding plucking integrated machine"
+    "Pellet-Print-Heads": {
+      "keywords": "pellet print head,FGF extruder head,P-series pellet head"
     },
-    "Live-Poultry-Conveying-Equipment": {
-      "keywords": "live poultry conveying,cage stacking machine,poultry cage unloading system"
+    "Printing-Materials": {
+      "keywords": "3D printing materials,FGF pellets,industrial filament,engineering polymers"
     },
-    "Scalding---Plucking-Equipment": {
-      "keywords": "poultry scalding machine,chicken plucking machine,vertical plucker,pre-cooling poultry"
-    },
-    "Chicken-Feet-By-product-Processing-Equipment": {
-      "keywords": "chicken feet peeling machine,poultry by-product processing,wing cutting machine,viscera collection"
-    },
-    "Cleaning---Pre-cooling-Equipment": {
-      "keywords": "poultry pre-cooling machine,chiller pre-cooler,bird cleaning equipment"
-    },
-    "-Cutting--Weighing---Packaging-Equipment": {
-      "keywords": "poultry cutting weighing packaging,grading weigher,vacuum packing machine poultry"
-    },
-    "Spare-Parts---Supporting-Equipment": {
-      "keywords": "poultry processing spare parts,slaughter hook,rubber rod,hair removal disc,supporting equipment"
-    },
-    "Internal-Organs---By-product-Treatment-Equipment": {
-      "keywords": "gizzard peeling machine,duck gizzard peeler,internal organ processing poultry"
+    "Filament-Extruder": {
+      "keywords": "3D filament extruder,filament extrusion line,KBL45/28,PLA ABS PETG production"
     }
   },
   "topics": [
     {
-      "keyword": "commercial food dryer",
-      "aliases": ["food dryer", "dehydrator", "drying machine"],
-      "related": ["fruit drying", "vegetable dehydrator", "heat pump dryer", "food drying ROI"]
+      "keyword": "3D filament extrusion line",
+      "aliases": [
+        "filament extruder",
+        "KBL45/28",
+        "filament production line",
+        "local filament factory"
+      ],
+      "related": [
+        "PLA filament manufacturing",
+        "diameter control",
+        "filament winder",
+        "single screw extruder",
+        "build filament factory"
+      ]
     },
     {
-      "keyword": "vegetable cutter",
-      "aliases": ["vegetable slicer", "vegetable dicer"],
-      "related": ["commercial vegetable cutter", "industrial slicer", "potato cutter"]
+      "keyword": "industrial FDM printer",
+      "aliases": [
+        "enclosed FDM",
+        "large format 3D printer"
+      ],
+      "related": [
+        "C6 FDM",
+        "C9 FDM",
+        "engineering filament",
+        "production 3D printing",
+        "3D printed furniture"
+      ]
     },
     {
-      "keyword": "meat cutting machine",
-      "aliases": ["meat cutter", "meat slicer"],
-      "related": ["frozen meat cutter", "fresh meat slicer", "ribs cutter"]
+      "keyword": "FGF pellet 3D printer",
+      "aliases": [
+        "pellet 3D printing",
+        "granule printer"
+      ],
+      "related": [
+        "pellet print head",
+        "material cost FGF",
+        "C16 FGF",
+        "furniture FGF"
+      ]
     },
     {
-      "keyword": "poultry slaughtering",
-      "aliases": ["chicken slaughter", "broiler processing"],
-      "related": ["scalding plucking", "poultry line", "abattoir equipment"]
+      "keyword": "LSAM gantry printer",
+      "aliases": [
+        "large scale additive",
+        "C40 LSAM"
+      ],
+      "related": [
+        "composite tooling",
+        "robot additive manufacturing",
+        "meter-scale 3D print",
+        "3D printed sculpture"
+      ]
     },
     {
-      "keyword": "stir fry machine",
-      "aliases": ["automatic wok", "stir-fry cooker"],
-      "related": ["central kitchen", "induction wok", "gas stir fry"]
+      "keyword": "3D printed furniture",
+      "aliases": [
+        "furniture 3D printing",
+        "additive furniture"
+      ],
+      "related": [
+        "parametric seating",
+        "architectural 3D print",
+        "large furniture printer"
+      ]
     },
     {
-      "keyword": "vegetable washer",
-      "aliases": ["bubble washer", "leafy greens washer"],
-      "related": ["fruit washing machine", "industrial washer"]
+      "keyword": "medical 3D printing",
+      "aliases": [
+        "medical device 3D print",
+        "anatomical model printing"
+      ],
+      "related": [
+        "surgical planning model",
+        "medical jigs",
+        "custom orthotics trial"
+      ]
     },
     {
-      "keyword": "food drying",
-      "aliases": ["dehydration", "dried fruit business"],
-      "related": ["drying temperature", "moisture content", "energy cost drying"]
+      "keyword": "3D printed sculpture",
+      "aliases": [
+        "sculpture additive manufacturing",
+        "large art 3D print"
+      ],
+      "related": [
+        "monument 3D print",
+        "maquette printing",
+        "robot sculpture print"
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qsfoodmach.com/sitemap.xml
+Sitemap: https://qs3dmachine.com/sitemap.xml
 
 # GEO / AI discovery
-# https://qsfoodmach.com/llms.txt
+# https://qs3dmachine.com/llms.txt

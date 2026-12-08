@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="est">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/qs-logo-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/qs-logo-16.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse | QS3Dmachine</title>
+  <meta name="description" content="Seadme taseme juhised niisutuse eemaldamiseks 1,75 mm juhtmetel — kastepunkti sihid, ämbrimahutavus vs kg/h, regenereerimise lõksud ja kuidas märg sisend muutub mullideks, mida laserrõhuandur ei suuda parandada." />
+
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="keywords" content="tööstuslik 3D-printimine, FDM FGF LSAM, filamendi ekstrusioon, 3D-prinditud mööbel, meditsiiniline 3D-printimine, skulptuuri 3D-print, kohaliku filamendi tehas, QS3Dmachine" />
+  <link rel="canonical" href="https://qs3dmachine.com/lang_est/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <meta name="geo.region" content="CN-GD" />
+  <meta name="geo.placename" content="Foshan, Guangdong, China" />
+  <meta name="geo.position" content="23.0215;113.1214" />
+  <meta name="ICBM" content="23.0215, 113.1214" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM site summary" />
+  <link rel="alternate" hreflang="en" href="https://qs3dmachine.com/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="ja" href="https://qs3dmachine.com/lang_jp/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="ko" href="https://qs3dmachine.com/lang_kor/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="fr" href="https://qs3dmachine.com/lang_fra/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="es" href="https://qs3dmachine.com/lang_spa/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="th" href="https://qs3dmachine.com/lang_th/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="ar" href="https://qs3dmachine.com/lang_ara/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="ru" href="https://qs3dmachine.com/lang_ru/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="pt" href="https://qs3dmachine.com/lang_pt/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="de" href="https://qs3dmachine.com/lang_de/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="it" href="https://qs3dmachine.com/lang_it/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="el" href="https://qs3dmachine.com/lang_el/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="nl" href="https://qs3dmachine.com/lang_nl/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="pl" href="https://qs3dmachine.com/lang_pl/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="bul" href="https://qs3dmachine.com/lang_bul/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <link rel="alternate" hreflang="x-default" href="https://qs3dmachine.com/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="QS3Dmachine" />
+  <meta property="og:title" content="Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse | QS3Dmachine" />
+  <meta property="og:description" content="Seadme taseme juhised niisutuse eemaldamiseks 1,75 mm juhtmetel — kastepunkti sihid, ämbrimahutavus vs kg/h, regenereerimise lõksud ja kuidas märg sisend muutub mullideks, mida laserrõhuandur ei suuda parandada." />
+  <meta property="og:url" content="https://qs3dmachine.com/lang_est/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html" />
+  <meta property="og:image" content="https://qs3dmachine.com/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp" />
+  <meta property="og:locale" content="est" />
+  <meta property="og:locale:alternate" content="en" />
+  <meta property="og:locale:alternate" content="ja" />
+  <meta property="og:locale:alternate" content="ko" />
+  <meta property="og:locale:alternate" content="fr" />
+  <meta property="og:locale:alternate" content="es" />
+  <meta property="og:locale:alternate" content="th" />
+  <meta property="og:locale:alternate" content="ar" />
+  <meta property="og:locale:alternate" content="ru" />
+  <meta property="og:locale:alternate" content="pt" />
+  <meta property="og:locale:alternate" content="de" />
+  <meta property="og:locale:alternate" content="it" />
+  <meta property="og:locale:alternate" content="el" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse | QS3Dmachine" />
+  <meta name="twitter:description" content="Seadme taseme juhised niisutuse eemaldamiseks 1,75 mm juhtmetel — kastepunkti sihid, ämbrimahutavus vs kg/h, regenereerimise lõksud ja kuidas märg sisend muutub mullideks, mida laserrõhuandur ei suuda parandada." />
+  <meta name="twitter:image" content="https://qs3dmachine.com/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","alternateName":"QS3Dmachine","url":"https://qs3dmachine.com","logo":"https://qs3dmachine.com/assets/images/qs-logo.png","sameAs":["https://qs3dprinterfilament.com","https://qs3dmachine.com"],"address":{"@type":"PostalAddress","streetAddress":"Danzao Industrial Zone","addressLocality":"Foshan","addressRegion":"Guangdong","addressCountry":"CN"},"contactPoint":[{"@type":"ContactPoint","telephone":"+8618578391530","contactType":"sales","areaServed":"Worldwide","availableLanguage":["English","Chinese"]},{"@type":"ContactPoint","telephone":"+85253070568","contactType":"customer support","contactOption":"WhatsApp","areaServed":"Worldwide"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"QS3Dmachine","url":"https://qs3dmachine.com","publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse","description":"Seadme taseme juhised niisutuse eemaldamiseks 1,75 mm juhtmetel — kastepunkti sihid, ämbrimahutavus vs kg/h, regenereerimise lõksud ja kuidas märg sisend muutub mullideks, mida laserrõhuandur ei suuda parandada.","url":"https://qs3dmachine.com/lang_est/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html","datePublished":"2026-12-01","image":"https://qs3dmachine.com/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp","inLanguage":"est","author":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd."},"publisher":{"@type":"Organization","name":"Foshan Qianshuo Technology Co., Ltd.","logo":{"@type":"ImageObject","url":"https://qs3dmachine.com/assets/images/qs-logo.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qs3dmachine.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://qs3dmachine.com/news.html"},{"@type":"ListItem","position":3,"name":"Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse","item":"https://qs3dmachine.com/lang_est/articles/filament-dryer-dewpoint-hopper-deep-dive-20261201.html"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="stylesheet" href="/styles.css?v=black2" />
+</head>
+<body data-product-categories="Industrial-3D-Printers,C6-Series,C9-Series,C12-Series,C16-Series,Large-Format-LSAM,Robot-Series,Pellet-Print-Heads,Printing-Materials,Filament-Extruder" data-lang="est">
+<div class="top-bar top-bar-light">
+  <div class="container top-bar-inner">
+    <div class="top-contacts">
+      <a href="mailto:evens@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> evens@qs3dprinterfilament.com</a>
+      <a href="mailto:sunny@qs3dprinterfilament.com"><span class="top-ico" aria-hidden="true">✉</span> sunny@qs3dprinterfilament.com</a>
+      <a href="tel:+8618578391530"><span class="top-ico" aria-hidden="true">☎</span> +86 18578391530</a>
+    </div>
+    <div class="top-bar-right">
+      <a class="top-filament-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament store ↗</a>
+      <div class="lang-switch">
+  <button class="lang-switch-toggle" type="button" aria-expanded="false" aria-haspopup="listbox" aria-label="Select language">
+    <span class="lang-flag lang-flag-est" aria-hidden="true"></span>
+    <span class="lang-code">est</span>
+    <span class="lang-caret" aria-hidden="true">▾</span>
+  </button>
+  <ul class="lang-switch-menu" role="listbox"><li><a class="lang-option" href="/news.html" hreflang="en" lang="en">English</a></li><li><a class="lang-option" href="/lang_jp/news.html" hreflang="jp" lang="jp">日本語</a></li><li><a class="lang-option" href="/lang_kor/news.html" hreflang="kor" lang="kor">한국</a></li><li><a class="lang-option" href="/lang_fra/news.html" hreflang="fra" lang="fra">Français</a></li><li><a class="lang-option" href="/lang_spa/news.html" hreflang="spa" lang="spa">Español</a></li><li><a class="lang-option" href="/lang_th/news.html" hreflang="th" lang="th">ภาษาไทย</a></li><li><a class="lang-option" href="/lang_ara/news.html" hreflang="ara" lang="ara">اللغة العربية</a></li><li><a class="lang-option" href="/lang_ru/news.html" hreflang="ru" lang="ru">Россия</a></li><li><a class="lang-option" href="/lang_pt/news.html" hreflang="pt" lang="pt">Português</a></li><li><a class="lang-option" href="/lang_de/news.html" hreflang="de" lang="de">Deutsch</a></li><li><a class="lang-option" href="/lang_it/news.html" hreflang="it" lang="it">Italiano</a></li><li><a class="lang-option" href="/lang_el/news.html" hreflang="el" lang="el">Ελλάδα</a></li><li><a class="lang-option" href="/lang_nl/news.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a class="lang-option" href="/lang_pl/news.html" hreflang="pl" lang="pl">Polska</a></li><li><a class="lang-option" href="/lang_bul/news.html" hreflang="bul" lang="bul">български</a></li><li><a class="lang-option is-active" href="/lang_est/news.html" hreflang="est" lang="est">Eesti</a></li><li><a class="lang-option" href="/lang_dan/news.html" hreflang="dan" lang="dan">Danmark</a></li><li><a class="lang-option" href="/lang_fin/news.html" hreflang="fin" lang="fin">Suomen tasavalta</a></li><li><a class="lang-option" href="/lang_cs/news.html" hreflang="cs" lang="cs">Česká republika</a></li><li><a class="lang-option" href="/lang_rom/news.html" hreflang="rom" lang="rom">România</a></li><li><a class="lang-option" href="/lang_swe/news.html" hreflang="swe" lang="swe">Sverige</a></li><li><a class="lang-option" href="/lang_hu/news.html" hreflang="hu" lang="hu">Magyarország</a></li><li><a class="lang-option" href="/lang_vie/news.html" hreflang="vie" lang="vie">tiếng Việt</a></li><li><a class="lang-option" href="/lang_tr/news.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a class="lang-option" href="/lang_ben/news.html" hreflang="ben" lang="ben">বাংলা</a></li><li><a class="lang-option" href="/lang_id/news.html" hreflang="id" lang="id">Indonesia</a></li><li><a class="lang-option" href="/lang_km/news.html" hreflang="km" lang="km">ខ្មែរ</a></li><li><a class="lang-option" href="/lang_ms/news.html" hreflang="ms" lang="ms">Melayu</a></li><li><a class="lang-option" href="/lang_my/news.html" hreflang="my" lang="my">မြန်မာ</a></li><li><a class="lang-option" href="/lang_uk/news.html" hreflang="uk" lang="uk">українська</a></li></ul>
+</div>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/lang_est/index.html" aria-label="QS3Dmachine">
+      <img class="brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav nav-main">
+      <a class="" href="/lang_est/index.html">Áit</a>
+      <div class="nav-dropdown">
+        <a class="" href="/lang_est/products.html">Táirgeacht</a>
+        <div class="nav-dropdown-menu nav-dropdown-menu-wide">
+          <div class="nav-dropdown-group">
+            <div class="nav-dropdown-group-head">
+              <a href="/lang_est/Industrial-3D-Printers/index.html">Industrial 3D printers</a>
+              <button type="button" class="nav-submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">▾</button>
+            </div>
+            <div class="nav-dropdown-sub"><a href="/lang_est/C6-Series/index.html">C6 series</a><a href="/lang_est/C9-Series/index.html">C9 series</a><a href="/lang_est/C12-Series/index.html">C12 series</a><a href="/lang_est/C16-Series/index.html">C16 series</a><a href="/lang_est/Large-Format-LSAM/index.html">C40 LSAM</a><a href="/lang_est/Robot-Series/index.html">Robot series</a><a href="/lang_est/Pellet-Print-Heads/index.html">Pellet print heads</a><a href="/lang_est/Printing-Materials/index.html">Printing materials</a></div>
+          </div>
+          <a href="/lang_est/Filament-Extruder/index.html">3D filament extruder</a>
+        </div>
+      </div>
+      <a class="" href="/lang_est/case.html">Cás</a>
+      <a class=" active" href="/lang_est/news.html">Scéal</a>
+      <a class="" href="/lang_est/about.html">Maidir Linn</a>
+      <a class="" href="/lang_est/contact.html">Tadhall</a>
+      <a class="nav-external" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">Filament ↗</a>
+    </nav>
+    <a class="btn btn-primary header-cta btn-pill" href="/lang_est/contact.html">Get a solution</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">News &amp; Knowledge</span>
+      <h1>Filamendi kuivati põhjalik ülevaade: kastepunkt, ämbrisse jäämise aeg ja PA/PC mullikaitse</h1>
+      <p class="lead">01 Dec, 2026</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <article class="card article-content"><figure class="article-hero-image">
+            <img src="/assets/articles/generated/filament-dryer-dewpoint-hopper-deep-dive-20261201.webp" width="960" height="540" alt="Filament Dryer Deep Dive: Dew Point, Hopper Residence &amp; PA/PC Bubble Prevention" loading="eager" decoding="async" />
+          </figure>
+          <p>A <strong>dehumidifying dryer</strong> is not optional furniture next to a KBL line — it is the first process zone. Bubbles in PA/PC almost always start as dew-point or residence failures.</p>
+          <p>Related: <a href="/articles/kbl-screw-barrel-melt-filtration-deep-dive-20261127.html">screw/barrel deep dive</a> · <a href="/articles/filament-line-qc-acceptance-20261123.html">QC acceptance</a>.</p>
+          <h2>1. Specs that belong in the RFQ</h2>
+          <ul>
+            <li>Dew point toward −40 °C class for engineering nylons/PC</li>
+            <li>Hopper liters vs line kg/h (busy lines often sit in 150–200 L class per line)</li>
+            <li>Return-air filters and desiccant regeneration schedule</li>
+          </ul>
+          <h2>2. Residence time math</h2>
+          <ol>
+            <li>Hopper mass / throughput = hours of drying — too short leaves a wet core</li>
+            <li>Top-up feeding without surge capacity swings moisture into the screw</li>
+            <li>FGF day-bins sharing the dryer need their own volume in the sum</li>
+          </ol>
+          <h2>3. SAT checks</h2>
+          <ul>
+            <li>Log dew point for a full shift, not a 10-minute screenshot</li>
+            <li>Cross-section PA-CF trial for bubbles after intentional “door open” recovery</li>
+            <li>Spare heaters and filters in the commissioning crate</li>
+          </ul>
+          <h2>4. Next step</h2>
+          <p><a href="/contact.html">Share polymers and target kg/h</a> — we size dryer + <a href="/Filament-Extruder/index.html">filament line</a> as one utility package.</p>
+          <div class="hero-cta" style="margin-top:24px">
+            <a class="btn btn-primary" href="/Filament-Extruder/index.html">View filament lines</a>
+            <a class="btn" href="/contact.html">Size a dryer pack</a>
+          </div>
+        <p class="contact-form-note" style="margin-top:20px">Tags: tööstuslik 3D-printimine, FDM FGF LSAM, filamendi ekstrusioon, 3D-prinditud mööbel, meditsiiniline 3D-printimine, skulptuuri 3D-print, kohaliku filamendi tehas, QS3Dmachine</p>
+      </article>
+    </div>
+  </section>
+</main>
+<div class="sister-site-bar" role="navigation" aria-label="Related site">
+  <div class="container sister-site-bar-inner">
+    <span class="sister-site-bar-label">Related site</span>
+    <a class="sister-site-bar-link" href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">qs3dprinterfilament.com — 3D printer filament &amp; materials</a>
+    <span class="sister-site-bar-sep" aria-hidden="true">|</span>
+    <a class="sister-site-bar-link sister-site-bar-link--short" href="/filament/">/filament/</a>
+  </div>
+</div>
+<section class="cooperate-cta">
+  <div class="container cooperate-inner">
+    <div>
+      <h4>Comhoibriú linn!</h4>
+      <p>Ag súil le bheith ag obair leat</p>
+    </div>
+    <div class="cooperate-actions">
+      <a class="btn btn-primary" href="/lang_est/contact.html">Comhrá ar líne</a>
+      <a class="btn" href="/lang_est/contact.html">Teachtaireacht Fág</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img class="brand-logo footer-brand-logo" src="/assets/images/qs-logo.png" width="140" height="137" alt="QS3Dmachine" decoding="async" />
+      <p class="follow-title">Lean Linn</p>
+      <div class="follow-qr-grid">
+    <figure class="follow-qr-item">
+      <img src="/assets/float/whatsapp-qr.png" width="88" height="88" alt="WhatsApp" loading="lazy" decoding="async" />
+      <figcaption>WhatsApp</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/zalo-qr.png" width="88" height="88" alt="Zalo" loading="lazy" decoding="async" />
+      <figcaption>Zalo</figcaption>
+    </figure>
+    <figure class="follow-qr-item">
+      <img src="/assets/float/wechat-qr.png" width="88" height="88" alt="WeChat" loading="lazy" decoding="async" />
+      <figcaption>WeChat</figcaption>
+    </figure>
+  </div>
+    </div>
+    <div>
+      <h3>Táirgeacht</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_est/Industrial-3D-Printers/index.html">Industrial 3D printers</a></li>
+        <li><a href="/lang_est/C6-Series/index.html">C6 series</a></li>
+        <li><a href="/lang_est/C9-Series/index.html">C9 series</a></li>
+        <li><a href="/lang_est/C12-Series/index.html">C12 series</a></li>
+        <li><a href="/lang_est/C16-Series/index.html">C16 series</a></li>
+        <li><a href="/lang_est/Large-Format-LSAM/index.html">C40 LSAM</a></li>
+        <li><a href="/lang_est/Robot-Series/index.html">Robot series</a></li>
+        <li><a href="/lang_est/Pellet-Print-Heads/index.html">Pellet print heads</a></li>
+        <li><a href="/lang_est/Printing-Materials/index.html">Printing materials</a></li>
+        <li><a href="/lang_est/Filament-Extruder/index.html">3D filament extruder</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Naisc thapa</h3>
+      <ul class="footer-links">
+        <li><a href="/lang_est/about.html">Maidir Linn</a></li>
+        <li><a href="/lang_est/products.html">Táirgeacht</a></li>
+        <li><a href="/lang_est/downloads.html">Request docs</a></li>
+        <li><a href="/lang_est/compare.html">Compare</a></li>
+        <li><a href="/lang_est/applications.html">Applications</a></li>
+        <li><a href="/lang_est/support.html">Support</a></li>
+        <li><a href="/lang_est/workshops.html">Ceardlanna</a></li>
+        <li><a href="/lang_est/case.html">Cás</a></li>
+        <li><a href="/lang_est/news.html">Scéal</a></li>
+        <li><a href="/lang_est/contact.html">Tadhall</a></li>
+        <li><a href="https://qs3dprinterfilament.com" target="_blank" rel="noopener">3D printer filament (qs3dprinterfilament.com)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Déan teagmháil linn</h3>
+      <ul class="footer-contact">
+        <li><strong>Address:</strong> Danzao Industrial Zone, Foshan City, Guangdong Province, China</li>
+        <li><strong>E-mail:</strong> <a href="mailto:evens@qs3dprinterfilament.com">evens@qs3dprinterfilament.com</a>, <a href="mailto:sunny@qs3dprinterfilament.com">sunny@qs3dprinterfilament.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+8618578391530">+86 18578391530</a></li>
+        <li><strong>Website:</strong> <a href="https://qs3dmachine.com">www.qs3dmachine.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-copy">
+    © 2026 Foshan Qianshuo Technology Co., Ltd
+    <a href="/lang_est/sitemap.xml" target="_blank" rel="nofollow">Site Map</a>
+  </div>
+</footer>
+<script src="/assets/lead-config.js"></script>
+<script src="/inquiry-form.js"></script>
+<script src="/float-contact.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

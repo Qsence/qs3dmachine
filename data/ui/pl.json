@@ -9,25 +9,19 @@
     "contacts": "Łączność"
   },
   "categories": {
-    "Cleaning-machine": "Podkładka warzywna",
-    "Vegetable-slicer": "Noża do warzyw",
-    "Meat-cutter": "MASZCZ MAŁĄ CUTTIN",
-    "Dryer": "Komora do suszenia żywności",
-    "Stir-fry-machine": "Zamieszać-Smarek",
-    "Slaughtering-equipment": "Sprzęt do uboju"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Sprzęt do uboju kurczaków",
-    "Small-Capacity-Standalone-Equipment": "Samodzielny sprzęt o małej pojemności",
-    "Live-Poultry-Conveying-Equipment": "Sprzęt do przenoszenia żywego drobiu",
-    "Scalding---Plucking-Equipment": "Oparzenie & Sprzęt do wyrywania",
-    "Chicken-Feet-By-product-Processing-Equipment": "Stopy Kurczaka By-Sprzęt do przetwarzania produktu",
-    "Cleaning---Pre-cooling-Equipment": "Czyszczenie & Przed-Sprzęt chłodzący",
-    "-Cutting--Weighing---Packaging-Equipment": "Cięcie, ważenie & Sprzęt do pakowania",
-    "Spare-Parts---Supporting-Equipment": "Części zamienne & Sprzęt pomocniczy",
-    "Internal-Organs---By-product-Treatment-Equipment": "Organy wewnętrzne & Przez-Sprzęt do obróbki produktów"
-  },
-  "headerCta": "Skontaktuj się",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Współpracuj znami!",
     "subtitle": "Nie mogę się doczekać współpracy z Tobą",
@@ -58,5 +52,37 @@
     "followUs": "Podążaj zanami",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Przemysłowe drukarki 3D FDM, FGF i LSAM oraz materiały",
+    "heroSub": "Zamknięte platformy · Pelety i filament · Portale metrowe i cele robotyczne",
+    "heroCtaPrimary": "Dowiedz się więcej",
+    "heroCtaSecondary": "Poproś o specyfikację",
+    "solutionsBadge": "Drukarki 3D · Materiały · Linie wytłaczania",
+    "solutionsTitle": "Rozwiązania przemysłowego wytwarzania przyrostowego",
+    "panelIndustrial": "Przemysłowe platformy druku 3D",
+    "panelExtrusion": "Linia wytłaczania filamentu 3D",
+    "itemPrintersTitle": "Zamknięte FDM / FGF",
+    "itemPrintersDesc": "Serie C6–C16 do części, medycyny i architektury",
+    "itemLargeTitle": "LSAM i cele robotyczne",
+    "itemLargeDesc": "Portal C40 i linie robotów wieloprocesowych do narzędzi kompozytowych",
+    "itemMaterialsTitle": "Głowice i materiały",
+    "itemMaterialsDesc": "Głowice peletowe serii P i materiały inżynierskie",
+    "extrusionDesc": "Linie KBL pod klucz: wytłaczanie, pomiar średnicy, nawijanie.",
+    "applicationsTitle": "Zastosowania przemysłowe",
+    "app1": "Meble i wnętrza",
+    "app2": "Urządzenia medyczne i modele anatomiczne",
+    "app3": "Rzeźba i duże instalacje kulturalne",
+    "newsTitle": "Aktualności i analizy",
+    "resourcesTitle": "Porównaj, zastosowania i wsparcie",
+    "resourcesDesc": "Porównaj C6–C40/robot. Dokumenty na życzenie."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

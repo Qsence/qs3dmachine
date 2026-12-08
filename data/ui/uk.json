@@ -9,25 +9,19 @@
     "contacts": "Контакти"
   },
   "categories": {
-    "Cleaning-machine": "Овочева пральна машина",
-    "Vegetable-slicer": "Овочевий різак",
-    "Meat-cutter": "М’ясна машина",
-    "Dryer": "Камера сушіння їжі",
-    "Stir-fry-machine": "Перемішувати-Машина",
-    "Slaughtering-equipment": "Забійне обладнання"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Обладнання для забою курей",
-    "Small-Capacity-Standalone-Equipment": "Автономне обладнання малої місткості",
-    "Live-Poultry-Conveying-Equipment": "Обладнання для транспортування живої птиці",
-    "Scalding---Plucking-Equipment": "Ошпарювання & Обладнання для вищипування",
-    "Chicken-Feet-By-product-Processing-Equipment": "Курячі лапки Автор-Обладнання для обробки продукції",
-    "Cleaning---Pre-cooling-Equipment": "прибирання & попередньо-холодильне обладнання",
-    "-Cutting--Weighing---Packaging-Equipment": "Нарізка, зважування & Пакувальне обладнання",
-    "Spare-Parts---Supporting-Equipment": "Запчастини & Допоміжне обладнання",
-    "Internal-Organs---By-product-Treatment-Equipment": "Внутрішні органи & за-Обладнання для обробки продукту"
-  },
-  "headerCta": "Зв’яжіться",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Співпрацюйте з нами!",
     "subtitle": "З нетерпінням чекаємо роботи з вами",
@@ -58,5 +52,35 @@
     "followUs": "Слідуйте за нами",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Industrial FDM, FGF & LSAM 3D printing equipment and materials",
+    "heroSub": "Enclosed production platforms · Pellet & filament · Meter-scale gantry and robot cells",
+    "heroCtaPrimary": "Learn more",
+    "heroCtaSecondary": "Request specs",
+    "solutionsBadge": "3D printers · Materials · Extrusion lines",
+    "solutionsTitle": "Industrial additive manufacturing solutions",
+    "panelIndustrial": "Industrial 3D printing platforms",
+    "panelExtrusion": "3D filament extrusion line",
+    "itemPrintersTitle": "Enclosed FDM / FGF",
+    "itemPrintersDesc": "C6–C16 series for production parts, medical, and architecture",
+    "itemLargeTitle": "LSAM & robot cells",
+    "itemLargeDesc": "C40 gantry and multi-process robot lines for composite tooling",
+    "itemMaterialsTitle": "Heads & materials",
+    "itemMaterialsDesc": "P-series pellet heads and engineering feedstock",
+    "extrusionDesc": "Turnkey KBL-class lines from extrusion through online gauging to winding.",
+    "applicationsTitle": "Industry applications",
+    "app1": "Furniture & interior fixtures",
+    "app2": "Medical devices & anatomical models",
+    "app3": "Sculpture & large cultural installations",
+    "newsTitle": "News & insights"
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

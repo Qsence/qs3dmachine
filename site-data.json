@@ -1,8 +1,9 @@
 {
   "company": {
     "name": "Foshan QSence Technology Co., Ltd.",
-    "site": "https://qsfoodmach.com",
-    "email": "evans@qsfoodmach.com",
+    "site": "https://qs3dmachine.com",
+    "email": "evens@qs3dprinterfilament.com, sunny@qs3dprinterfilament.com",
+    "emails": ["evens@qs3dprinterfilament.com", "sunny@qs3dprinterfilament.com"],
     "phone": "+86 18578391530",
     "address": "Danzao Industrial Zone, Foshan City, Guangdong Province, China"
   },

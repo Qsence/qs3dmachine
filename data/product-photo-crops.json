@@ -1,0 +1,71 @@
+{
+  "comment": "Full product render regions from brochure spreads (machine / line / accessory art only). Output is studio-composited, not raw screenshots.",
+  "outputs": [
+    {
+      "file": "c6-enclosure.webp",
+      "source": "data/brochure-pages/en-04.jpg",
+      "crop": [0.28, 0.07, 0.21, 0.41],
+      "size": [900, 630]
+    },
+    {
+      "file": "c9-enclosure.webp",
+      "source": "data/brochure-pages/en-05.jpg",
+      "crop": [0.28, 0.07, 0.21, 0.41],
+      "size": [900, 630]
+    },
+    {
+      "file": "c12-enclosure.webp",
+      "source": "data/brochure-pages/en-07.jpg",
+      "crop": [0.28, 0.07, 0.21, 0.41],
+      "size": [900, 630]
+    },
+    {
+      "file": "c16-enclosure.webp",
+      "source": "data/brochure-pages/en-07.jpg",
+      "crop": [0.54, 0.07, 0.21, 0.41],
+      "size": [900, 630]
+    },
+    {
+      "file": "c40-lsam.webp",
+      "source": "data/brochure-pages/en-08.jpg",
+      "crop": [0.03, 0.08, 0.46, 0.52],
+      "size": [900, 630]
+    },
+    {
+      "file": "robot-cell.webp",
+      "source": "data/brochure-pages/en-08.jpg",
+      "crop": [0.51, 0.09, 0.47, 0.4],
+      "size": [900, 630]
+    },
+    {
+      "file": "pellet-heads.webp",
+      "source": "data/brochure-pages/en-09.jpg",
+      "crop": [0.03, 0.1, 0.44, 0.52],
+      "size": [720, 900]
+    },
+    {
+      "file": "materials-pellets.webp",
+      "source": "data/brochure-pages/en-11.jpg",
+      "crop": [0.02, 0.13, 0.47, 0.34],
+      "size": [900, 540]
+    },
+    {
+      "file": "materials-filament.webp",
+      "source": "data/brochure-pages/en-11.jpg",
+      "crop": [0.51, 0.18, 0.46, 0.38],
+      "size": [900, 540]
+    },
+    {
+      "file": "extrusion-line.webp",
+      "source": "data/extruder-pages/03.jpg",
+      "crop": [0.02, 0.08, 0.55, 0.42],
+      "size": [900, 630]
+    },
+    {
+      "file": "extrusion-line-overview.webp",
+      "source": "data/extruder-pages/02.jpg",
+      "crop": [0.02, 0.22, 0.78, 0.32],
+      "size": [960, 540]
+    }
+  ]
+}

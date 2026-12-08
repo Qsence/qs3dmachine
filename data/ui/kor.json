@@ -9,25 +9,19 @@
     "contacts": "콘택트 렌즈"
   },
   "categories": {
-    "Cleaning-machine": "야채 와셔",
-    "Vegetable-slicer": "야채 커터",
-    "Meat-cutter": "고기 컷틴 기계",
-    "Dryer": "음식 건조 챔버",
-    "Stir-fry-machine": "젓다-튀김 기계",
-    "Slaughtering-equipment": "도축 장비"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "닭 도살 장비",
-    "Small-Capacity-Standalone-Equipment": "소용량 독립형 장비",
-    "Live-Poultry-Conveying-Equipment": "살아있는 가금류 운반 장비",
-    "Scalding---Plucking-Equipment": "화상 & 뽑는 장비",
-    "Chicken-Feet-By-product-Processing-Equipment": "닭발바이-제품가공설비",
-    "Cleaning---Pre-cooling-Equipment": "청소 & 사전-냉각 장비",
-    "-Cutting--Weighing---Packaging-Equipment": "절단, 계량 & 포장 장비",
-    "Spare-Parts---Supporting-Equipment": "예비 부품 & 지원 장비",
-    "Internal-Organs---By-product-Treatment-Equipment": "내부 장기 & 작성자:-제품 처리장비"
-  },
-  "headerCta": "연락하십시오",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "우리와 협력하십시오!",
     "subtitle": "당신과 함께 일하기를 기대합니다",
@@ -58,5 +52,37 @@
     "followUs": "우리를 따르십시오",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "산업용 FDM·FGF·LSAM 3D 프린터 및 소재",
+    "heroSub": "밀폐형 생산 플랫폼 · 펠릿 & 필라멘트 · 미터급 갠트리/로봇 셀",
+    "heroCtaPrimary": "자세히 보기",
+    "heroCtaSecondary": "사양 문의",
+    "solutionsBadge": "3D 프린터 · 소재 · 압출 라인",
+    "solutionsTitle": "산업용 적층제조 솔루션",
+    "panelIndustrial": "산업용 3D 프린팅 플랫폼",
+    "panelExtrusion": "3D 필라멘트 압출 라인",
+    "itemPrintersTitle": "밀폐형 FDM / FGF",
+    "itemPrintersDesc": "의료·건축·양산용 C6–C16 시리즈",
+    "itemLargeTitle": "LSAM 및 로봇 셀",
+    "itemLargeDesc": "복합재 툴링용 C40 갠트리와 다공정 로봇 라인",
+    "itemMaterialsTitle": "헤드 & 소재",
+    "itemMaterialsDesc": "P시리즈 펠릿 헤드와 엔지니어링 소재",
+    "extrusionDesc": "압출부터 온라인 직경 측정, 권취까지 KBL급 턴키 라인.",
+    "applicationsTitle": "산업 애플리케이션",
+    "app1": "가구 & 인테리어",
+    "app2": "의료기기 & 해부학 모델",
+    "app3": "조각 & 대형 문화 설치",
+    "newsTitle": "뉴스 & 인사이트",
+    "resourcesTitle": "비교 · 용도 · 지원",
+    "resourcesDesc": "C6–C40/로봇을 비교하고 용도와 납품 프로세스를 확인하세요. 사양 자료는 요청 시 제공됩니다."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

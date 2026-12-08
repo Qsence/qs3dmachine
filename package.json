@@ -9,9 +9,13 @@
     "seo:daily:deploy": "node scripts/daily-seo-ops.mjs --deploy",
     "news:build": "node build-news-page.mjs",
     "start": "node scripts/dev-api-server.js",
-    "preview": "node scripts/dev-api-server.js"
+    "preview": "node scripts/dev-api-server.js",
+    "build:3d": "python scripts/import-ai-product-photos.py && node scripts/generate-product-visuals.mjs && node scripts/sync-catalog-images.mjs && node scripts/patch-ui-3d-categories.mjs && node scripts/archive-food-articles.mjs && node scripts/seed-news-3d.mjs && node build-3d-full-site.mjs && node rebuild-sitemap.mjs"
   },
   "dependencies": {
     "nodemailer": "^6.9.16"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
   }
 }

@@ -9,25 +9,19 @@
     "contacts": "連絡先"
   },
   "categories": {
-    "Cleaning-machine": "野菜洗濯機",
-    "Vegetable-slicer": "野菜カッター",
-    "Meat-cutter": "肉カッティンマシン",
-    "Dryer": "食品乾燥チャンバー",
-    "Stir-fry-machine": "かき混ぜる-フライマシン",
-    "Slaughtering-equipment": "屠殺設備"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "鶏の屠殺設備",
-    "Small-Capacity-Standalone-Equipment": "小容量スタンドアロン機器",
-    "Live-Poultry-Conveying-Equipment": "生きた家禽輸送装置",
-    "Scalding---Plucking-Equipment": "やけど & 摘採装置",
-    "Chicken-Feet-By-product-Processing-Equipment": "チキンフィート-製品加工設備",
-    "Cleaning---Pre-cooling-Equipment": "クリーニング & 前-冷却装置",
-    "-Cutting--Weighing---Packaging-Equipment": "切断、計量 & 包装設備",
-    "Spare-Parts---Supporting-Equipment": "スペアパーツ & サポート機器",
-    "Internal-Organs---By-product-Treatment-Equipment": "内臓 & によって-製品 処理装置"
-  },
-  "headerCta": "連絡してください",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "私たちと協力してください！",
     "subtitle": "あなたと一緒に働くことを楽しみにしています",
@@ -58,5 +52,37 @@
     "followUs": "私たちに従ってください",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "産業用FDM・FGF・LSAM 3Dプリンタと材料",
+    "heroSub": "密閉式生産プラットフォーム · ペレット＆フィラメント · メートル級ガントリー／ロボットセル",
+    "heroCtaPrimary": "詳しく見る",
+    "heroCtaSecondary": "仕様を問い合わせ",
+    "solutionsBadge": "3Dプリンタ · 材料 · 押出ライン",
+    "solutionsTitle": "産業用アディティブ製造ソリューション",
+    "panelIndustrial": "産業用3Dプリンティングプラットフォーム",
+    "panelExtrusion": "3Dフィラメント押出ライン",
+    "itemPrintersTitle": "密閉式 FDM / FGF",
+    "itemPrintersDesc": "医療・建築・量産向け C6–C16 シリーズ",
+    "itemLargeTitle": "LSAM とロボットセル",
+    "itemLargeDesc": "複合材ツーリング向け C40 ガントリーと多工程ロボットライン",
+    "itemMaterialsTitle": "ヘッドと材料",
+    "itemMaterialsDesc": "Pシリーズペレットヘッドとエンジニアリング材料",
+    "extrusionDesc": "押出からオンライン測径、巻取りまで一貫した KBL クラスライン。",
+    "applicationsTitle": "産業アプリケーション",
+    "app1": "家具・インテリア",
+    "app2": "医療機器・解剖学モデル",
+    "app3": "彫刻・大型文化施設",
+    "newsTitle": "ニュースとインサイト",
+    "resourcesTitle": "比較・用途・サポート",
+    "resourcesDesc": "C6–C40／ロボットを比較し、用途と導入プロセスをご確認ください。仕様資料はご請求ください。"
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

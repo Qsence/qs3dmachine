@@ -1,0 +1,23 @@
+{
+  "h1": "Industrial additive manufacturing",
+  "paragraphs": [
+    "Foshan Qianshuo Technology Co., Ltd. develops, manufactures, and exports industrial-grade 3D printing equipment based on FDM, FGF (pellet), and LSAM technologies, integrated with advanced motion control and slicing software.",
+    "Our portfolio spans enclosed high-speed FDM printers, direct pellet FGF platforms, large-format C40 gantry systems, and robot-based additive/subtractive production lines. Print heads from P18 to P55 support gantry and robotic integration for aerospace, automotive, medical, architecture, and industrial tooling applications.",
+    "With more than ten years of experience in polymer composites, machine control, and additive equipment, we serve customers worldwide who need reliable throughput, large build volumes, and engineering-grade materials — from 600 mm/s filament production to meter-scale LSAM."
+  ],
+  "image": "/assets/about/factory-floor.webp",
+  "imageAlt": "QS3Dmachine factory floor — industrial 3D printer production line",
+  "honorLabel": "Factory",
+  "honorTitle": "Workshop environment",
+  "honorSubtitle": "Assembly, testing, and production floor for enclosed FDM/FGF platforms",
+  "workshopImages": [
+    "/assets/about/workshop/workshop-01.webp",
+    "/assets/about/workshop/workshop-02.webp",
+    "/assets/about/workshop/workshop-03.webp",
+    "/assets/about/workshop/workshop-04.webp",
+    "/assets/about/workshop/workshop-05.webp",
+    "/assets/about/workshop/workshop-06.webp",
+    "/assets/about/workshop/workshop-07.webp",
+    "/assets/about/workshop/workshop-08.webp"
+  ]
+}

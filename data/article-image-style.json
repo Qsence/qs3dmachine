@@ -1,31 +1,18 @@
 {
-  "styleGuide": "Professional photorealistic commercial food-industry photography for a B2B machinery blog. Clean stainless-steel factory or central-kitchen environment, natural warm lighting, realistic ingredients and equipment in use. Wide 16:9 hero composition, shallow depth of field. No text, no logos, no watermarks, no infographics, no color blocks, no cartoon style.",
-  "legacyArticleCovers": [
-    "/upload/images/company/6105/baseset/2026/03/26/1774489162102853.webp",
-    "/upload/images/company/6105/baseset/2026/03/24/1774315257974524.webp",
-    "/upload/images/company/6105/baseset/2026/03/20/1773994064616547.webp",
-    "/upload/images/company/6105/baseset/2026/03/18/1773798120666335.webp",
-    "/upload/images/company/6105/baseset/2026/03/13/1773366476933430.webp",
-    "/upload/images/company/6105/baseset/2026/03/10/1773124491536796.webp",
-    "/upload/images/company/6105/baseset/2026/03/05/1772692678353976.webp",
-    "/upload/images/company/6105/baseset/2026/02/03/1770113081668779.webp",
-    "/upload/images/company/6105/baseset/2026/01/30/1769738215777710.webp",
-    "/upload/images/company/6105/baseset/2026/01/27/1769482447468251.webp",
-    "/upload/images/company/6105/baseset/2026/01/21/1768976305829860.webp",
-    "/upload/images/company/6105/baseset/2026/01/19/1768792295598683.webp"
+  "styleGuide": "Professional photorealistic industrial additive manufacturing photography for a B2B 3D printer blog. Clean modern factory or lab, natural cool daylight, realistic machines and polymer parts in use. Wide 16:9 hero composition, shallow depth of field. No text, no logos, no watermarks, no infographics, no cartoon style. Never reuse catalog product cutouts.",
+  "legacyArticleCovers": [],
+  "genericFactoryScenes": [
+    "/assets/about/factory-floor.webp"
   ],
   "categoryScenes": {
-    "Dryer": "A large commercial food drying chamber with open stainless-steel trays filled with colorful sliced fruits and vegetables (apricots, tomatoes, mango) inside a hygienic food processing factory. Some neatly arranged dried fruit products visible in the foreground.",
-    "Vegetable-slicer": "A commercial vegetable cutting line in a clean food factory: fresh potatoes, carrots and cabbage near an industrial stainless-steel slicer and conveyor belt, workers in hygiene clothing in the background.",
-    "Meat-cutter": "An industrial meat processing workshop with a commercial meat cutting machine, fresh and frozen meat blocks on stainless tables, professional food-factory lighting.",
-    "Slaughtering-equipment": "A modern hygienic poultry processing plant with stainless conveyor lines, clean white and blue factory interior, whole chickens on processing hooks, professional abattoir equipment.",
-    "Stir-fry-machine": "A central kitchen with a large automatic stir-fry machine and wok, freshly cooked vegetables and rice in the pan, steam rising, stainless commercial kitchen environment.",
-    "Cleaning-machine": "An industrial bubble vegetable washer washing leafy greens and fruits in a stainless tank, water bubbles visible, clean commercial food washing line in a bright factory."
-  },
-  "genericFactoryScenes": [
-    "/upload/images/company/6105/baseset/2025/07/24/1753320946113406.webp",
-    "/upload/images/company/6105/baseset/2025/07/23/1753259210278558.webp",
-    "/upload/images/company/6105/baseset/2025/07/24/1753319444966348.webp",
-    "/upload/images/company/6105/baseset/2025/07/18/1752824944352263.webp"
-  ]
+    "FGF": "Wide shot of an enclosed FGF pellet printer mid-print: glowing melt at a large nozzle, pellet hopper and dryer hose visible, structural lattice part on the bed, cool factory daylight, photorealistic B2B.",
+    "FDM": "Close three-quarter view of an enclosed high-temp FDM chamber with orange heat glow, engineering filament spool, multi-part fixture on the build plate, clean lab lighting, photorealistic.",
+    "LSAM": "Low-angle view of a meter-scale LSAM gantry depositing thick composite beads on a large tooling blank in a high-bay hall, dramatic industrial side light, photorealistic.",
+    "Filament": "Macro-leaning shot of a filament extrusion line: die exit, dual cooling baths, green laser diameter gauge on clear 1.75 mm strand, dual-station winder with dark spools, photorealistic plant light.",
+    "Furniture": "Design studio table with freshly printed chair shell and brackets beside an enclosed industrial printer, warm workshop light mixed with cool daylight, photorealistic.",
+    "Medical": "Clinical white bench with translucent brace models and jigs next to a compact enclosed FDM cell, stainless accents, soft even lighting, photorealistic.",
+    "Sculpture": "Art-production bay: robot or gantry printing a large organic polymer form, dust-free floor, soft dramatic spotlight, photorealistic.",
+    "Robot": "Six-axis robot with pellet print head and feed hose laying a long curved bead on a fixture table inside a fenced cell, cool blue-gray factory light, photorealistic.",
+    "Chamber": "Enclosed industrial printer door ajar showing heated chamber air shimmer and a tall PC/ABS shell on the bed, thermal focus, photorealistic factory."
+  }
 }

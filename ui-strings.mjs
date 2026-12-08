@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { LANGUAGES } from "./languages.mjs";
+import { SITE_URL } from "./site-config.mjs";
 
 const ROOT = process.cwd();
 const cache = new Map();
@@ -18,6 +19,37 @@ const EN_FALLBACK = {
   categories: {},
   slaughteringChildren: {},
   headerCta: "Get In Touch",
+  filamentSite: {
+    navLabel: "Filament",
+    shortLabel: "Filament store",
+    relatedLabel: "Related site",
+    visitLink: "qs3dprinterfilament.com — 3D printer filament & materials",
+    footerLabel: "3D printer filament (qs3dprinterfilament.com)"
+  },
+  home: {
+    heroTitle: "Industrial FDM, FGF & LSAM 3D printing equipment and materials",
+    heroSub: "Enclosed production platforms · Pellet & filament · Meter-scale gantry and robot cells",
+    heroCtaPrimary: "Learn more",
+    heroCtaSecondary: "Request specs",
+    solutionsBadge: "3D printers · Materials · Extrusion lines",
+    solutionsTitle: "Industrial additive manufacturing solutions",
+    panelIndustrial: "Industrial 3D printing platforms",
+    panelExtrusion: "3D filament extrusion line",
+    itemPrintersTitle: "Enclosed FDM / FGF",
+    itemPrintersDesc: "C6–C16 series for production parts, medical, and architecture",
+    itemLargeTitle: "LSAM & robot cells",
+    itemLargeDesc: "C40 gantry and multi-process robot lines for composite tooling",
+    itemMaterialsTitle: "Heads & materials",
+    itemMaterialsDesc: "P-series pellet heads and engineering feedstock",
+    extrusionDesc: "Turnkey KBL-class lines from extrusion through online gauging to winding.",
+    applicationsTitle: "Industry applications",
+    app1: "Furniture & interior fixtures",
+    app2: "Medical devices & anatomical models",
+    app3: "Sculpture & large cultural installations",
+    newsTitle: "News & insights",
+    resourcesTitle: "Compare, applications & support",
+    resourcesDesc: "Compare C6–C40 / robot platforms, browse applications, or review our delivery process. Spec packs are sent on request."
+  },
   cooperate: {
     title: "COOPERATE WITH US!",
     subtitle: "Looking forward to working with you",
@@ -61,6 +93,8 @@ export function getUi(lang = "en") {
       ...EN_FALLBACK,
       ...parsed,
       nav: { ...EN_FALLBACK.nav, ...parsed.nav },
+      home: { ...EN_FALLBACK.home, ...parsed.home },
+      filamentSite: { ...EN_FALLBACK.filamentSite, ...parsed.filamentSite },
       cooperate: { ...EN_FALLBACK.cooperate, ...parsed.cooperate },
       footer: {
         ...EN_FALLBACK.footer,
@@ -69,7 +103,7 @@ export function getUi(lang = "en") {
       },
       common: { ...EN_FALLBACK.common, ...parsed.common },
       floatContact: { ...EN_FALLBACK.floatContact, ...parsed.floatContact },
-      categories: parsed.categories || {},
+      categories: { ...EN_FALLBACK.categories, ...(parsed.categories || {}) },
       slaughteringChildren: parsed.slaughteringChildren || {}
     };
   }
@@ -106,7 +140,7 @@ export function langSwitchHref(targetCode, { activePage = "index.html", category
 }
 
 export function sourcePageUrl(lang, pageKey) {
-  const base = lang === "en" ? "https://qsfoodmach.com" : `https://qsfoodmach.com/lang_${lang}`;
+  const base = lang === "en" ? SITE_URL : `${SITE_URL}/lang_${lang}`;
   const map = {
     "index.html": "",
     "about.html": "/aboutus",

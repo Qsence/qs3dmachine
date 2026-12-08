@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.65" cy="0.45" r="0.45">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0a1628" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#glow)"/>
+  <path d="M0 380 L960 320" stroke="#64748b" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M80 380 L880 380 L920 540 L40 540 Z" fill="#1e293b" fill-opacity="0.85"/>
+  <path d="M120 340 L840 300" stroke="url(#beam)" stroke-width="4"/>
+  <path d="M200 280 L760 250" stroke="#0d9488" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 10"/>
+  <g opacity="0.9">
+    <rect x="140" y="200" width="48" height="140" rx="6" fill="#1e293b" stroke="#0d9488" stroke-width="1.5"/>
+    <rect x="210" y="170" width="56" height="170" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="290" y="150" width="64" height="190" rx="6" fill="#1e293b" stroke="#64748b"/>
+    <rect x="380" y="130" width="72" height="210" rx="6" fill="#1e293b" stroke="#0d9488" stroke-width="1.5"/>
+    <rect x="480" y="160" width="80" height="180" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  </g>
+  <text x="480" y="88" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Industrial additive manufacturing</text>
+  <text x="480" y="118" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="15">FDM · FGF · LSAM · filament extrusion</text>
+</svg>

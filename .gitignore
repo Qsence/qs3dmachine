@@ -4,5 +4,13 @@ Thumbs.db
 *.log
 _tmp-*
 config/chat.env
+config/bing-webmaster.env
+config/*.token
 data/inquiries.json
 .vercel
+.cf-out/
+.wrangler/
+.env
+.env.*
+!.env.example
+!.env*.example

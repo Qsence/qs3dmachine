@@ -8,6 +8,8 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+# Vercel CLI writes version info to stderr; do not treat as terminating errors.
+$PrevEap = $ErrorActionPreference
 $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 Set-Location $Root
 
@@ -18,7 +20,9 @@ if (-not (Get-Command node -ErrorAction SilentlyContinue)) {
 }
 
 Write-Host "`n==> Check Vercel login" -ForegroundColor Yellow
-$whoami = npx vercel whoami 2>&1 | Out-String
+$ErrorActionPreference = "Continue"
+$whoami = (npx vercel whoami 2>&1 | Out-String)
+$ErrorActionPreference = $PrevEap
 if ($LASTEXITCODE -ne 0 -or $whoami -match "No existing credentials|not valid|login") {
     Write-Host "Run: npx vercel login" -ForegroundColor Red
     throw "Vercel login required"
@@ -61,4 +65,4 @@ Write-Host "`n==> npx $($vercelArgs -join ' ')" -ForegroundColor Green
 & npx @vercelArgs
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "`nDone. Bind domain in Vercel: Project -> Settings -> Domains -> qsfoodmach.com" -ForegroundColor Green
+Write-Host "`nDone. Domains: qs3dmachine.com (+ www), qsfoodmach.com (301 redirect via vercel.json)" -ForegroundColor Green

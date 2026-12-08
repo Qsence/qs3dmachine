@@ -9,25 +9,19 @@
     "contacts": "جهات الاتصال"
   },
   "categories": {
-    "Cleaning-machine": "غسالة الخضار",
-    "Vegetable-slicer": "قاطع الخضار",
-    "Meat-cutter": "آلة cuttin اللحوم",
-    "Dryer": "غرفة تجفيف الطعام",
-    "Stir-fry-machine": "ضجة-آلة القلي",
-    "Slaughtering-equipment": "معدات الذبح"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "معدات ذبح الدجاج",
-    "Small-Capacity-Standalone-Equipment": "معدات مستقلة ذات سعة صغيرة",
-    "Live-Poultry-Conveying-Equipment": "معدات نقل الدواجن الحية",
-    "Scalding---Plucking-Equipment": "السمط & معدات النتف",
-    "Chicken-Feet-By-product-Processing-Equipment": "أقدام الدجاج بواسطة-معدات تجهيز المنتج",
-    "Cleaning---Pre-cooling-Equipment": "التنظيف & قبل-معدات التبريد",
-    "-Cutting--Weighing---Packaging-Equipment": "القطع، الوزن & معدات التعبئة والتغليف",
-    "Spare-Parts---Supporting-Equipment": "قطع غيار & المعدات الداعمة",
-    "Internal-Organs---By-product-Treatment-Equipment": "الأعضاء الداخلية & بواسطة-معدات معالجة المنتج"
-  },
-  "headerCta": "تواصل على اتصال",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "تعاون معنا!",
     "subtitle": "نتطلع إلى العمل معك",
@@ -58,5 +52,37 @@
     "followUs": "تابعنا",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "طابعات ثلاثية الأبعاد الصناعية FDM وFGF وLSAM والمواد",
+    "heroSub": "منصات مغلقة · حبيبات وفتيل · جسور مترية وخلايا روبوت",
+    "heroCtaPrimary": "اعرف المزيد",
+    "heroCtaSecondary": "اطلب المواصفات",
+    "solutionsBadge": "طابعات ثلاثية الأبعاد · مواد · خطوط بثق",
+    "solutionsTitle": "حلول التصنيع الإضافي الصناعي",
+    "panelIndustrial": "منصات الطباعة ثلاثية الأبعاد الصناعية",
+    "panelExtrusion": "خط بثق فتيل الطباعة ثلاثية الأبعاد",
+    "itemPrintersTitle": "FDM / FGF مغلق",
+    "itemPrintersDesc": "سلاسل C6–C16 للأجزاء والطب والعمارة",
+    "itemLargeTitle": "LSAM وخلايا الروبوت",
+    "itemLargeDesc": "جسر C40 وخطوط روبوت متعددة العمليات لأدوات المركّبات",
+    "itemMaterialsTitle": "الرؤوس والمواد",
+    "itemMaterialsDesc": "رؤوس حبيبات السلسلة P ومواد هندسية",
+    "extrusionDesc": "خطوط KBL جاهزة: بثق وقياس قطر ولف البكرات.",
+    "applicationsTitle": "تطبيقات صناعية",
+    "app1": "أثاث وتصميم داخلي",
+    "app2": "أجهزة طبية ونماذج تشريحية",
+    "app3": "نحت وتركيبات ثقافية كبيرة",
+    "newsTitle": "أخبار ورؤى",
+    "resourcesTitle": "مقارنة وتطبيقات ودعم",
+    "resourcesDesc": "قارن C6–C40/الروبوت. المستندات عند الطلب."
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

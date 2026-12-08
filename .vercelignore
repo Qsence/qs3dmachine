@@ -1,6 +1,8 @@
-node_modules
-config/chat.env
-data/inquiries.json
-_tmp-*
-*.log
-.git
+docs/
+data/brochure-pages/
+assets/catalog/
+assets/downloads/*.pdf
+articles/_archive-food/
+data/lang/*-raw.html
+data/*-raw.html
+node_modules/

@@ -1,4 +1,20 @@
 export const CATEGORY_SLUGS = [
+  "Industrial-3D-Printers",
+  "C6-Series",
+  "C9-Series",
+  "C12-Series",
+  "C16-Series",
+  "Large-Format-LSAM",
+  "Robot-Series",
+  "Pellet-Print-Heads",
+  "Printing-Materials",
+  "Filament-Extruder"
+];
+
+export const CATEGORY_SET = new Set(CATEGORY_SLUGS);
+
+/** @deprecated food machinery slugs — removed from site; kept for cleanup scripts */
+export const LEGACY_FOOD_CATEGORY_SLUGS = [
   "Cleaning-machine",
   "Vegetable-slicer",
   "Meat-cutter",
@@ -16,27 +32,20 @@ export const CATEGORY_SLUGS = [
   "Internal-Organs---By-product-Treatment-Equipment"
 ];
 
-export const CATEGORY_SET = new Set(CATEGORY_SLUGS);
-
 export const SIDEBAR_NAV = [
-  { slug: "Cleaning-machine", label: "Vegetable washer" },
-  { slug: "Vegetable-slicer", label: "Vegetable cutter" },
-  { slug: "Meat-cutter", label: "Meat cuttin machine" },
-  { slug: "Dryer", label: "Food drying chamber" },
-  { slug: "Stir-fry-machine", label: "Stir-fry machine" },
   {
-    slug: "Slaughtering-equipment",
-    label: "Slaughtering equipment",
+    slug: "Industrial-3D-Printers",
+    label: "Industrial 3D Printers",
     children: [
-      { slug: "Chicken-Slaughtering-Equipment", label: "Chicken Slaughtering Equipment" },
-      { slug: "Small-Capacity-Standalone-Equipment", label: "Small Capacity Standalone Equipment" },
-      { slug: "Live-Poultry-Conveying-Equipment", label: "Live Poultry Conveying Equipment" },
-      { slug: "Scalding---Plucking-Equipment", label: "Scalding & Plucking Equipment" },
-      { slug: "Chicken-Feet-By-product-Processing-Equipment", label: "Chicken Feet By-product Processing Equipment" },
-      { slug: "Cleaning---Pre-cooling-Equipment", label: "Cleaning & Pre-cooling Equipment" },
-      { slug: "-Cutting--Weighing---Packaging-Equipment", label: "Cutting, Weighing & Packaging Equipment" },
-      { slug: "Spare-Parts---Supporting-Equipment", label: "Spare Parts & Supporting Equipment" },
-      { slug: "Internal-Organs---By-product-Treatment-Equipment", label: "Internal Organs & By-product Treatment Equipment" }
+      { slug: "C6-Series", label: "C6 Series" },
+      { slug: "C9-Series", label: "C9 Series" },
+      { slug: "C12-Series", label: "C12 Series" },
+      { slug: "C16-Series", label: "C16 Series" },
+      { slug: "Large-Format-LSAM", label: "C40 LSAM" },
+      { slug: "Robot-Series", label: "Robot Series" },
+      { slug: "Pellet-Print-Heads", label: "Pellet print heads" },
+      { slug: "Printing-Materials", label: "Printing materials" }
     ]
-  }
+  },
+  { slug: "Filament-Extruder", label: "3D filament extruder" }
 ];

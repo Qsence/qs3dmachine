@@ -9,25 +9,19 @@
     "contacts": "Kontakter"
   },
   "categories": {
-    "Cleaning-machine": "Vegetabilsk skive",
-    "Vegetable-slicer": "Vegetabilsk skærer",
-    "Meat-cutter": "Kødskæremaskine",
-    "Dryer": "Madtørringskammer",
-    "Stir-fry-machine": "Røre-stegemaskine",
-    "Slaughtering-equipment": "Slagteudstyr"
+    "Industrial-3D-Printers": "Industrial 3D printers",
+    "C6-Series": "C6 series",
+    "C9-Series": "C9 series",
+    "C12-Series": "C12 series",
+    "C16-Series": "C16 series",
+    "Large-Format-LSAM": "C40 LSAM",
+    "Robot-Series": "Robot series",
+    "Pellet-Print-Heads": "Pellet print heads",
+    "Printing-Materials": "Printing materials",
+    "Filament-Extruder": "3D filament extruder"
   },
-  "slaughteringChildren": {
-    "Chicken-Slaughtering-Equipment": "Udstyr til slagtning af kyllinger",
-    "Small-Capacity-Standalone-Equipment": "Enkeltstående udstyr med lille kapacitet",
-    "Live-Poultry-Conveying-Equipment": "Levende fjerkrætransportudstyr",
-    "Scalding---Plucking-Equipment": "Skoldning & Plukkeudstyr",
-    "Chicken-Feet-By-product-Processing-Equipment": "Kyllingefødder ved-produktbehandlingsudstyr",
-    "Cleaning---Pre-cooling-Equipment": "Rengøring & Pre-køleudstyr",
-    "-Cutting--Weighing---Packaging-Equipment": "Skæring, Vejning & Emballage udstyr",
-    "Spare-Parts---Supporting-Equipment": "Reservedele & Understøttende udstyr",
-    "Internal-Organs---By-product-Treatment-Equipment": "Indre Organer & Af-produkt Behandlingsudstyr"
-  },
-  "headerCta": "Kom i kontakt",
+  "slaughteringChildren": {},
+  "headerCta": "Get a solution",
   "cooperate": {
     "title": "Samarbejde med os!",
     "subtitle": "Ser frem til at arbejde sammen med dig",
@@ -58,5 +52,35 @@
     "followUs": "Følg os",
     "linkedin": "LinkedIn",
     "whatsapp": "WhatsApp"
+  },
+  "siteTagline": "Industrial 3D printing — FDM, FGF & LSAM platforms",
+  "home": {
+    "heroTitle": "Industrial FDM, FGF & LSAM 3D printing equipment and materials",
+    "heroSub": "Enclosed production platforms · Pellet & filament · Meter-scale gantry and robot cells",
+    "heroCtaPrimary": "Learn more",
+    "heroCtaSecondary": "Request specs",
+    "solutionsBadge": "3D printers · Materials · Extrusion lines",
+    "solutionsTitle": "Industrial additive manufacturing solutions",
+    "panelIndustrial": "Industrial 3D printing platforms",
+    "panelExtrusion": "3D filament extrusion line",
+    "itemPrintersTitle": "Enclosed FDM / FGF",
+    "itemPrintersDesc": "C6–C16 series for production parts, medical, and architecture",
+    "itemLargeTitle": "LSAM & robot cells",
+    "itemLargeDesc": "C40 gantry and multi-process robot lines for composite tooling",
+    "itemMaterialsTitle": "Heads & materials",
+    "itemMaterialsDesc": "P-series pellet heads and engineering feedstock",
+    "extrusionDesc": "Turnkey KBL-class lines from extrusion through online gauging to winding.",
+    "applicationsTitle": "Industry applications",
+    "app1": "Furniture & interior fixtures",
+    "app2": "Medical devices & anatomical models",
+    "app3": "Sculpture & large cultural installations",
+    "newsTitle": "News & insights"
+  },
+  "filamentSite": {
+    "navLabel": "Filament",
+    "shortLabel": "Filament store",
+    "relatedLabel": "Related site",
+    "visitLink": "qs3dprinterfilament.com — 3D printer filament & materials",
+    "footerLabel": "3D printer filament (qs3dprinterfilament.com)"
   }
 }

@@ -40,7 +40,7 @@ ${body}
   <footer class="footer">
     <div class="container">
       <strong>${data.company.name}</strong><br/>
-      ${data.company.address} · <a href="mailto:${data.company.email}">${data.company.email}</a> · <a href="tel:+8618578391530">${data.company.phone}</a>
+      ${data.company.address} · ${(data.company.emails || [data.company.email]).map((e) => `<a href="mailto:${e}">${e}</a>`).join(", ")} · <a href="tel:+8618578391530">${data.company.phone}</a>
     </div>
   </footer>
   <script src="../app.js"></script>

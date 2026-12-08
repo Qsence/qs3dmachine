@@ -2,5 +2,53 @@
   "installCommand": "npm install --omit=dev",
   "buildCommand": "",
   "outputDirectory": ".",
-  "rewrites": [{ "source": "/api/chat", "destination": "/api/chat" }]
+  "rewrites": [{ "source": "/api/chat", "destination": "/api/chat" }],
+  "redirects": [
+    {
+      "source": "/filament",
+      "destination": "https://qs3dprinterfilament.com/",
+      "permanent": false
+    },
+    {
+      "source": "/filament/:path+",
+      "destination": "https://qs3dprinterfilament.com/:path+",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "qsfoodmach.com" }],
+      "destination": "https://qs3dmachine.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [{ "type": "host", "value": "qsfoodmach.com" }],
+      "destination": "https://qs3dmachine.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.qsfoodmach.com" }],
+      "destination": "https://qs3dmachine.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [{ "type": "host", "value": "www.qsfoodmach.com" }],
+      "destination": "https://qs3dmachine.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.qs3dmachine.com" }],
+      "destination": "https://qs3dmachine.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [{ "type": "host", "value": "www.qs3dmachine.com" }],
+      "destination": "https://qs3dmachine.com/:path*",
+      "permanent": true
+    }
+  ]
 }

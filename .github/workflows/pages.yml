@@ -1,0 +1,64 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage static site
+        run: |
+          set -euo pipefail
+          rm -rf .cf-out
+          mkdir -p .cf-out
+          # Copy site assets, skip heavy/dev-only paths
+          rsync -a \
+            --exclude '.git' \
+            --exclude '.github' \
+            --exclude '.cf-out' \
+            --exclude '.vercel' \
+            --exclude 'node_modules' \
+            --exclude 'docs' \
+            --exclude 'scripts' \
+            --exclude 'workers' \
+            --exclude 'functions' \
+            --exclude 'config/chat.env' \
+            --exclude 'config/bing-webmaster.env' \
+            --exclude 'data/inquiries.json' \
+            --exclude 'articles/_archive-food' \
+            --exclude 'assets/catalog' \
+            ./ .cf-out/
+          # Keep SPA-ish redirects for filament sister site
+          printf '%s\n' '/filament https://qs3dprinterfilament.com/ 302' '/filament/* https://qs3dprinterfilament.com/:splat 302' > .cf-out/_redirects || true
+          # GitHub Pages does not use CF _redirects; add a simple note file
+          test -f .cf-out/index.html
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .cf-out
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

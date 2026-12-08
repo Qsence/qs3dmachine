@@ -8,8 +8,10 @@ import { getUi, relPage } from "./ui-strings.mjs";
 const ROOT = process.cwd();
 
 function loadWorkshops() {
+  const file3d = path.join(ROOT, "data/workshops-3d.json");
+  if (fs.existsSync(file3d)) return JSON.parse(fs.readFileSync(file3d, "utf8"));
   const file = path.join(ROOT, "data/workshops.json");
-  if (!fs.existsSync(file)) throw new Error("Missing data/workshops.json — run node fetch-gallery-pages.mjs");
+  if (!fs.existsSync(file)) throw new Error("Missing data/workshops.json");
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }
 

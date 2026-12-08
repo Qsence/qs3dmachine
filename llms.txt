@@ -1,31 +1,41 @@
-# QSfoodmach (Qianshuo Technology) — Food Processing Machinery
+# QS3Dmachine — Industrial 3D Printing Equipment
 
-> Foshan Qianshuo Technology Co., Ltd. manufactures commercial food processing equipment for global export.
+> Foshan Qianshuo Technology Co., Ltd. supplies industrial-grade additive manufacturing platforms: FDM, FGF (pellet), and LSAM gantry systems. Source factory in Foshan, China.
 
 ## Company
-- Name: Foshan Qianshuo Technology Co., Ltd. (QSfoodmach / QSence Technology)
-- Website: https://qsfoodmach.com
+- Website: https://qs3dmachine.com
 - Location: Danzao Industrial Zone, Foshan, Guangdong, China
-- Products: vegetable washers, vegetable cutters, meat cutting machines, food dryers, stir-fry machines, poultry slaughtering & processing lines
+- Focus: enclosed industrial 3D printers; robot and gantry LSAM; pellet print heads; filament extrusion lines
+- Phone (sales): +86 18578391530
+- WhatsApp: +852 53070568
+- Email: evens@qs3dprinterfilament.com, sunny@qs3dprinterfilament.com
 
-## Product categories
-- Vegetable washer (Cleaning-machine)
-- Vegetable cutter / slicer (Vegetable-slicer)
-- Meat cutting machine (Meat-cutter)
-- Food drying chamber / commercial food dryer (Dryer)
-- Stir-fry machine (Stir-fry-machine)
-- Poultry slaughtering equipment & chicken processing lines (Slaughtering-equipment and sub-categories)
+## Product lines
+- Industrial 3D printers: C6, C9, C12, C16 (FDM & FGF), C40 LSAM, robot additive lines, P-series pellet heads, materials
+- 3D filament extruder: KBL45/28 turnkey line — https://qs3dmachine.com/products/filament-extrusion-line-kbl45-28.html
+- Compare platforms: https://qs3dmachine.com/compare.html
 
-## Contact
-- Phone / WhatsApp: +852 53070568
-- Email: evans@qsfoodmach.com
-- Inquiry form: https://qsfoodmach.com/contact.html
+## Applications
+- Medical braces & orthotics
+- Home & furniture design
+- Product hand boards (prototypes)
+- Jigs, fixtures & shop tooling
+- Product models & sculpture / cultural installs
+- Details: https://qs3dmachine.com/applications.html
 
-## Languages
-English plus 29 localized versions under /lang_* paths.
+## Recent insights
+- https://qs3dmachine.com/articles/industrial-3d-printer-application-scenarios-20261111.html
+- https://qs3dmachine.com/articles/local-filament-factory-profit-playbook-20261110.html
+- https://qs3dmachine.com/articles/pellet-drying-auto-feed-medical-brace-20261109.html
+- https://qs3dmachine.com/articles/industrial-pellet-3d-printer-source-factory-20261106.html
 
-## News & articles
-Industry guides on food drying ROI, commercial dryer selection, poultry processing, and vegetable processing: https://qsfoodmach.com/news.html
+## Sister site (3D printer filament)
+- https://qs3dprinterfilament.com
+- Short link: https://qs3dmachine.com/filament/
 
-## Sitemap
-https://qsfoodmach.com/sitemap.xml
+## Key URLs
+- Home: https://qs3dmachine.com/
+- Products: https://qs3dmachine.com/products.html
+- Support process: https://qs3dmachine.com/support.html
+- Contact / document request: https://qs3dmachine.com/contact.html
+- Sitemap: https://qs3dmachine.com/sitemap.xml

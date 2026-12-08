@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects
+/filament https://qs3dprinterfilament.com/ 302
+/filament/* https://qs3dprinterfilament.com/:splat 302
