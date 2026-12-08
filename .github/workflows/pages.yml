@@ -49,9 +49,9 @@ jobs:
             --exclude 'articles/_archive-food' \
             --exclude 'assets/catalog' \
             ./ .cf-out/
-          # Keep SPA-ish redirects for filament sister site
+          # Project Pages live under /qs3dmachine/; rewrite root-absolute asset/nav URLs
+          node scripts/rewrite-github-pages-base.mjs .cf-out /qs3dmachine
           printf '%s\n' '/filament https://qs3dprinterfilament.com/ 302' '/filament/* https://qs3dprinterfilament.com/:splat 302' > .cf-out/_redirects || true
-          # GitHub Pages does not use CF _redirects; add a simple note file
           test -f .cf-out/index.html
 
       - name: Upload artifact
